@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>杏蘊中醫診所 | 台北板橋專業眼科、風濕免疫與體質調理</title>
+  <meta name="description" content="板橋江子翠中醫推薦【杏蘊中醫診所】。在地深耕十餘年，將古典中醫與現代醫學熔於一爐，專精眼科病症、風濕免疫、皮膚頑疾與客製化體質調理。">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#F0FDFA',
+              100: '#CCFBF1',
+              200: '#99F6E4',
+              300: '#5EEAD4',
+              400: '#2DD4BF',
+              500: '#14B8A6',
+              600: '#0D9488',
+              700: '#0F766E', // 品牌主色：醫療藍綠
+              800: '#115E59',
+              900: '#134E4A',
+            },
+            clinic: {
+              bg: '#FAFBFD', // 潔淨醫療白
+              surface: '#FFFFFF',
+              muted: '#64748B',
+              dark: '#0F172A',
+              border: '#E2E8F0'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          boxShadow: {
+            'clinical': '0 4px 20px -2px rgba(15, 118, 110, 0.08), 0 2px 6px -1px rgba(0, 0, 0, 0.04)',
+            'elevated': '0 20px 40px -15px rgba(15, 118, 110, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFBFD;
+      color: #0F172A;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    
+    /* Scroll reveal transitions */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subtle grid background */
+    .medical-grid-pattern {
+      background-size: 32px 32px;
+      background-image: 
+        linear-gradient(to right, rgba(15, 118, 110, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 118, 110, 0.04) 1px, transparent 1px);
+    }
+  </style>
+
+  <!-- JSON-LD SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "杏蘊中醫診所",
+    "alternateName": "Lucky TCM Clinic",
+    "description": "台北板橋中醫眼科、乾眼症、風濕免疫系統、皮膚頑疾與體質調養專業門診。",
+    "url": "https://www.lucky-tcm.com.tw/",
+    "telephone": "+886-2-8258-2909",
+    "email": "xingyuntcm2022@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "仁化街53號",
+      "addressLocality": "板橋區",
+      "addressRegion": "新北市",
+      "postalCode": "220",
+      "addressCountry": "TW"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "25.0315",
+      "longitude": "121.4820"
+    },
+    "medicalSpecialty": [
+      "TraditionalChineseMedicine",
+      "Ophthalmology",
+      "Immunology"
+    ],
+    "availableService": [
+      {
+        "@type": "MedicalProcedure",
+        "name": "中醫眼科調養（乾眼症、近視、黃斑部病變）"
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "風濕過敏免疫系統調理"
+      },
+      {
+        "@type": "MedicalProcedure",
+        "name": "個別化深層體質處方調養"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="relative selection:bg-brand-100 selection:text-brand-800">
+
+  <!-- 頂部精緻預覽橫幅 (設計師概念驗證) -->
+  <div class="sticky top-0 z-50 bg-brand-900/95 backdrop-blur-md text-white border-b border-brand-700/60 text-xs sm:text-sm py-2 px-4 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center space-x-2">
+        <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-brand-500/30 text-brand-200 border border-brand-400/30">
+          Preview
+        </span>
+        <span class="font-normal text-slate-200">
+          ✨ 專為<strong class="font-bold text-white tracking-wide">「杏蘊中醫診所」</strong>打造之新版 RWD 官網概念原型（全面升級安全無塵醫學美學、手機體驗與 AI 搜尋架構）
+        </span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500 hover:bg-brand-400 text-slate-950 font-semibold transition-all duration-200 text-xs shadow-sm hover:shadow-md shrink-0">
+        <span>✉️ 喜歡此版型？點此聯絡製作</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 導覽列 Navigation -->
+  <header class="bg-clinic-surface/80 backdrop-blur-lg border-b border-clinic-border sticky top-9 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- 品牌識別 -->
+      <a href="#" class="flex items-center space-x-3.5 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-brand-700 to-brand-500 flex items-center justify-center text-white shadow-md shadow-brand-700/20 group-hover:scale-105 transition-transform duration-300">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center space-x-2">
+            <span class="text-xl sm:text-2xl font-bold tracking-tight text-clinic-dark">杏蘊中醫診所</span>
+            <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 border border-brand-200/80 px-2 py-0.5 rounded-full hidden md:inline-block">板橋江子翠</span>
+          </div>
+          <p class="text-[11px] text-clinic-muted tracking-widest font-medium uppercase mt-0.5">Lucky Traditional Chinese Medicine</p>
+        </div>
+      </a>
+
+      <!-- 導覽選單 -->
+      <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-brand-700 transition-colors">院所理念</a>
+        <a href="#services" class="hover:text-brand-700 transition-colors">專業診療</a>
+        <a href="#advantages" class="hover:text-brand-700 transition-colors">核心優勢</a>
+        <a href="#appointment" class="hover:text-brand-700 transition-colors">門診資訊</a>
+        <a href="#faq" class="hover:text-brand-700 transition-colors">常見問題</a>
+      </nav>
+
+      <!-- 快捷諮詢按鈕 -->
+      <div class="hidden sm:flex items-center space-x-3">
+        <a href="tel:0282582909" class="px-4 py-2 text-xs font-semibold text-brand-700 hover:text-brand-800 transition-colors">
+          門診電話: 02-8258-2909
+        </a>
+        <a href="#appointment" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-brand-700 hover:bg-brand-800 text-white text-xs font-semibold transition-all shadow-sm shadow-brand-700/20 hover:shadow-brand-700/40">
+          立即預約諮詢
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (潔淨醫療微光、高質感圖文) -->
+  <section class="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden medical-grid-pattern">
+    <!-- 背景微光暈 (Ambient Glow) -->
+    <div class="absolute top-0 right-1/4 w-96 h-96 bg-brand-200/30 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-brand-100/40 rounded-full blur-2xl pointer-events-none -z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- 左側主標與訴求 -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200/80 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+            <span class="text-xs font-semibold text-brand-800 tracking-wide">板橋在地深耕超過 10 年 · 嚴選無污染天然藥材</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-clinic-dark tracking-tight leading-[1.25]">
+            融合古典中醫與現代醫學，<br class="hidden sm:inline" />
+            悉心調理讓身心回歸<span class="text-brand-700 relative whitespace-nowrap">「安泰康健」</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            最近常有不易入睡、水腫體虛、關節痠痛或腸胃困擾嗎？看西醫卻始終不見改善？
+            杏蘊中醫以「望聞問切、辨證論治」為本，專精<strong class="text-brand-800 font-semibold">眼睛眼疾調理</strong>、<strong class="text-brand-800 font-semibold">風濕免疫</strong>與<strong class="text-brand-800 font-semibold">各類頑疾體質處方</strong>，悉心為每位患者開立客製化處方。
+          </p>
+
+          <!-- 關鍵行動列 -->
+          <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="#appointment" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-semibold text-sm transition-all duration-200 shadow-md shadow-brand-700/20 hover:shadow-lg hover:shadow-brand-700/30">
+              線上預約門診諮詢
+              <svg class="w-4 h-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="#services" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white hover:bg-brand-50 text-slate-700 font-semibold text-sm border border-clinic-border transition-all duration-200">
+              檢視主治診療項目
+            </a>
+          </div>
+
+          <!-- 信任指標數據 -->
+          <div class="pt-8 border-t border-slate-200/70 grid grid-cols-3 gap-6 sm:gap-8 max-w-lg">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-700 tracking-tight">10+ 年</div>
+              <div class="text-xs text-slate-500 font-medium mt-0.5">板橋在地誠信深耕</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-700 tracking-tight">100%</div>
+              <div class="text-xs text-slate-500 font-medium mt-0.5">純天然無害藥材</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-700 tracking-tight">客製化</div>
+              <div class="text-xs text-slate-500 font-medium mt-0.5">辨證精準個人處方</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側視覺：乾淨醫療主圖 ＋ 浮動數據卡片 -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- 主圖框架 -->
+            <div class="relative rounded-3xl overflow-hidden shadow-elevated border border-white/60 bg-white">
+              <img 
+                src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1000&q=85" 
+                alt="杏蘊中醫診所-潔淨醫療調養環境與天然草本配藥" 
+                class="w-full h-[430px] object-cover object-center transform hover:scale-105 transition-transform duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-brand-950/40 via-transparent to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="inline-block text-[11px] font-semibold bg-brand-700/90 backdrop-blur-md px-2.5 py-1 rounded-md mb-2">安全純淨 · 調養本位</span>
+                <p class="text-sm font-medium text-slate-100">比起侵入性手術，更注重根本體質的喚醒與調養</p>
+              </div>
+            </div>
+
+            <!-- 浮動玻璃卡片 1 (左下) -->
+            <div class="absolute -bottom-6 -left-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl border border-white/80 shadow-clinical hidden sm:block max-w-[210px]">
+              <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center font-bold">
+                  👁️
+                </div>
+                <div>
+                  <div class="text-xs font-bold text-slate-900">眼科中醫專門</div>
+                  <div class="text-[11px] text-slate-500">乾眼/近視/黃斑部調理</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 浮動玻璃卡片 2 (右上) -->
+            <div class="absolute -top-4 -right-4 bg-white/90 backdrop-blur-md px-4 py-3 rounded-2xl border border-white/80 shadow-clinical hidden sm:block">
+              <div class="flex items-center space-x-2 text-xs font-bold text-brand-700">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                <span>江子翠捷運生活圈 · 方便抵達</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 理念與院所願景 Section -->
+  <section id="about" class="py-20 bg-white border-y border-clinic-border reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-brand-700">Philosophy & Purpose</h2>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-clinic-dark">
+          回歸中醫最核心的價值：望聞問切、辨證論治
+        </h3>
+        <p class="text-slate-600 text-base leading-relaxed">
+          我們用心傾聽患者的日常細微改變。本院所現下專心致力於將「古典中醫」的淵博精髓與「現代醫學」的生理機轉熔於一爐，以期讓正在被病痛折磨的您，重新獲得安泰康健的「幸運人生」。
+        </p>
+      </div>
+
+      <!-- 三大承諾 -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-clinic-bg border border-clinic-border hover:border-brand-300 transition-all duration-300 shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-700 group-hover:text-white transition-colors duration-300">
+            🌱
+          </div>
+          <h4 class="text-lg font-bold text-clinic-dark mb-2">嚴選天然藥物不傷身</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            告別長期依賴過量合成抗生素的負擔，所有配藥皆嚴格把關無重金屬與農藥殘留，保護肝腎與體質本質。
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-clinic-bg border border-clinic-border hover:border-brand-300 transition-all duration-300 shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-700 group-hover:text-white transition-colors duration-300">
+            ⚖️
+          </div>
+          <h4 class="text-lg font-bold text-clinic-dark mb-2">一對一客製化精準處方</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            世上沒有完全相同的體質。悉心依照每個人不同的寒熱虛實狀態開出客製化方劑，真正對症下藥。
+          </p>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-clinic-bg border border-clinic-border hover:border-brand-300 transition-all duration-300 shadow-sm group">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-700 group-hover:text-white transition-colors duration-300">
+            🛡️
+          </div>
+          <h4 class="text-lg font-bold text-clinic-dark mb-2">專注體質非侵入性修復</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            比起反覆侵入性手術或短暫壓抑症狀，我們更注重自體免疫系統的平衡與自癒修復力建立。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bento Grid 診療項目與專長 (便當盒非對稱現代排版) -->
+  <section id="services" class="py-20 bg-clinic-bg reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-700">Specialized Services</span>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-clinic-dark mt-1">重點專科與全方位調理領域</h3>
+        </div>
+        <p class="text-sm text-slate-500 max-w-md">
+          原站真實主治項目收錄，針對西醫常感棘手的眼科病變與自體免疫疾病，提供標本兼治的解決方案。
+        </p>
+      </div>
+
+      <!-- Bento Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        
+        <!-- 大卡 1: 中醫眼科權威 (佔 2 欄) -->
+        <div class="md:col-span-2 bg-white rounded-3xl p-8 border border-clinic-border shadow-clinical hover:shadow-elevated transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-200">板橋眼科名門門診</span>
+              <span class="text-2xl">👁️</span>
+            </div>
+            <h4 class="text-2xl font-bold text-clinic-dark group-hover:text-brand-700 transition-colors">眼睛眼疾專案調理</h4>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              長期低頭看螢幕或退化性問題，在中醫觀點與肝腎精血密切相關。透過通經活絡與草本處方，改善眼底循環與氣血供應。
+            </p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">結膜出血</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">乾眼症</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">兒童近視</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">針眼</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">視神經萎縮</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">黃斑部病變</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">飛蚊症</span>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-brand-700">
+            <span>針對頑固性乾眼症深入調養</span>
+            <span class="group-hover:translate-x-1 transition-transform">了解療程 →</span>
+          </div>
+        </div>
+
+        <!-- 大卡 2: 風濕過敏與免疫系統 (佔 2 欄) -->
+        <div class="md:col-span-2 bg-white rounded-3xl p-8 border border-clinic-border shadow-clinical hover:shadow-elevated transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-200">自體免疫深層平衡</span>
+              <span class="text-2xl">🧬</span>
+            </div>
+            <h4 class="text-2xl font-bold text-clinic-dark group-hover:text-brand-700 transition-colors">風濕免疫與過敏疾病</h4>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              自體免疫攻擊常造成全身慢性發炎。中醫著眼於調節陰陽氣血，清熱化瘀、扶正固本，緩解西藥類固醇副作用。
+            </p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">乾癬</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">紅斑性狼瘡</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">乾燥症</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">僵直性脊椎炎</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">類風濕關節炎</span>
+              <span class="px-2.5 py-1 bg-slate-50 text-slate-700 text-xs rounded-md border border-slate-200 font-medium">過敏性鼻炎</span>
+            </div>
+          </div>
+          <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-brand-700">
+            <span>降低發炎指數與疼痛困擾</span>
+            <span class="group-hover:translate-x-1 transition-transform">了解療程 →</span>
+          </div>
+        </div>
+
+        <!-- 小卡 3: 皮膚頑疾 -->
+        <div class="bg-white rounded-3xl p-6 border border-clinic-border shadow-clinical hover:shadow-elevated transition-all duration-300">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 text-brand-700 flex items-center justify-center text-lg mb-4">
+            🧴
+          </div>
+          <h4 class="text-lg font-bold text-clinic-dark mb-1">皮膚頑疾與體質</h4>
+          <p class="text-xs text-slate-500 leading-relaxed mb-4">
+            治風先治血，血行風自滅。徹底從排濕熱體質調理皮膚根源。
+          </p>
+          <ul class="text-xs text-slate-600 space-y-1.5 font-medium">
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>乾癬、濕疹、異位性皮膚炎</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>蕁麻疹、口唇病症</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>美容美白與排毒體態調理</li>
+          </ul>
+        </div>
+
+        <!-- 小卡 4: 體質辨證與深層修復 -->
+        <div class="bg-white rounded-3xl p-6 border border-clinic-border shadow-clinical hover:shadow-elevated transition-all duration-300">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 text-brand-700 flex items-center justify-center text-lg mb-4">
+            🌿
+          </div>
+          <h4 class="text-lg font-bold text-clinic-dark mb-1">全方位體質辨證</h4>
+          <p class="text-xs text-slate-500 leading-relaxed mb-4">
+            針對失衡根源，調理乾燥、濕熱、虛寒等多重複合體質。
+          </p>
+          <ul class="text-xs text-slate-600 space-y-1.5 font-medium">
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>乾燥體質 / 濕熱體質調理</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>虛寒畏冷、不易入睡睡眠障礙</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>肥胖水腫、代謝遲緩體態</li>
+          </ul>
+        </div>
+
+        <!-- 小卡 5: 婦科調經與兒科助長 -->
+        <div class="bg-white rounded-3xl p-6 border border-clinic-border shadow-clinical hover:shadow-elevated transition-all duration-300">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 text-brand-700 flex items-center justify-center text-lg mb-4">
+            🌸
+          </div>
+          <h4 class="text-lg font-bold text-clinic-dark mb-1">婦兒專案調理</h4>
+          <p class="text-xs text-slate-500 leading-relaxed mb-4">
+            溫和溫補，陪伴女性各年齡層轉折與兒童黃金成長發育期。
+          </p>
+          <ul class="text-xs text-slate-600 space-y-1.5 font-medium">
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>婦科調經助孕、產後調理</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>青春期轉骨長高成長方</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>兒科妥瑞症、過動體質舒緩</li>
+          </ul>
+        </div>
+
+        <!-- 小卡 6: 慢病與重大康復照護 -->
+        <div class="bg-white rounded-3xl p-6 border border-clinic-border shadow-clinical hover:shadow-elevated transition-all duration-300">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 text-brand-700 flex items-center justify-center text-lg mb-4">
+            🩺
+          </div>
+          <h4 class="text-lg font-bold text-clinic-dark mb-1">重大病症與疑難雜症</h4>
+          <p class="text-xs text-slate-500 leading-relaxed mb-4">
+            結合中西醫優勢，提升治療期間之生活品質與元氣補充。
+          </p>
+          <ul class="text-xs text-slate-600 space-y-1.5 font-medium">
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>腫瘤癌症放化療後元氣調理</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>長新冠後遺症（腦霧/乾咳/胸悶）</li>
+            <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>神經麻痺疼痛、疑難雜症</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 門診預約與快速線上詢問表單 Section -->
+  <section id="appointment" class="py-20 bg-white border-t border-clinic-border reveal">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- 左側：院所交通與門診資訊 -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-700">Clinic Information</span>
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-clinic-dark">
+            杏蘊中醫診所 · 就診資訊
+          </h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            為維護每位患者的細緻把脈與問診品質，建議您先透過線上表單或電話提早預約。
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start space-x-3.5 p-4 rounded-xl bg-clinic-bg border border-clinic-border">
+              <div class="text-brand-700 text-lg mt-0.5">📍</div>
+              <div>
+                <h5 class="text-xs font-bold text-slate-900">診所地址</h5>
+                <p class="text-sm text-slate-600 mt-0.5">新北市板橋區仁化街53號（鄰近捷運江子翠站）</p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-3.5 p-4 rounded-xl bg-clinic-bg border border-clinic-border">
+              <div class="text-brand-700 text-lg mt-0.5">📞</div>
+              <div>
+                <h5 class="text-xs font-bold text-slate-900">預約與諮詢專線</h5>
+                <p class="text-sm text-slate-700 font-semibold mt-0.5">
+                  市話：02-8258-2909<br>
+                  手機專線：0902-133-156 / 0902-091-939 / 0902-091-930
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-3.5 p-4 rounded-xl bg-clinic-bg border border-clinic-border">
+              <div class="text-brand-700 text-lg mt-0.5">💬</div>
+              <div>
+                <h5 class="text-xs font-bold text-slate-900">電子信箱與通訊管道</h5>
+                <p class="text-sm text-slate-600 mt-0.5">
+                  Email: xingyuntcm2022@gmail.com<br>
+                  LINE 官方客服：請以電話號碼或門診櫃檯掃描加入
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 診所公告 -->
+          <div class="p-4 rounded-xl bg-brand-50/70 border border-brand-200/60 text-xs text-brand-900 space-y-1">
+            <div class="font-bold flex items-center gap-1.5">
+              <span>📢</span> 院所最新掛號公告
+            </div>
+            <p class="text-brand-800">
+              本院落實一人一證預約制。依醫療機構網際網路資訊管理辦法規定，網路諮詢僅供保健資訊交流，正式診斷處方請依醫師實體把脈為準。
+            </p>
+          </div>
+        </div>
+
+        <!-- 右側：30 秒線上快速門診諮詢表單 -->
+        <div class="lg:col-span-7">
+          <div class="bg-clinic-bg p-8 sm:p-10 rounded-3xl border border-clinic-border shadow-clinical">
+            <div class="mb-6">
+              <span class="inline-block px-2.5 py-1 rounded text-[11px] font-bold bg-brand-100 text-brand-800 mb-2">30 秒線上快速登記</span>
+              <h4 class="text-xl font-bold text-clinic-dark">預約諮詢門診服務</h4>
+              <p class="text-xs text-slate-500 mt-1">填寫您的困擾與時間，將有專人回覆確認門診號碼。</p>
+            </div>
+
+            <form id="clinic-consult-form" onsubmit="event.preventDefault(); alert('【概念展示模式】\n感謝您體驗杏蘊中醫新版預覽頁！\n若您為診所負責人，歡迎滑至頁面最下方聯繫設計團隊進行正式上線部署。');" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">您的姓名 *</label>
+                  <input type="text" required placeholder="例如：陳先生 / 林小姐" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-700 text-slate-900">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">聯絡電話 *</label>
+                  <input type="tel" required placeholder="例如：0912-345-678" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-700 text-slate-900">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">主要希望諮詢項目 *</label>
+                  <select class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-700 text-slate-900">
+                    <option>中醫眼睛專案（乾眼/飛蚊/近視/黃斑部）</option>
+                    <option>風濕免疫系統疾病（乾癬/紅斑性狼瘡/關節炎）</option>
+                    <option>慢性皮膚病（濕疹/異位性皮膚炎/蕁麻疹）</option>
+                    <option>體質調養（不易入睡/水腫/虛寒體質）</option>
+                    <option>婦科調經助孕 / 青春期轉骨</option>
+                    <option>長新冠後遺症 / 腫瘤癌症元氣調養</option>
+                    <option>其他疑難雜症</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">希望方便看診時段</label>
+                  <select class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-700 text-slate-900">
+                    <option>平日早診</option>
+                    <option>平日午診</option>
+                    <option>平日晚診</option>
+                    <option>週六看診</option>
+                    <option>皆可配合，依診所排程</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">症狀簡要描述或西醫檢查紀錄</label>
+                <textarea rows="3" placeholder="請簡述您的主要不適、已持續多久、或目前服用的西藥，醫師將於看診時更加深入了解。" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-brand-700 text-slate-900"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 px-4 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-all shadow-md shadow-brand-700/20 hover:shadow-brand-700/40">
+                送出預約申請
+              </button>
+              <p class="text-[11px] text-center text-slate-400">
+                提交後診所人員將於 1 個工作日內以電話或簡訊與您核對門診時間。
+              </p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 常見問題 FAQ Section -->
+  <section id="faq" class="py-16 bg-clinic-bg border-t border-clinic-border reveal">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-700">FAQ</span>
+        <h3 class="text-2xl font-extrabold text-clinic-dark mt-1">常見就診疑問</h3>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-white p-5 rounded-2xl border border-clinic-border shadow-sm">
+          <h4 class="text-sm font-bold text-slate-900">Q: 看西醫眼科或免疫科多年，還可以同時吃中藥調養嗎？</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            A: 可以的。中西醫結合在現代已非常普及，杏蘊中醫師在開立處方時會詳細詢問您目前的西藥（如免疫抑制劑、類固醇或眼藥水），一般建議中西藥間隔 1 至 2 小時服用，相輔相成且不互相干擾。
+          </p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-clinic-border shadow-sm">
+          <h4 class="text-sm font-bold text-slate-900">Q: 體質調理一般需要多久時間才能看見改變？</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            A: 體質失衡多為多年生活累積所致。一般慢性乾眼或過敏風濕問題，在規律服藥配合生活調整 2 至 4 週內，患者常能感受到疲倦感減輕、眼部潤澤度或睡眠品質改善；深層免疫調養則建議以 3 個月為一完整週期。
+          </p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-clinic-border shadow-sm">
+          <h4 class="text-sm font-bold text-slate-900">Q: 是否提供科學中藥粉或水煎藥劑？</h4>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+            A: 本院所備有衛生福利部核准之 GMP 高規格科學中藥濃縮顆粒，亦提供針對重症、頑疾精心調配的個別化水煎藥材與代客煎煮真空包裝服務，依病情需要由醫師為您規劃。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 聯繫網站設計團隊回信表單 (id="hire-designer" 必須存在於 footer 之前) -->
+  <section id="hire-designer" class="py-20 bg-slate-900 text-white relative overflow-hidden border-t-2 border-brand-500">
+    <!-- 背景裝飾幾何光 -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
+      
+      <div class="text-center space-y-3 mb-10">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/20 text-brand-300 border border-brand-500/30">
+          Designer Contact Inquiry
+        </span>
+        <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+          喜歡這份為「杏蘊中醫診所」量身打造的新官網嗎？
+        </h3>
+        <p class="text-sm text-slate-300 max-w-xl mx-auto">
+          若您是杏蘊中醫負責人或診所營運主管，希望將原舊式官網升級至此高級感 RWD、符合醫事法規並具備現代 AI 搜尋能見度的官方網站，歡迎直接與設計團隊聯繫。
+        </p>
+        <div class="text-xs text-brand-300 font-mono mt-2">
+          設計師官方聯絡信箱：<strong class="underline font-bold text-white">allanlinallan@gmail.com</strong>
+        </div>
+      </div>
+
+      <!-- 回信互動表單 -->
+      <div class="bg-slate-800/80 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-slate-700 shadow-2xl">
+        <form id="contact-designer-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">企業／院所名稱</label>
+              <input type="text" id="dev-company" value="杏蘊中醫診所" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-brand-400 text-white font-medium" placeholder="請輸入單位名稱">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">您的姓名／職稱</label>
+              <input type="text" id="dev-name" value="院所代表" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-brand-400 text-white" placeholder="例如：林院長 / 王特助">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">聯絡電話（建議填寫）</label>
+              <input type="tel" id="dev-phone" value="02-8258-2909" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-brand-400 text-white" placeholder="例如：0912-345-678">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">預計上線時程</label>
+              <select id="dev-timeline" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-brand-400 text-white">
+                <option value="急迫（2-3週內）">急迫（2 - 3 週內完成改版）</option>
+                <option value="一個月內" selected>正常排程（1 個月內）</option>
+                <option value="評估預算中">先索取報價與規劃書</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-1">改版需求與客製化想法說明</label>
+            <textarea id="dev-requirements" rows="3" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-900 border border-slate-700 focus:outline-none focus:border-brand-400 text-white" placeholder="請描述期望功能，例如：線上門診掛號串接、LINE 官方帳號 API、醫師班表定期更新後台等。">我們看過「杏蘊中醫診所」這份新版預覽，對於極簡潔淨的醫療風格非常滿意，希望進一步洽談正式網站製作與報價費用。</textarea>
+          </div>
+
+          <!-- 兩個快速回信按鈕 -->
+          <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button type="button" onclick="sendToGmail()" class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-brand-500 hover:bg-brand-400 text-slate-950 font-bold text-sm transition-all shadow-lg hover:shadow-brand-500/25">
+              <span>🚀 用 Gmail 網頁版一鍵回信</span>
+            </button>
+            <button type="button" onclick="sendViaMailto()" class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-slate-700 hover:bg-slate-600 text-white font-semibold text-sm transition-all border border-slate-600">
+              <span>✉️ 使用預設信箱軟體寄出</span>
+            </button>
+          </div>
+
+          <p class="text-[11px] text-center text-slate-400 mt-2">
+            點擊將自動為您帶入上述內容與此預覽連結，直接開啟郵件草稿，無需手動複製打字。
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 頁尾 Footer -->
+  <footer class="bg-clinic-dark text-slate-400 py-12 border-t border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div>
+          <div class="text-white font-bold text-base flex items-center gap-2">
+            <span>杏蘊中醫診所</span>
+            <span class="text-[11px] text-brand-400 border border-brand-400/40 px-2 py-0.5 rounded">台北板橋江子翠</span>
+          </div>
+          <p class="text-slate-400 text-xs mt-1">地址：新北市板橋區仁化街53號 | 電話：02-8258-2909</p>
+          <p class="text-slate-500 text-[11px] mt-1">
+            本網站依據《醫療機構網際網路資訊管理辦法》規定：禁止任何網際網路服務業者轉錄其網路資訊之內容供人點閱。
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-4 text-xs text-slate-400">
+          <a href="#about" class="hover:text-white transition-colors">院所理念</a>
+          <a href="#services" class="hover:text-white transition-colors">眼科/風濕主治</a>
+          <a href="#appointment" class="hover:text-white transition-colors">門診資訊</a>
+          <a href="#hire-designer" class="text-brand-400 hover:underline">聯繫新版網站設計師</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-500 gap-2">
+        <div>© 2024 杏蘊中醫診所 Lucky TCM Clinic. All rights reserved.</div>
+        <div class="text-slate-500">
+          Concept Redesign by Elite Healthcare Digital Design.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機版底部固定毛玻璃 CTA 列 (Mobile Fixed Action Bar) -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-white/90 backdrop-blur-lg border-t border-clinic-border p-3 px-4 flex items-center justify-between gap-3 shadow-lg">
+    <a href="tel:0282582909" class="flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition-all border border-slate-200">
+      📞 電話掛號
+    </a>
+    <a href="#appointment" class="flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold transition-all shadow-md">
+      📅 預約看診
+    </a>
+    <a href="#hire-designer" class="inline-flex items-center justify-center py-2.5 px-3 rounded-xl bg-brand-100 text-brand-900 text-xs font-bold">
+      ✉️ 改版
+    </a>
+  </div>
+
+  <!-- JavaScript: 滾動動畫與一鍵郵件生成 -->
+  <script>
+    // 1. Scroll Reveal Observer
+    document.addEventListener("DOMContentLoaded", function() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+
+      document.querySelectorAll('.reveal').forEach(el => {
+        observer.observe(el);
+      });
+    });
+
+    // 2. Helper to construct email parameters
+    function getEmailData() {
+      const company = document.getElementById('dev-company').value.trim() || '杏蘊中醫診所';
+      const name = document.getElementById('dev-name').value.trim() || '負責人';
+      const phone = document.getElementById('dev-phone').value.trim() || '未填寫';
+      const timeline = document.getElementById('dev-timeline').value;
+      const requirements = document.getElementById('dev-requirements').value.trim();
+      const currentUrl = window.location.href;
+
+      const subject = `我有興趣請貴公司幫我做網站 - ${company}`;
+      const body = `您好，我是 ${company} 的 ${name}。
+
+我們在線上查看了專為我們打造的新版官網概念預覽頁：
+預覽網址：${currentUrl}
+
+【我們的聯絡資訊】
+聯絡人：${name}
+聯絡電話：${phone}
+預計時程：${timeline}
+
+【需求細節說明】
+${requirements}
+
+請與我們聯繫評估後續製作時程與正式報價，謝謝！`;
+
+      return { subject, body };
+    }
+
+    // Gmail Web Button
+    function sendToGmail() {
+      const data = getEmailData();
+      const targetEmail = 'allanlinallan@gmail.com';
+      const url = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(targetEmail)}&su=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(data.body)}`;
+      window.open(url, '_blank');
+    }
+
+    // Native Mailto Button
+    function sendViaMailto() {
+      const data = getEmailData();
+      const targetEmail = 'allanlinallan@gmail.com';
+      const url = `mailto:${targetEmail}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(data.body)}`;
+      window.location.href = url;
+    }
+  </script>
+
+</body>
+</html>

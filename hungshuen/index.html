@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鴻順工業股份有限公司 | 專業模具製造與車輛中大型部品沖壓加工</title>
+  <meta name="description" content="鴻順工業股份有限公司創立於新北新莊，通過 ISO 9001 國際品質認證。專業致力於精密模具產品研發、設備機台沖壓加工、車輛中大型部品生產製造。">
+  <meta name="keywords" content="鴻順工業, 模具產品, 沖壓設備, 車輛中大型部品, ISO9001, 新莊精密模具, 台灣製造">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="鴻順工業股份有限公司 | 專業模具製造與車輛中大型部品加工">
+  <meta property="og:description" content="專業模具研發製造、車輛中大型部品沖壓加工，ISO 9001 合格認證廠，追求極致精密重工品質。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="http://hungshuen.com.tw">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1200&q=85">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#060913',
+            'obsidian-surface': '#0c1222',
+            'obsidian-card': '#11192e',
+            'obsidian-border': '#1d283f',
+            industrial: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          boxShadow: {
+            'glow-amber': '0 0 35px -5px rgba(245, 158, 11, 0.25)',
+            'glow-card': '0 10px 30px -10px rgba(0, 0, 0, 0.7)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* 微光網格背景 */
+    .bg-mesh-pattern {
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(245, 158, 11, 0.08) 0px, transparent 50%),
+        radial-gradient(at 100% 10%, rgba(217, 119, 6, 0.06) 0px, transparent 40%),
+        radial-gradient(at 50% 100%, rgba(245, 158, 11, 0.05) 0px, transparent 60%);
+    }
+    
+    .tech-grid-overlay {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    }
+
+    /* 漸進式滾動淡入 (IntersectionObserver) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 精品金屬拉絲與漸層邊框 */
+    .border-gradient {
+      border: 1px solid rgba(245, 158, 11, 0.18);
+    }
+    .border-gradient:hover {
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+  </style>
+
+  <!-- JSON-LD 結構化資料 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "鴻順工業股份有限公司",
+    "alternateName": "HUNG SHUEN INDUSTRY CO., LTD.",
+    "url": "http://hungshuen.com.tw",
+    "logo": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=400&q=80",
+    "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1000&q=85",
+    "description": "專業車輛中大型部品沖壓、精密模具產品製造開發及先進設備機台廠區，通過 ISO 9001 國際品質認證。",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "中正路586巷19號",
+      "addressLocality": "新莊區",
+      "addressRegion": "新北市",
+      "postalCode": "242",
+      "addressCountry": "TW"
+    },
+    "telephone": "+886-2-29026075",
+    "faxNumber": "+886-2-29036719",
+    "email": "hong.shun104@msa.hinet.net",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-obsidian text-slate-300 font-sans antialiased selection:bg-industrial-500 selection:text-obsidian relative">
+
+  <!-- 頂部顧問預覽專案橫幅 -->
+  <aside class="sticky top-0 z-50 bg-gradient-to-r from-[#171206] via-[#211703] to-[#120e03] border-b border-industrial-500/30 px-4 py-2.5 shadow-lg backdrop-blur-md">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
+      <div class="flex items-center gap-2.5 text-industrial-400 font-medium">
+        <span class="inline-flex items-center justify-center p-1 rounded-full bg-industrial-500/20 text-industrial-400">
+          <svg class="w-3.5 h-3.5 animate-spin" style="animation-duration: 4s;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        </span>
+        <span class="text-slate-200">✨ 專為 <strong class="text-industrial-400 underline decoration-industrial-500/50 underline-offset-2">鴻順工業股份有限公司</strong> 客製之新版 RWD 官網概念預覽（全面升級 HTTPS / 手機體驗 / 搜尋架構）</span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-industrial-500 hover:bg-industrial-400 text-obsidian font-bold text-xs transition duration-200 shadow-sm whitespace-nowrap">
+        <span>✉️ 喜歡此版型？點此聯絡製作</span>
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- 主導覽列 -->
+  <header class="border-b border-obsidian-border bg-obsidian/90 backdrop-blur-xl sticky top-[41px] sm:top-[37px] z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3.5 group">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-industrial-500 to-industrial-700 flex items-center justify-center font-extrabold text-obsidian text-lg shadow-glow-amber group-hover:scale-105 transition-transform duration-300">
+          HS
+        </div>
+        <div class="flex flex-col">
+          <span class="text-lg font-bold text-slate-100 tracking-wider flex items-center gap-2">
+            鴻順工業
+            <span class="text-[10px] tracking-normal font-medium px-2 py-0.5 rounded bg-industrial-500/10 text-industrial-400 border border-industrial-500/20">ISO 9001 認證廠</span>
+          </span>
+          <span class="text-[11px] text-slate-400 font-mono tracking-widest uppercase">HUNG SHUEN INDUSTRY</span>
+        </div>
+      </a>
+
+      <!-- 導覽連結 -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+        <a href="#about" class="text-slate-300 hover:text-industrial-400 transition-colors">關於鴻順</a>
+        <a href="#products" class="text-slate-300 hover:text-industrial-400 transition-colors">模具與車輛部品</a>
+        <a href="#equipment" class="text-slate-300 hover:text-industrial-400 transition-colors">設備機台與環境</a>
+        <a href="#news" class="text-slate-300 hover:text-industrial-400 transition-colors">最新消息</a>
+        <a href="#inquiry" class="text-slate-300 hover:text-industrial-400 transition-colors">快速詢價</a>
+      </nav>
+
+      <!-- 快速聯繫按鈕 -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:0229026075" class="text-xs font-mono text-slate-400 hover:text-white flex items-center gap-1.5 py-2 px-3 rounded-lg border border-obsidian-border bg-obsidian-surface/60">
+          <svg class="w-3.5 h-3.5 text-industrial-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          (02) 2902-6075
+        </a>
+        <a href="#inquiry" class="px-4 py-2 text-xs font-semibold rounded-lg bg-industrial-500 hover:bg-industrial-400 text-obsidian transition-colors shadow-glow-amber">
+          線上洽詢
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative bg-mesh-pattern tech-grid-overlay overflow-hidden">
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-16 pb-20 md:pt-28 md:pb-32 px-4 sm:px-6 lg:px-8 border-b border-obsidian-border">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- 左側文案 -->
+        <div class="lg:col-span-7 space-y-6 reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-industrial-500/10 border border-industrial-500/30 text-industrial-400 text-xs font-medium">
+            <span class="w-2 h-2 rounded-full bg-industrial-500 animate-ping"></span>
+            台灣重工精工製造 • 國家級車輛沖壓級模具技術
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]">
+            精準模具研發<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-industrial-400 via-amber-200 to-industrial-500">
+              車輛中大型部品沖壓製造
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl font-normal leading-relaxed">
+            鴻順工業股份有限公司深耕新北新莊精密製造廊道，通過 <span class="text-white font-medium underline decoration-industrial-500">ISO 9001 國際品質合格認證</span>。擁有標準化現代廠區環境、高噸數沖壓機台與齊全的模具開模生產線，為台灣車輛工業與重工模具提供最堅韌穩固的工藝後盾。
+          </p>
+
+          <!-- 關鍵 CTA 群組 -->
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="#inquiry" class="px-6 py-3.5 rounded-xl bg-industrial-500 hover:bg-industrial-400 text-obsidian font-bold text-sm tracking-wide shadow-glow-amber transition-all duration-300 flex items-center gap-2 group">
+              <span>立即啟動模具詢價專案</span>
+              <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#equipment" class="px-6 py-3.5 rounded-xl bg-obsidian-surface hover:bg-obsidian-card text-slate-200 border border-obsidian-border font-medium text-sm transition-all duration-200 flex items-center gap-2">
+              <span>檢視設備機台與廠區</span>
+              <svg class="w-4 h-4 text-industrial-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+            </a>
+          </div>
+
+          <!-- 核心信任指針 -->
+          <div class="pt-8 border-t border-obsidian-border grid grid-cols-3 gap-4 max-w-xl">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-industrial-400 font-mono">ISO 9001</div>
+              <div class="text-xs text-slate-400 mt-1">國際品質標準合格認證</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white font-mono">100%</div>
+              <div class="text-xs text-slate-400 mt-1">自有廠區設備沖壓生產</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-industrial-400 font-mono">車輛級</div>
+              <div class="text-xs text-slate-400 mt-1">中大型部品專精模具加工</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側視覺配圖 -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-industrial-500/30 to-amber-600/20 rounded-2xl blur-xl opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+            
+            <div class="relative rounded-2xl overflow-hidden border border-industrial-500/30 bg-obsidian-surface shadow-2xl">
+              <img 
+                src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1000&q=85" 
+                alt="鴻順工業精密重工設備機台與沖壓金屬零件作業" 
+                class="w-full h-[420px] object-cover object-center group-hover:scale-105 transition-transform duration-700 brightness-95 contrast-110"
+                loading="eager"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+
+              <!-- 浮動精密數值標籤 -->
+              <div class="absolute bottom-5 left-5 right-5 p-4 rounded-xl bg-obsidian-surface/90 backdrop-blur-md border border-obsidian-border flex items-center justify-between">
+                <div class="space-y-0.5">
+                  <div class="text-xs text-industrial-400 font-mono font-semibold tracking-wider">HUNG SHUEN PRECISION</div>
+                  <div class="text-sm font-bold text-white">精密大型沖壓機台 • 模具製造產線</div>
+                </div>
+                <div class="text-right">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-industrial-500/20 text-industrial-300 border border-industrial-500/30">
+                    認證品質檢測
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BENTO GRID: 核心競爭優勢與服務架構 -->
+    <section id="products" class="py-20 px-4 sm:px-6 lg:px-8 border-b border-obsidian-border bg-obsidian">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-3xl mb-14 reveal">
+          <span class="text-xs font-mono font-bold tracking-widest uppercase text-industrial-400">Core Capabilities</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+            模具產品與車輛中大型部品核心實力
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-3">
+            鴻順工業融合數十年模具工藝底蘊與現代化數位沖壓機台，精準掌握車用零件公差，滿足各類嚴苛重工量產需求。
+          </p>
+        </div>
+
+        <!-- 便當盒非對稱佈局 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+          
+          <!-- Bento 1: 車輛中大型部品沖壓（大卡片佔 2 欄） -->
+          <div class="md:col-span-2 rounded-2xl bg-obsidian-surface border border-obsidian-border p-7 relative overflow-hidden group hover:border-industrial-500/40 transition-all duration-300 shadow-glow-card reveal">
+            <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-industrial-500/5 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="w-12 h-12 rounded-xl bg-industrial-500/10 border border-industrial-500/30 flex items-center justify-center text-industrial-400 mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <span class="text-xs font-mono text-industrial-400 font-semibold tracking-wider">SPECIALTY FABRICATION</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mt-2 mb-3">車輛中大型部品介紹與加工</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              專精於各式汽機車、商用車中大型板金件、沖壓構件加工。具備抗扭強度高、尺寸一致性強等特性，能依據客戶 CAD / 藍圖實現高良率大量生產。
+            </p>
+            <div class="grid grid-cols-2 gap-3 text-xs text-slate-300 font-mono">
+              <div class="p-2.5 rounded-lg bg-obsidian/70 border border-obsidian-border flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-industrial-500"></span>
+                高強度鋼材成型
+              </div>
+              <div class="p-2.5 rounded-lg bg-obsidian/70 border border-obsidian-border flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-industrial-500"></span>
+                精密公差控制
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento 2: 模具產品研發與設計 -->
+          <div class="rounded-2xl bg-obsidian-surface border border-obsidian-border p-7 group hover:border-industrial-500/40 transition-all duration-300 shadow-glow-card reveal">
+            <div class="w-12 h-12 rounded-xl bg-industrial-500/10 border border-industrial-500/30 flex items-center justify-center text-industrial-400 mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+            </div>
+            <span class="text-xs font-mono text-industrial-400 font-semibold tracking-wider">MOLD PRODUCTS</span>
+            <h3 class="text-lg font-bold text-white mt-2 mb-3">精密模具產品</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              自研精密五金模具與連續沖模，從設計開模、試模至量產一貫化作業，有效縮短開發週期並確保模具長效壽命。
+            </p>
+          </div>
+
+          <!-- Bento 3: ISO 9001 品質體系 -->
+          <div class="rounded-2xl bg-gradient-to-br from-obsidian-surface via-obsidian-card to-[#151b2a] border border-industrial-500/30 p-7 group hover:border-industrial-500/60 transition-all duration-300 shadow-glow-amber reveal">
+            <div class="w-12 h-12 rounded-xl bg-industrial-500 text-obsidian flex items-center justify-center font-black mb-6 group-hover:scale-110 transition-transform">
+              ISO
+            </div>
+            <span class="text-xs font-mono text-industrial-400 font-semibold tracking-wider">CERTIFIED FACTORY</span>
+            <h3 class="text-lg font-bold text-white mt-2 mb-3">ISO 9001 合格認證</h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              鴻順工業全廠遵循國際標準品質管理系統，落實進料檢驗 (IQC)、製程檢驗 (IPQC) 與最終出貨檢驗 (FQC)。
+            </p>
+          </div>
+
+          <!-- Bento 4: 設備機台沖壓產線 (大橫卡佔 2 欄) -->
+          <div id="equipment" class="md:col-span-2 rounded-2xl bg-obsidian-surface border border-obsidian-border p-7 group hover:border-industrial-500/40 transition-all duration-300 shadow-glow-card reveal">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono text-industrial-400 font-semibold tracking-wider">EQUIPMENT & MACHINES</span>
+              <span class="px-2.5 py-1 text-[11px] rounded bg-obsidian-border text-slate-300 font-mono">新莊廠區基地</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">完整設備機台配置</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-5">
+              本廠引進多元噸位沖壓設備、模具加工車床、銑床與高精度量測校準儀器，滿足單工程模、複合模至連續沖壓多元製造需求。
+            </p>
+            <div class="p-4 rounded-xl bg-obsidian border border-obsidian-border text-xs text-slate-400 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-industrial-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>多噸位重型連續沖床機組</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-industrial-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>專業精密模具修整研磨站</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-industrial-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>車輛部品專用檢驗治具台</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-industrial-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>安全標準化廠區環境規範</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento 5: 廠區環境與工安 (佔 2 欄) -->
+          <div class="md:col-span-2 rounded-2xl bg-obsidian-surface border border-obsidian-border p-7 group hover:border-industrial-500/40 transition-all duration-300 shadow-glow-card reveal">
+            <span class="text-xs font-mono text-industrial-400 font-semibold tracking-wider">FACILITY ENVIRONMENT</span>
+            <h3 class="text-xl font-bold text-white mt-2 mb-3">廠區環境與動線規劃</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-4">
+              位於新北市新莊區中正路，座落於大台北製造中樞樞紐。廠內貫徹 5S 現場管理原則，原料進出倉、沖壓產線、模具存放區井然有序，保障工安與準時交期。
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="px-3 py-1 text-xs rounded-full bg-industrial-500/10 text-industrial-300 border border-industrial-500/20">📍 新北市新莊區中正路586巷19號</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-slate-800 text-slate-300">週一至週五 08:00 - 17:00</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 最新消息與公司記事 (原站資料精煉) -->
+    <section id="news" class="py-20 px-4 sm:px-6 lg:px-8 border-b border-obsidian-border bg-obsidian-surface/40">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 reveal">
+          <div>
+            <span class="text-xs font-mono font-bold tracking-widest uppercase text-industrial-400">News & Updates</span>
+            <h2 class="text-3xl font-extrabold text-white mt-2">最新消息與技術動態</h2>
+          </div>
+          <p class="text-slate-400 text-sm mt-3 md:mt-0 font-mono">
+            // 精選公司重大里程碑與產品公告
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <!-- 消息 1 -->
+          <article class="p-6 rounded-2xl bg-obsidian-surface border border-obsidian-border hover:border-industrial-500/40 transition duration-300 reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-industrial-400 mb-4">
+                <span>品質認證</span>
+                <time datetime="2018-11-05">2018/11/05</time>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2.5 hover:text-industrial-400 transition-colors">
+                通過 ISO 9001 合格認證廠 (Certified)
+              </h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                鴻順工業全體同仁共同努力，正式順利通過國際 ISO 9001 品質管理體系評鑑，為客戶提供更堅實的品質信任保障。
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-obsidian-border/60 flex items-center text-xs font-semibold text-industrial-400 gap-1">
+              <span>認證合格公告</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <!-- 消息 2 -->
+          <article class="p-6 rounded-2xl bg-obsidian-surface border border-obsidian-border hover:border-industrial-500/40 transition duration-300 reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-industrial-400 mb-4">
+                <span>產品介紹</span>
+                <time datetime="2018-10-17">2018/10/17</time>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2.5 hover:text-industrial-400 transition-colors">
+                車輛中大型部品沖壓製造介紹
+              </h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                發布全新車輛中大型部品製程技術與沖壓量產方案，強化對大型深抽、連續沖壓構件的嚴格品管驗收標準。
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-obsidian-border/60 flex items-center text-xs font-semibold text-industrial-400 gap-1">
+              <span>製程技術檔案</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <!-- 消息 3 -->
+          <article class="p-6 rounded-2xl bg-obsidian-surface border border-obsidian-border hover:border-industrial-500/40 transition duration-300 reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-industrial-400 mb-4">
+                <span>廠區設備</span>
+                <time datetime="2018-10-17">2018/10/17</time>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2.5 hover:text-industrial-400 transition-colors">
+                設備機台升級與產能規格介紹
+              </h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                更新廠區設備機台維護系統與產能配置，全面支援客戶模具打樣、試沖至大規模批量生產之精準度需求。
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-obsidian-border/60 flex items-center text-xs font-semibold text-industrial-400 gap-1">
+              <span>產能機台規格</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 關於我們 & 廠區聯絡資訊整合 -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 border-b border-obsidian-border bg-obsidian">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <span class="text-xs font-mono font-bold tracking-widest uppercase text-industrial-400">About Hung Shuen</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+            深耕重工製造工藝<br>值得信賴的模具夥伴
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            鴻順工業股份有限公司立足於新莊，專精於車輛金屬沖壓構件與各類型精密模具產品製造。我們秉持嚴格的專業態度，從模具前期結構評估、模流概念分析、到沖壓機台模具架設測試，以高規格品管與敏捷配合度，協助客戶縮短產品上市時程。
+          </p>
+
+          <div class="space-y-3 pt-2 font-mono text-xs sm:text-sm text-slate-300">
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-obsidian-surface border border-obsidian-border">
+              <span class="text-industrial-400 font-bold shrink-0">電話：</span>
+              <span>886-2-29026075</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-obsidian-surface border border-obsidian-border">
+              <span class="text-industrial-400 font-bold shrink-0">傳真：</span>
+              <span>886-2-29036719</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-obsidian-surface border border-obsidian-border">
+              <span class="text-industrial-400 font-bold shrink-0">信箱：</span>
+              <span class="text-amber-200">hong.shun104@msa.hinet.net</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-obsidian-surface border border-obsidian-border">
+              <span class="text-industrial-400 font-bold shrink-0">廠址：</span>
+              <span>新北市新莊區中正路586巷19號（週一至週五 08:00-17:00）</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 30 秒線上快速詢價表單 -->
+        <div id="inquiry" class="lg:col-span-6 reveal">
+          <div class="rounded-2xl bg-obsidian-surface border border-industrial-500/30 p-8 shadow-2xl relative">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <span class="text-xs font-mono font-bold tracking-wider text-industrial-400 uppercase">Online Quotation</span>
+                <h3 class="text-xl font-bold text-white mt-1">30 秒模具與沖壓零件快速詢價</h3>
+              </div>
+              <span class="p-2 rounded-lg bg-industrial-500/10 text-industrial-400 border border-industrial-500/20">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              </span>
+            </div>
+
+            <form id="quick-inquiry-form" class="space-y-4" onsubmit="handleInquirySubmit(event)">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">貴公司名稱 *</label>
+                  <input type="text" required placeholder="例如：台灣汽配製造股份有限公司" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">聯絡人姓名 *</label>
+                  <input type="text" required placeholder="陳先生 / 林小姐" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">聯絡電話 / 手機 *</label>
+                  <input type="tel" required placeholder="0912-345-678 或 (02)..." class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-slate-300 mb-1.5">電子信箱 *</label>
+                  <input type="email" required placeholder="service@yourcompany.com" class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">需求項目類型</label>
+                <select class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+                  <option>車輛中大型部品沖壓加工</option>
+                  <option>精密沖壓模具開發 / 開模製造</option>
+                  <option>設備機台代工 / 樣品試模打樣</option>
+                  <option>廠區參訪洽商 / 合作交流</option>
+                  <option>其他工業五金加工需求</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">規格細節或需求備註</label>
+                <textarea rows="3" placeholder="請填寫材質規格（如鍍鋅板、冷軋鋼板）、月需求預估量或圖面評估需求..." class="w-full px-3.5 py-2.5 rounded-lg bg-obsidian border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition resize-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-industrial-500 hover:bg-industrial-400 text-obsidian font-bold text-sm tracking-wide shadow-glow-amber transition duration-200">
+                送出鴻順工業詢價單（24 小時內專人回覆）
+              </button>
+
+              <p class="text-[11px] text-center text-slate-400 font-mono">
+                ※ 支援提供 2D/3D CAD 圖檔至 hong.shun104@msa.hinet.net 直接進行模具技術評估
+              </p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 網站設計團隊回信區塊（重要必要區塊） -->
+    <section id="hire-designer" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-obsidian-surface to-[#0a0f1c] border-b border-industrial-500/30">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-industrial-500/20 text-industrial-400 text-xs font-semibold border border-industrial-500/30 mb-4">
+            🚀 官方網站現代化升級專案委託
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">喜歡這份為「鴻順工業」量身打造的極致風格嗎？</h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-3">
+            由頂級精品數位總監親自規劃，提供企業專屬高質感品牌形象、流暢 RWD、極速載入與完整的 Google SEO / AI 搜尋架構。歡迎立即聯繫洽談！
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-obsidian border border-industrial-500/30 p-8 sm:p-10 shadow-2xl relative overflow-hidden reveal">
+          <div class="flex flex-col sm:flex-row items-center justify-between pb-8 mb-8 border-b border-obsidian-border gap-4">
+            <div>
+              <div class="text-xs text-slate-400 font-mono uppercase tracking-wider">Direct Contact Email</div>
+              <div class="text-xl sm:text-2xl font-extrabold text-industrial-400 font-mono">allanlinallan@gmail.com</div>
+            </div>
+            <div class="px-4 py-2 rounded-xl bg-industrial-500/10 border border-industrial-500/20 text-industrial-300 text-xs font-medium">
+              ⚡ 設計師直屬通道 • 24 小時內回覆排程
+            </div>
+          </div>
+
+          <!-- 回信表單 -->
+          <form id="contact-designer-form" class="space-y-5" onsubmit="event.preventDefault();">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-2">公司名稱</label>
+                <input type="text" id="dev-company" value="鴻順工業股份有限公司" class="w-full px-4 py-3 rounded-xl bg-obsidian-surface border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-2">聯絡人姓名 *</label>
+                <input type="text" id="dev-name" placeholder="例如：王經理 / 李專員" class="w-full px-4 py-3 rounded-xl bg-obsidian-surface border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-2">聯絡電話（建議填寫）</label>
+                <input type="tel" id="dev-phone" placeholder="例如：(02) 2902-6075 或 手機" class="w-full px-4 py-3 rounded-xl bg-obsidian-surface border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-2">預計升級需求</label>
+                <select id="dev-type" class="w-full px-4 py-3 rounded-xl bg-obsidian-surface border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition">
+                  <option value="官網全新改版升級（採用此展示風格）">官網全新改版升級（採用此展示風格）</option>
+                  <option value="手機版 RWD 與 HTTPS 安全升級">手機版 RWD 與 HTTPS 安全升級</option>
+                  <option value="多語系拓展與模具產品型錄系統">多語系拓展與模具產品型錄系統</option>
+                  <option value="長期品牌數位顧問合作">長期品牌數位顧問合作</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-2">專案需求說明或期望時程</label>
+              <textarea id="dev-notes" rows="3" placeholder="請簡述您的需求，例如：希望更換老舊網站、增加新機台介紹、或預計於何時上線..." class="w-full px-4 py-3 rounded-xl bg-obsidian-surface border border-obsidian-border text-white text-sm focus:outline-none focus:border-industrial-500 transition resize-none"></textarea>
+            </div>
+
+            <!-- 雙按鈕：Gmail 網頁版 / 預設郵件用戶端 -->
+            <div class="pt-3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <button type="button" onclick="sendViaGmail()" class="w-full py-4 rounded-xl bg-industrial-500 hover:bg-industrial-400 text-obsidian font-bold text-sm flex items-center justify-center gap-2 shadow-glow-amber transition-all duration-200">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L12 9.5l8.073-6.007C21.69 2.28 24 3.434 24 5.457z"/>
+                </svg>
+                <span>用 Gmail 網頁版一鍵回信</span>
+              </button>
+
+              <button type="button" onclick="sendViaMailto()" class="w-full py-4 rounded-xl bg-obsidian-surface hover:bg-obsidian-card text-slate-200 border border-obsidian-border hover:border-industrial-500 font-bold text-sm flex items-center justify-center gap-2 transition-all duration-200">
+                <svg class="w-5 h-5 text-industrial-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                <span>使用預設信箱寄出</span>
+              </button>
+            </div>
+            
+            <p class="text-[11px] text-center text-slate-400 font-mono">
+              點擊後將自動將表單內容帶入您的信件草稿，可自行微調後一鍵發送！
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 頁腳 FOOTER -->
+  <footer class="bg-[#04060c] border-t border-obsidian-border text-slate-400 py-12 px-4 sm:px-6 lg:px-8 text-xs">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      
+      <div class="flex items-center gap-3">
+        <div class="w-7 h-7 rounded bg-industrial-500 text-obsidian font-bold flex items-center justify-center text-xs">
+          HS
+        </div>
+        <div>
+          <p class="text-slate-200 font-semibold text-sm">鴻順工業股份有限公司</p>
+          <p class="text-slate-400 font-mono text-[11px]">HUNG SHUEN INDUSTRY CO., LTD. • 統編合法登記</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-6 font-medium text-slate-300">
+        <a href="#about" class="hover:text-industrial-400 transition">關於我們</a>
+        <a href="#equipment" class="hover:text-industrial-400 transition">設備機台</a>
+        <a href="#products" class="hover:text-industrial-400 transition">模具產品</a>
+        <a href="#news" class="hover:text-industrial-400 transition">最新消息</a>
+        <a href="#about" class="hover:text-industrial-400 transition">廠區環境</a>
+        <a href="#inquiry" class="hover:text-industrial-400 transition">聯絡我們</a>
+      </div>
+
+      <div class="text-center md:text-right font-mono text-slate-400 text-[11px] space-y-1">
+        <p>Copyright &copy; 鴻順工業股份有限公司 All Rights Reserved.</p>
+        <p class="text-slate-400">設計概念重構由資深網站架構師精緻呈現</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- 手機版底部固定毛玻璃 CTA 列 -->
+  <aside class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-obsidian/95 backdrop-blur-lg border-t border-obsidian-border px-4 py-3 flex items-center justify-between gap-3 shadow-2xl">
+    <a href="tel:0229026075" class="flex-1 py-2.5 px-3 rounded-lg bg-obsidian-surface border border-obsidian-border text-center text-xs font-bold text-slate-200 flex items-center justify-center gap-1.5">
+      <svg class="w-3.5 h-3.5 text-industrial-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      電話直撥
+    </a>
+    <a href="#inquiry" class="flex-1 py-2.5 px-3 rounded-lg bg-industrial-500 text-obsidian text-center text-xs font-bold shadow-glow-amber flex items-center justify-center gap-1.5">
+      <span>線上快速詢價</span>
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+    </a>
+  </aside>
+
+  <!-- JavaScript 交互腳本 -->
+  <script>
+    // 1. IntersectionObserver 流暢淡入動畫
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.12
+      };
+
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    });
+
+    // 2. 30 秒詢價表單提示
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      alert('【預覽展示提示】\n感謝您的送出！在正式上線版本中，此表單將直接透過加密 API 發送通知至鴻順工業專屬業務信箱 (hong.shun104@msa.hinet.net) 與 LINE Notify！');
+    }
+
+    // 3. 網頁設計團隊回信信件組裝邏輯
+    function buildMailData() {
+      const company = document.getElementById('dev-company').value.trim() || '鴻順工業股份有限公司';
+      const name = document.getElementById('dev-name').value.trim() || '未填寫姓名';
+      const phone = document.getElementById('dev-phone').value.trim() || '未填寫電話';
+      const type = document.getElementById('dev-type').value;
+      const notes = document.getElementById('dev-notes').value.trim() || '無特別說明';
+      const currentUrl = window.location.href;
+
+      const subject = `【網站改版洽詢】我有興趣請貴公司幫我做網站 - ${company}`;
+      const body = `您好，
+
+我對貴團隊為「${company}」設計的新版官網概念版型非常感興趣，希望進一步了解製作報價與時程規劃：
+
+【聯絡資訊】
+• 公司名稱：${company}
+• 聯絡人：${name}
+• 聯絡電話：${phone}
+• 需求項目：${type}
+
+【詳細需求說明】
+${notes}
+
+【參考概念頁網址】
+${currentUrl}
+
+期待您的回信與聯繫，謝謝！`;
+
+      return {
+        recipient: 'allanlinallan@gmail.com',
+        subject: encodeURIComponent(subject),
+        body: encodeURIComponent(body)
+      };
+    }
+
+    function sendViaGmail() {
+      const mail = buildMailData();
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${mail.recipient}&su=${mail.subject}&body=${mail.body}`;
+      window.open(gmailUrl, '_blank');
+    }
+
+    function sendViaMailto() {
+      const mail = buildMailData();
+      window.location.href = `mailto:${mail.recipient}?subject=${mail.subject}&body=${mail.body}`;
+    }
+  </script>
+</body>
+</html>
