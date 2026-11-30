@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>易寬建築室內設計｜Vaste Interior Design — 現代純粹美學建築雜誌級概念官網</title>
+  <meta name="description" content="易寬建築室內設計：我們不隨波逐流，也並不依然故我。反應空間本質，注重細節呈現。設計是生活本質與美學見地的總和，創造寬舒尺度與歷久彌新的空間場域。">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#18181B',
+            champagne: '#D6C7B2',
+            champagneDark: '#B8A892',
+            champagneLight: '#F5F2EB',
+            deepAsh: '#121215',
+            stoneBorder: '#27272A',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            serif: ['Cinzel', '"Noto Sans TC"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* 雜誌感版面微細設定 */
+    ::selection {
+      background-color: #D6C7B2;
+      color: #18181B;
+    }
+    
+    .text-balance {
+      text-wrap: balance;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .editorial-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(214, 199, 178, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(214, 199, 178, 0.03) 1px, transparent 1px);
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "InteriorDesignStudio",
+    "name": "易寬建築室內設計",
+    "alternateName": "Vaste Interior Design",
+    "url": "https://vaste.com.tw",
+    "logo": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85",
+    "email": "vaste@hotmail.com.tw",
+    "description": "設計是生活本質與美學見地的總和。易寬建築室內設計專注於住宅空間、商業場域、品牌概念空間規劃。",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "TW"
+    },
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "建築量體規劃與室內空間設計"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "商業空間美學塑造 (Fascino Coffee, 創亞國際辦公室, 憲賣咖啡)"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-charcoal text-[#E4E4E7] font-sans antialiased overflow-x-hidden selection:bg-champagne selection:text-charcoal editorial-grid">
+
+  <!-- TOP BAR: 概念預覽提示橫幅 -->
+  <aside aria-label="概念預覽橫幅" class="relative z-50 bg-[#0F0F12] border-b border-stoneBorder/80 px-4 py-2.5 text-xs text-stone-300">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-champagne animate-ping"></span>
+        <span class="text-champagne font-medium tracking-wide">✨ 專為【易寬建築室內設計 Vaste】客製之新版 RWD 官網概念預覽（升級 HTTPS / 手機版體驗 / 建築雜誌美學架構）</span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 px-3 py-1 bg-champagne text-charcoal font-semibold rounded hover:bg-white transition-colors duration-200 shadow-sm shrink-0">
+        <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+        <span>喜歡此版型？點此聯絡製作</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-charcoal/85 backdrop-blur-md border-b border-stoneBorder/60 transition-all">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- 品牌識別 -->
+      <a href="#" class="group flex flex-col">
+        <span class="font-serif text-xl sm:text-2xl tracking-[0.25em] text-champagne group-hover:text-white transition-colors">VASTE</span>
+        <span class="text-[10px] tracking-[0.28em] text-stone-400 font-light">易寬建築室內設計</span>
+      </a>
+
+      <!-- 桌面導航選單 -->
+      <nav class="hidden md:flex items-center gap-8 text-sm tracking-wider font-light text-stone-300">
+        <a href="#about" class="hover:text-champagne transition-colors">關於易寬</a>
+        <a href="#portfolio" class="hover:text-champagne transition-colors">代表作品</a>
+        <a href="#philosophy" class="hover:text-champagne transition-colors">設計核心</a>
+        <a href="#service" class="hover:text-champagne transition-colors">服務流程</a>
+        <a href="#contact-quote" class="hover:text-champagne transition-colors">預約洽詢</a>
+      </nav>
+
+      <!-- 快速聯絡按鈕 -->
+      <div class="hidden sm:flex items-center gap-4">
+        <a href="mailto:vaste@hotmail.com.tw" class="text-xs text-stone-400 hover:text-champagne flex items-center gap-1.5 transition-colors">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-champagne"></i>
+          <span>vaste@hotmail.com.tw</span>
+        </a>
+        <a href="#contact-quote" class="px-4 py-2 border border-champagne/40 text-champagne hover:bg-champagne hover:text-charcoal text-xs tracking-widest uppercase transition-all duration-300">
+          Inquire Now
+        </a>
+      </div>
+
+      <!-- 行動版選單按鈕 -->
+      <button id="mobile-menu-btn" aria-label="開啟選單" class="md:hidden text-stone-300 p-2 focus:outline-none">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- 行動版下拉導航 -->
+    <div id="mobile-menu" class="hidden md:hidden border-b border-stoneBorder bg-deepAsh px-6 py-4 space-y-3 text-sm">
+      <a href="#about" class="block text-stone-300 hover:text-champagne py-1.5">ABOUT 關於易寬</a>
+      <a href="#portfolio" class="block text-stone-300 hover:text-champagne py-1.5">PORTFOLIO 易寬作品</a>
+      <a href="#philosophy" class="block text-stone-300 hover:text-champagne py-1.5">PHILOSOPHY 美學見地</a>
+      <a href="#service" class="block text-stone-300 hover:text-champagne py-1.5">SERVICE 服務流程</a>
+      <a href="#contact-quote" class="block text-champagne font-medium py-1.5">CONTACT 快速詢價</a>
+      <div class="pt-2 border-t border-stoneBorder text-xs text-stone-400 flex items-center justify-between">
+        <span>LINE / 信箱預約專線</span>
+        <a href="mailto:vaste@hotmail.com.tw" class="text-champagne underline">vaste@hotmail.com.tw</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION: 電影級建築美學氛圍 -->
+  <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-12 pb-24">
+    <!-- 背景 Ambient Mesh 漸層 -->
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-champagne/10 rounded-full blur-[130px] opacity-60"></div>
+      <div class="absolute bottom-10 right-10 w-[400px] h-[300px] bg-stone-700/20 rounded-full blur-[100px] opacity-40"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- 左側主標語與品牌哲思 -->
+        <div class="lg:col-span-7 space-y-8 reveal">
+          <div class="inline-flex items-center gap-3 px-3 py-1 rounded-full border border-champagne/30 bg-champagne/5 backdrop-blur-sm text-champagne text-xs tracking-widest uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>
+            AESTHETICS &bull; ARCHITECTURE &bull; INTERIOR
+          </div>
+
+          <div class="space-y-4">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-[1.25]">
+              設計是<span class="font-normal text-champagne">「生活本質」</span><br class="hidden sm:inline">
+              與<span class="font-normal text-champagne">「美學見地」</span>的總和
+            </h1>
+            <p class="text-stone-400 text-base sm:text-lg max-w-xl font-light leading-relaxed text-balance">
+              我們不隨波逐流，也並不依然故我。<br>
+              易寬建築室內設計反應空間本質，在有限的量體條件內，創造寬舒尺度與理想生活，實踐為歷久彌新的美學場域。
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#portfolio" class="px-8 py-3.5 bg-champagne text-charcoal font-medium text-sm tracking-wider uppercase hover:bg-white transition-all duration-300 shadow-lg shadow-champagne/10">
+              瀏覽代表作 EXPLORE
+            </a>
+            <a href="#contact-quote" class="px-7 py-3.5 border border-stoneBorder text-stone-300 text-sm tracking-wider hover:border-champagne hover:text-champagne transition-all duration-300">
+              預約個案諮詢
+            </a>
+          </div>
+
+          <!-- 原站核心價值維度 -->
+          <div class="grid grid-cols-3 gap-6 pt-6 border-t border-stoneBorder/80 max-w-lg">
+            <div>
+              <p class="font-serif text-champagne text-sm tracking-wider">AESTHETICS</p>
+              <p class="text-xs text-stone-400 mt-1">原創美學落實</p>
+            </div>
+            <div>
+              <p class="font-serif text-champagne text-sm tracking-wider">INTERACT</p>
+              <p class="text-xs text-stone-400 mt-1">深層雙向對話</p>
+            </div>
+            <div>
+              <p class="font-serif text-champagne text-sm tracking-wider">COMMUNICATE</p>
+              <p class="text-xs text-stone-400 mt-1">具體成果實踐</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側高質感視覺卡片與懸浮建築細節 -->
+        <div class="lg:col-span-5 relative reveal">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- 外層邊框與主圖裝飾 -->
+            <div class="relative overflow-hidden border border-champagne/30 p-2 bg-deepAsh/50 shadow-2xl">
+              <div class="overflow-hidden aspect-[4/5] relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" 
+                  alt="易寬建築室內設計實績空間" 
+                  class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-out"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6 text-white">
+                  <span class="text-xs tracking-widest text-champagne uppercase font-serif">Selected Archive</span>
+                  <h3 class="text-lg font-light tracking-wide mt-1">光影與構築尺度的高雅收束</h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- 浮動品質信賴卡片 (Glassmorphism) -->
+            <div class="absolute -bottom-6 -left-6 sm:-left-8 bg-charcoal/95 border border-champagne/30 backdrop-blur-md p-4 sm:p-5 shadow-xl max-w-[240px]">
+              <div class="flex items-center gap-3">
+                <div class="p-2.5 bg-champagne/10 text-champagne rounded">
+                  <i data-lucide="compass" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-stone-400">空間量體定制</div>
+                  <div class="text-sm font-medium text-white">歷久彌新美學場域</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute -top-4 -right-4 bg-charcoal/90 border border-stoneBorder px-4 py-2 hidden sm:block">
+              <span class="text-[11px] font-serif tracking-[0.2em] text-champagne">VASTE INTERIORS</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO GRID: 核心優勢與經典案例 (便當盒非對稱佈局) -->
+  <section id="portfolio" class="py-24 border-t border-stoneBorder/60 bg-deepAsh/40">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- 區塊前導文案 -->
+      <div class="max-w-2xl mb-16 reveal">
+        <span class="text-champagne font-serif text-xs tracking-[0.25em] uppercase">PORTFOLIO & CORE PHILOSOPHY</span>
+        <h2 class="text-2xl sm:text-4xl font-light text-white mt-2 tracking-tight">
+          精選代表作品與空間主張
+        </h2>
+        <p class="text-stone-400 mt-3 text-sm sm:text-base font-light">
+          反應空間本質，注重細節呈現。無論是極致精品的商業空間或內斂沉靜的私宅，我們皆以純粹架構構築永恆。
+        </p>
+      </div>
+
+      <!-- 便當盒非對稱網格 (Bento Grid) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        
+        <!-- Bento 1: 標竿代表作 - Fascino Coffee (佔 2 欄寬) -->
+        <div class="md:col-span-2 lg:col-span-2 bg-[#1C1C21] border border-stoneBorder p-8 rounded-none relative group overflow-hidden flex flex-col justify-between reveal">
+          <div class="absolute inset-0 bg-gradient-to-br from-champagne/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <span class="text-xs font-serif tracking-widest text-champagne border-b border-champagne/40 pb-1">COMMERCIAL PROJECT</span>
+              <span class="text-xs text-stone-400 font-mono">01 / FEATURED</span>
+            </div>
+            <h3 class="text-2xl font-light text-white group-hover:text-champagne transition-colors">Fascino Coffee</h3>
+            <p class="text-stone-400 text-sm mt-3 leading-relaxed">
+              透過光影折射與溫潤選材，打破商業空間的冰冷界線，將咖啡醇香轉化為沉浸式美學體驗。以精煉線條詮釋摩登而溫暖的聚所。
+            </p>
+          </div>
+          <div class="mt-8 pt-6 border-t border-stoneBorder flex items-center justify-between">
+            <span class="text-xs text-stone-400 tracking-wider">VIEW PROJECT DISCOVER</span>
+            <span class="w-8 h-8 rounded-full border border-champagne/40 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-charcoal transition-all">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Bento 2: 標竿代表作 - 創亞國際辦公室 (佔 1 欄或 2 欄) -->
+        <div class="md:col-span-1 lg:col-span-2 bg-[#1C1C21] border border-stoneBorder p-8 rounded-none relative group overflow-hidden flex flex-col justify-between reveal">
+          <div class="absolute inset-0 bg-gradient-to-br from-champagne/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <span class="text-xs font-serif tracking-widest text-champagne border-b border-champagne/40 pb-1">HEADQUARTERS</span>
+              <span class="text-xs text-stone-400 font-mono">02 / WORKPLACE</span>
+            </div>
+            <h3 class="text-2xl font-light text-white group-hover:text-champagne transition-colors">創亞國際辦公室</h3>
+            <p class="text-stone-400 text-sm mt-3 leading-relaxed">
+              理性秩序與流暢動線的精準結合。在有限量體內創造寬舒的團隊協作尺度，體現企業格局與沉穩見地。
+            </p>
+          </div>
+          <div class="mt-8 pt-6 border-t border-stoneBorder flex items-center justify-between">
+            <span class="text-xs text-stone-400 tracking-wider">VIEW PROJECT DISCOVER</span>
+            <span class="w-8 h-8 rounded-full border border-champagne/40 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-charcoal transition-all">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Bento 3: 標竿代表作 - 憲賣咖啡 -->
+        <div class="md:col-span-1 lg:col-span-2 bg-[#1C1C21] border border-stoneBorder p-8 rounded-none relative group overflow-hidden flex flex-col justify-between reveal">
+          <div class="absolute inset-0 bg-gradient-to-br from-champagne/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <span class="text-xs font-serif tracking-widest text-champagne border-b border-champagne/40 pb-1">HOSPITALITY DESIGN</span>
+              <span class="text-xs text-stone-400 font-mono">03 / URBAN SPACE</span>
+            </div>
+            <h3 class="text-2xl font-light text-white group-hover:text-champagne transition-colors">憲賣咖啡</h3>
+            <p class="text-stone-400 text-sm mt-3 leading-relaxed">
+              北歐生活意念與在地街廓的溫雅融合。保留材料的原生紋理，創造城市中能放鬆呼吸的日常美學容器。
+            </p>
+          </div>
+          <div class="mt-8 pt-6 border-t border-stoneBorder flex items-center justify-between">
+            <span class="text-xs text-stone-400 tracking-wider">VIEW PROJECT DISCOVER</span>
+            <span class="w-8 h-8 rounded-full border border-champagne/40 flex items-center justify-center text-champagne group-hover:bg-champagne group-hover:text-charcoal transition-all">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Bento 4: 設計準則 (數據與信賴卡片) -->
+        <div class="md:col-span-2 lg:col-span-2 bg-gradient-to-br from-[#1F1F26] to-[#141418] border border-champagne/30 p-8 rounded-none flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center gap-2 text-champagne mb-4">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+              <span class="text-xs tracking-widest font-serif">BUILD THE BEST TRUST</span>
+            </div>
+            <h4 class="text-xl font-light text-white leading-snug">
+              「我們不隨波逐流，也並不依然故我。」
+            </h4>
+            <p class="text-stone-300 text-sm mt-3 font-light leading-relaxed">
+              Communicate original design concept and concrete results after interactive communication. 
+              每一次雙向溝通，皆是為成就歷久彌新的空間本質。
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 pt-6 border-t border-stoneBorder/60 mt-6">
+            <div>
+              <span class="text-2xl font-serif text-champagne">100%</span>
+              <p class="text-xs text-stone-400 mt-0.5">原創細節定制實踐</p>
+            </div>
+            <div>
+              <span class="text-2xl font-serif text-champagne">Vaste</span>
+              <p class="text-xs text-stone-400 mt-0.5">專業建築室內團隊</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY & ABOUT SECTION -->
+  <section id="about" class="py-24 relative overflow-hidden border-t border-stoneBorder/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div class="text-xs font-serif text-champagne tracking-[0.25em] uppercase">ABOUT VASTE</div>
+          <h2 class="text-3xl sm:text-4xl font-light text-white tracking-tight leading-snug">
+            關於易寬建築室內設計
+          </h2>
+          <div class="w-12 h-[1px] bg-champagne"></div>
+          <p class="text-stone-300 text-sm sm:text-base font-light leading-relaxed">
+            易寬深信，空間並非單純的建材堆砌，而是承載居者生命脈絡的容器。
+          </p>
+          <p class="text-stone-400 text-sm font-light leading-relaxed">
+            我們在有限的量體條件內，創造寬舒尺度與理想生活，藉此打開無限的設計想像，實踐為歷久彌新的美學場域。從概念發想、嚴謹圖面整合到現場工藝落實，每一步驟均以最高的建築標準自我要求。
+          </p>
+          <div class="pt-2">
+            <span class="inline-block text-xs tracking-widest text-champagne font-mono border border-champagne/30 px-3 py-1.5">
+              ESTABLISHED WITH EXCELLENCE
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-6 reveal">
+          
+          <div class="p-6 bg-deepAsh border border-stoneBorder hover:border-champagne/50 transition-colors">
+            <div class="w-10 h-10 rounded bg-champagne/10 flex items-center justify-center text-champagne mb-4">
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base text-white font-medium mb-2">AESTHETICS</h3>
+            <p class="text-xs text-stone-400 leading-relaxed">
+              原創美學落實。跳脫形式主義，專注光影、材質與空間比例的和諧對話。
+            </p>
+          </div>
+
+          <div class="p-6 bg-deepAsh border border-stoneBorder hover:border-champagne/50 transition-colors">
+            <div class="w-10 h-10 rounded bg-champagne/10 flex items-center justify-center text-champagne mb-4">
+              <i data-lucide="messages-square" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base text-white font-medium mb-2">INTERACT</h3>
+            <p class="text-xs text-stone-400 leading-relaxed">
+              雙向互動溝通。仔細傾聽業主真實機能訴求，深化生活本質的梳理。
+            </p>
+          </div>
+
+          <div class="p-6 bg-deepAsh border border-stoneBorder hover:border-champagne/50 transition-colors">
+            <div class="w-10 h-10 rounded bg-champagne/10 flex items-center justify-center text-champagne mb-4">
+              <i data-lucide="hammer" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-base text-white font-medium mb-2">COMMUNICATE</h3>
+            <p class="text-xs text-stone-400 leading-relaxed">
+              具體工藝實踐。將抽象概念無瑕轉化為精準實體工程與細緻節點。
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE PROCESS: 服務流程 -->
+  <section id="service" class="py-24 bg-deepAsh border-t border-stoneBorder/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-xl mx-auto mb-16 reveal">
+        <span class="text-champagne font-serif text-xs tracking-[0.25em] uppercase">DESIGN WORKFLOW</span>
+        <h2 class="text-3xl font-light text-white mt-2">嚴謹的服務流程</h2>
+        <p class="text-stone-400 text-sm mt-2">從初次傾聽到落實驗收，每一步驟皆有章可循</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 reveal">
+        <div class="relative p-6 border-l md:border-l-0 md:border-t border-champagne/40 bg-charcoal/50">
+          <span class="font-serif text-champagne text-2xl">01</span>
+          <h3 class="text-base font-medium text-white mt-3">初步洽談與現勘</h3>
+          <p class="text-xs text-stone-400 mt-2 leading-relaxed">了解空間現況、機能需求、預算規劃與生活美學風格定位。</p>
+        </div>
+
+        <div class="relative p-6 border-l md:border-l-0 md:border-t border-champagne/40 bg-charcoal/50">
+          <span class="font-serif text-champagne text-2xl">02</span>
+          <h3 class="text-base font-medium text-white mt-3">概念提案與平面規劃</h3>
+          <p class="text-xs text-stone-400 mt-2 leading-relaxed">動線梳理、空間量體劃分、材質光影概念整合與雙向溝通。</p>
+        </div>
+
+        <div class="relative p-6 border-l md:border-l-0 md:border-t border-champagne/40 bg-charcoal/50">
+          <span class="font-serif text-champagne text-2xl">03</span>
+          <h3 class="text-base font-medium text-white mt-3">細部設計與工料確認</h3>
+          <p class="text-xs text-stone-400 mt-2 leading-relaxed">精確施工圖繪製、水電立面剖面、選樣確認與透明報價單。</p>
+        </div>
+
+        <div class="relative p-6 border-l md:border-l-0 md:border-t border-champagne/40 bg-charcoal/50">
+          <span class="font-serif text-champagne text-2xl">04</span>
+          <h3 class="text-base font-medium text-white mt-3">精工監造與完美交付</h3>
+          <p class="text-xs text-stone-400 mt-2 leading-relaxed">現場工藝嚴格把關、進度回報、完工驗收與完善保固服務。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 30 SECONDS RAPID INQUIRY FORM: 線上快速洽詢 -->
+  <section id="contact-quote" class="py-24 border-t border-stoneBorder/60 bg-charcoal relative">
+    <div class="max-w-4xl mx-auto px-6 reveal">
+      
+      <div class="text-center space-y-3 mb-12">
+        <span class="text-champagne font-serif text-xs tracking-[0.25em] uppercase">GET IN TOUCH</span>
+        <h2 class="text-3xl font-light text-white">30 秒空間需求快速諮詢</h2>
+        <p class="text-stone-400 text-sm">We will be pleased to serve you. 填寫需求，易寬設計團隊將於 24 小時內專人聯繫。</p>
+      </div>
+
+      <form id="inquiry-form" class="bg-deepAsh border border-stoneBorder p-8 sm:p-10 shadow-2xl space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-xs text-stone-300 tracking-wider mb-2">您的姓名 / 貴賓稱呼 *</label>
+            <input type="text" required placeholder="例如：林先生 / 戴小姐" class="w-full bg-[#18181C] border border-stoneBorder focus:border-champagne px-4 py-3 text-sm text-white focus:outline-none transition-colors">
+          </div>
+          <div>
+            <label class="block text-xs text-stone-300 tracking-wider mb-2">聯絡電話 / 手機 *</label>
+            <input type="tel" required placeholder="例如：0912-345-678" class="w-full bg-[#18181C] border border-stoneBorder focus:border-champagne px-4 py-3 text-sm text-white focus:outline-none transition-colors">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-xs text-stone-300 tracking-wider mb-2">空間類型</label>
+            <select class="w-full bg-[#18181C] border border-stoneBorder focus:border-champagne px-4 py-3 text-sm text-stone-300 focus:outline-none transition-colors">
+              <option>住宅空間 (新成屋 / 預售客變)</option>
+              <option>老屋翻新 / 住宅改建</option>
+              <option>商業場域 (餐飲 / 咖啡店 / 零售)</option>
+              <option>企業總部 / 創亞級辦公室規劃</option>
+              <option>建築外觀與整體量體規劃</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-stone-300 tracking-wider mb-2">空間座落地區與預估坪數</label>
+            <input type="text" placeholder="例如：台中市西區 / 約 45 坪" class="w-full bg-[#18181C] border border-stoneBorder focus:border-champagne px-4 py-3 text-sm text-white focus:outline-none transition-colors">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs text-stone-300 tracking-wider mb-2">初步需求說明與預算預估</label>
+          <textarea rows="4" placeholder="請簡述您的空間規劃期待、預計動工時間或特定偏好風格..." class="w-full bg-[#18181C] border border-stoneBorder focus:border-champagne px-4 py-3 text-sm text-white focus:outline-none transition-colors resize-none"></textarea>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+          <div class="text-xs text-stone-400 flex items-center gap-2">
+            <i data-lucide="lock" class="w-4 h-4 text-champagne"></i>
+            <span>資料受保護，亦可直接來信 vaste@hotmail.com.tw</span>
+          </div>
+          <button type="submit" class="w-full sm:w-auto px-8 py-3.5 bg-champagne text-charcoal font-medium text-sm tracking-widest uppercase hover:bg-white transition-all duration-300">
+            送出洽詢需求
+          </button>
+        </div>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- 聯繫網站設計團隊回信表單 (SPEC 要求 id="hire-designer") -->
+  <section id="hire-designer" class="py-24 bg-[#101014] border-t-2 border-champagne/40 relative">
+    <div class="max-w-4xl mx-auto px-6 reveal">
+      
+      <div class="border border-champagne/40 bg-charcoal/90 p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+        <!-- 裝飾背景文字 -->
+        <div class="absolute -right-10 -bottom-10 text-[120px] font-serif text-stone-800/20 select-none pointer-events-none">DESIGN</div>
+        
+        <div class="relative z-10 space-y-4 mb-8">
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-champagne/10 text-champagne text-xs font-mono tracking-wider rounded">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            WEB ARCHITECT &bull; TAILORED PROPOSAL
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-light text-white">喜歡為【易寬建築室內設計】打造的新版官網？</h2>
+          <p class="text-stone-300 text-sm leading-relaxed">
+            這份概念預覽專為強化品牌雜誌級美感、行動裝置體驗與 Google 搜尋收錄而打造。<br>
+            若您認同此視覺高度，歡迎隨時透過下方表單一鍵寄信給設計師（<span class="text-champagne font-mono">allanlinallan@gmail.com</span>），我們即可啟動客製實裝。
+          </p>
+        </div>
+
+        <!-- 串聯 Gmail / Mailto 雙按鈕表單 -->
+        <div class="space-y-5 relative z-10">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs text-stone-300 mb-1.5">貴公司名稱</label>
+              <input id="hd-company" type="text" value="易寬建築室內設計｜Vaste Interior Design" class="w-full bg-[#18181C] border border-stoneBorder px-3.5 py-2.5 text-sm text-white focus:border-champagne focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs text-stone-300 mb-1.5">聯絡人稱呼</label>
+              <input id="hd-name" type="text" placeholder="例如：張總監 / 專案負責人" class="w-full bg-[#18181C] border border-stoneBorder px-3.5 py-2.5 text-sm text-white focus:border-champagne focus:outline-none">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs text-stone-300 mb-1.5">聯絡電話（建議填寫）</label>
+              <input id="hd-phone" type="tel" placeholder="例如：0900-000-000" class="w-full bg-[#18181C] border border-stoneBorder px-3.5 py-2.5 text-sm text-white focus:border-champagne focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs text-stone-300 mb-1.5">設計師收件信箱</label>
+              <input type="text" disabled value="allanlinallan@gmail.com" class="w-full bg-[#141418] border border-stoneBorder/60 px-3.5 py-2.5 text-sm text-champagne/80 font-mono cursor-not-allowed">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs text-stone-300 mb-1.5">需求說明或想保留調整的細節</label>
+            <textarea id="hd-req" rows="3" class="w-full bg-[#18181C] border border-stoneBorder px-3.5 py-2.5 text-sm text-white focus:border-champagne focus:outline-none resize-none" placeholder="我們希望保留此版型風格，想進一步確認作品相簿整合、實際時程與製作預算..."></textarea>
+          </div>
+
+          <!-- 兩個按鈕：一鍵 Gmail 網頁版 + 預設信箱 mailto -->
+          <div class="pt-3 flex flex-col sm:flex-row gap-4">
+            <button id="btn-gmail" type="button" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-champagne text-charcoal font-semibold text-sm tracking-wider hover:bg-white transition-all shadow-lg shadow-champagne/20">
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+              <span>用 Gmail 網頁版一鍵回信</span>
+            </button>
+            <button id="btn-mailto" type="button" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-champagne text-champagne font-medium text-sm tracking-wider hover:bg-champagne/10 transition-all">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              <span>使用本機預設信箱寄出</span>
+            </button>
+          </div>
+          <p class="text-[11px] text-stone-400 text-center sm:text-left">
+            點擊按鈕將自動把您填寫的公司名稱、聯絡人、電話、需求及本概念頁預覽網址自動帶入信件中，立即展開對話。
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-stoneBorder bg-deepAsh text-stone-400 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+        
+        <div class="md:col-span-2 space-y-4">
+          <div class="font-serif text-2xl tracking-[0.2em] text-white">VASTE INTERIORS</div>
+          <p class="text-xs text-stone-400 max-w-sm leading-relaxed">
+            易寬建築室內設計｜反應空間本質，注重細節呈現。在有限的量體條件內，創造寬舒尺度與理想生活，實踐為歷久彌新的美學場域。
+          </p>
+          <div class="text-xs text-champagne pt-1">
+            Email: <a href="mailto:vaste@hotmail.com.tw" class="underline hover:text-white">vaste@hotmail.com.tw</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-serif tracking-widest text-white uppercase mb-4">Navigation</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#about" class="hover:text-champagne transition-colors">關於易寬 (ABOUT)</a></li>
+            <li><a href="#portfolio" class="hover:text-champagne transition-colors">易寬作品 (PORTFOLIO)</a></li>
+            <li><a href="#service" class="hover:text-champagne transition-colors">服務流程 (SERVICE)</a></li>
+            <li><a href="#contact-quote" class="hover:text-champagne transition-colors">聯絡我們 (CONTACT)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-serif tracking-widest text-white uppercase mb-4">Official Channels</h4>
+          <p class="text-xs text-stone-400 leading-relaxed mb-3">
+            易寬歡迎住宅委託、店面概念與商用空間設計洽詢。
+          </p>
+          <div class="inline-block px-3 py-1.5 border border-stoneBorder text-xs text-stone-300">
+            慣用聯絡管道：LINE 專屬對談
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-stoneBorder/60 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-400 gap-4">
+        <p>Copyright &copy; <span id="current-year"></span> Vaste Interiors 易寬建築室內設計. All rights reserved.</p>
+        <p class="text-[11px] text-stone-400">Concept Preview Redesign for Vaste Interiors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM STICKY BAR: 手機版底部固定毛玻璃 CTA 列 -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-charcoal/90 backdrop-blur-md border-t border-stoneBorder p-3 flex items-center justify-between gap-3 shadow-2xl">
+    <a href="mailto:vaste@hotmail.com.tw" class="flex-1 flex items-center justify-center gap-1.5 py-2.5 bg-stone-800 text-stone-200 text-xs font-medium border border-stone-700">
+      <i data-lucide="mail" class="w-3.5 h-3.5 text-champagne"></i>
+      <span>Email 諮詢</span>
+    </a>
+    <a href="#contact-quote" class="flex-1 flex items-center justify-center gap-1.5 py-2.5 bg-champagne text-charcoal text-xs font-semibold">
+      <i data-lucide="send" class="w-3.5 h-3.5"></i>
+      <span>30秒預約</span>
+    </a>
+    <a href="#hire-designer" class="flex items-center justify-center p-2.5 bg-white text-charcoal" title="聯絡網站設計">
+      <i data-lucide="sparkles" class="w-4 h-4 text-amber-600"></i>
+    </a>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // 初始化 Lucide 圖標
+    lucide.createIcons();
+
+    // 更新年份
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 手機版選單切換
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // 滾動淡入動畫 (IntersectionObserver .reveal)
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.12
+    };
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // 30 秒快速詢價表單提示
+    const inquiryForm = document.getElementById('inquiry-form');
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('【預覽展示提示】\n感謝您的洽詢！此為易寬建築室內設計概念展示頁，正式上線後將即刻串接後台與 LINE 即時通知。\n\n如需聯繫此網頁設計團隊進行建置，請參考頁面底部的「聯絡製作」區塊！');
+    });
+
+    // 串接「聯繫網站設計團隊回信表單」
+    function generateMailData() {
+      const company = document.getElementById('hd-company').value.trim() || '易寬建築室內設計';
+      const name = document.getElementById('hd-name').value.trim() || '未填寫稱呼';
+      const phone = document.getElementById('hd-phone').value.trim() || '未填寫電話';
+      const req = document.getElementById('hd-req').value.trim() || '想諮詢新版官網客製與報價';
+      const currentUrl = window.location.href;
+
+      const subject = `我有興趣請貴公司幫我做網站 - ${company}`;
+      const body = `您好，我在看過為【${company}】打造的官網概念預覽後很有興趣！\n\n` +
+        `【聯絡資訊】\n` +
+        `公司名稱：${company}\n` +
+        `聯絡人：${name}\n` +
+        `聯絡電話：${phone}\n\n` +
+        `【需求說明】\n${req}\n\n` +
+        `【參考之概念頁面網址】\n${currentUrl}\n\n` +
+        `期待您的回覆與進一步討論，謝謝！`;
+
+      return { subject, body };
+    }
+
+    // Gmail 按鈕點擊
+    document.getElementById('btn-gmail').addEventListener('click', () => {
+      const data = generateMailData();
+      const targetEmail = 'allanlinallan@gmail.com';
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(targetEmail)}&su=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(data.body)}`;
+      window.open(gmailUrl, '_blank');
+    });
+
+    // Mailto 按鈕點擊
+    document.getElementById('btn-mailto').addEventListener('click', () => {
+      const data = generateMailData();
+      const targetEmail = 'allanlinallan@gmail.com';
+      const mailtoUrl = `mailto:${targetEmail}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(data.body)}`;
+      window.location.href = mailtoUrl;
+    });
+  </script>
+</body>
+</html>
