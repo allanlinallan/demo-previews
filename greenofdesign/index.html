@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>綠築室內裝修工程 ｜ 木創手作環保系統櫃 — 空間美學與工藝典範</title>
+  <meta name="description" content="綠築室內裝修工程有限公司攜手木創手作環保系統櫃，專注於頂級住宅豪宅、商業空間、科技企業展廳規劃，以國家級專業認證與環保頂級工藝，淬煉純粹空間品味。">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: {
+              900: '#121214',
+              DEFAULT: '#18181B',
+              800: '#27272A',
+              700: '#3F3F46',
+            },
+            champagne: {
+              50: '#FAF8F5',
+              100: '#F4EFEA',
+              200: '#E7DDD0',
+              DEFAULT: '#D6C7B2',
+              400: '#C2AF94',
+              500: '#A89274',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #18181B;
+      color: #FAF8F5;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+      overflow-x: hidden;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .mesh-gradient {
+      background: radial-gradient(circle at 15% 20%, rgba(214, 199, 178, 0.12) 0%, transparent 40%),
+                  radial-gradient(circle at 85% 70%, rgba(214, 199, 178, 0.08) 0%, transparent 45%),
+                  #18181B;
+    }
+    .glass-card {
+      background: rgba(39, 39, 42, 0.55);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(214, 199, 178, 0.15);
+    }
+    .glass-card:hover {
+      border-color: rgba(214, 199, 178, 0.35);
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "綠築室內裝修工程有限公司 / 木創手作環保系統櫃",
+    "alternateName": "Green of Design",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85",
+    "telephone": "0988-255-310",
+    "faxNumber": "02-2568-1735",
+    "email": "greenofdesign@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "中山區伊通街19巷21號",
+      "addressLocality": "台北市",
+      "postalCode": "104096",
+      "addressCountry": "TW"
+    },
+    "taxID": "29170171",
+    "founder": {
+      "@type": "Person",
+      "name": "陳柏勳",
+      "jobTitle": "設計總監"
+    },
+    "url": "https://greenofdesign.com.tw",
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=100010358675843",
+      "https://www.instagram.com/greenofdesign/"
+    ]
+  }
+  </script>
+</head>
+<body class="selection:bg-champagne selection:text-charcoal-900">
+
+  <!-- 頂部精緻預覽橫幅 -->
+  <aside class="sticky top-0 z-50 bg-[#121214]/90 backdrop-blur-md border-b border-champagne/20 px-4 py-2.5 transition-all">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 text-xs tracking-wide">
+      <div class="flex items-center gap-2 text-champagne-200">
+        <span class="inline-flex items-center px-1.5 py-0.5 rounded bg-champagne/15 text-champagne text-[11px] font-medium border border-champagne/30">PREVIEW</span>
+        <span>✨ 專為<strong>「綠築室內裝修工程」</strong>客製之新版 RWD 官網概念預覽（升級 HTTPS / 手機體驗 / 建築雜誌級視覺）</span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 bg-champagne text-charcoal-900 px-3.5 py-1 rounded-full font-medium text-xs hover:bg-champagne-100 hover:shadow-[0_0_15px_rgba(214,199,178,0.4)] transition-all shrink-0">
+        <span>✉️ 喜歡此版型？點此聯絡製作</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- 導航列 -->
+  <header class="relative z-40 bg-charcoal/70 backdrop-blur-lg border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex flex-col">
+        <span class="text-xl font-semibold tracking-wider text-champagne">綠築室內裝修</span>
+        <span class="text-[10px] tracking-widest text-zinc-400 uppercase">GREEN OF DESIGN ✕ 木創手作</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-300 font-light">
+        <a href="#about" class="hover:text-champagne transition-colors">品牌哲學</a>
+        <a href="#portfolio" class="hover:text-champagne transition-colors">作品鑑賞</a>
+        <a href="#custom-craft" class="hover:text-champagne transition-colors">系統木創工藝</a>
+        <a href="#news" class="hover:text-champagne transition-colors">最新實績</a>
+        <a href="#estimate" class="hover:text-champagne transition-colors">預約諮詢</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="tel:0988255310" class="text-xs text-zinc-400 hover:text-champagne transition-colors border-r border-zinc-700 pr-3">
+          陳總監 0988-255-310
+        </a>
+        <a href="#estimate" class="text-xs uppercase tracking-wider px-4 py-2 border border-champagne/40 text-champagne rounded-sm hover:bg-champagne hover:text-charcoal-900 transition-all font-medium">
+          專案諮詢
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 電影級 Hero 區塊 -->
+    <section class="relative min-h-[90vh] flex items-center justify-center mesh-gradient pt-8 pb-20 overflow-hidden">
+      <!-- 裝飾微光線條 -->
+      <div class="absolute inset-0 bg-[radial-gradient(#D6C7B2_1px,transparent_1px)] [background-size:32px_32px] opacity-[0.03] pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
+        <!-- 標題文案 -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-champagne/30 bg-champagne/5 text-champagne text-xs tracking-widest uppercase reveal">
+            <span class="w-1.5 h-1.5 rounded-full bg-champagne animate-pulse"></span>
+            TAIWAN HIGH-END INTERIOR & CRAFT
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight text-white leading-tight reveal">
+            淬煉空間純粹底蘊<br>
+            <span class="font-normal text-champagne">以建築視角重塑生活品味</span>
+          </h1>
+
+          <p class="text-zinc-400 font-light text-base sm:text-lg max-w-xl leading-relaxed reveal">
+            承蒙各大企業主與品味藏家之信任。綠築結合「國家專業認證」裝修工程與「木創手作」環保低醛系統櫃，為頂級豪宅、科技展廳及精品商業空間打造歷久彌新的空間詩篇。
+          </p>
+
+          <div class="pt-4 flex flex-wrap items-center gap-4 reveal">
+            <a href="#portfolio" class="px-7 py-3.5 bg-champagne text-charcoal-900 font-medium text-sm tracking-wider rounded-sm hover:bg-champagne-100 hover:shadow-[0_10px_25px_rgba(214,199,178,0.25)] transition-all">
+              探索經典作品
+            </a>
+            <a href="#estimate" class="px-7 py-3.5 border border-white/20 hover:border-champagne text-zinc-300 hover:text-champagne text-sm tracking-wider rounded-sm backdrop-blur-sm transition-all">
+              預約總監丈量
+            </a>
+          </div>
+
+          <!-- 關鍵信任數據 -->
+          <div class="grid grid-cols-3 gap-6 pt-10 border-t border-white/10 reveal">
+            <div>
+              <div class="text-2xl sm:text-3xl font-light text-champagne">100%</div>
+              <div class="text-xs text-zinc-400 mt-1">國家與板材專業認證</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-light text-champagne">15+</div>
+              <div class="text-xs text-zinc-400 mt-1">獨創隱藏木作系統技術</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-light text-champagne">104</div>
+              <div class="text-xs text-zinc-400 mt-1">台北中山區伊通街總部</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 主視覺圖片卡片 -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative group">
+            <div class="absolute -inset-1.5 bg-gradient-to-tr from-champagne/30 to-transparent rounded-2xl blur-lg opacity-40 group-hover:opacity-75 transition duration-700"></div>
+            <div class="relative rounded-xl overflow-hidden border border-champagne/20 bg-charcoal-800 shadow-2xl">
+              <img 
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" 
+                alt="綠築室內裝修精品豪宅空間" 
+                class="w-full h-[460px] object-cover object-center transform group-hover:scale-105 transition duration-700 brightness-95"
+                loading="eager"
+              >
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900 via-transparent to-transparent opacity-80"></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <span class="text-[10px] tracking-widest uppercase text-champagne px-2 py-1 rounded bg-charcoal/80 backdrop-blur-sm inline-block mb-2">精選豪宅作品</span>
+                <h3 class="text-lg font-medium text-white">蘆洲百坪精品豪宅・私人招待會館</h3>
+                <p class="text-xs text-zinc-300 mt-1 font-light">頂級木創系統櫃與石材線條的無縫共構</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 品牌核心優勢 Bento Grid -->
+    <section id="about" class="py-24 px-6 border-t border-white/5 relative bg-[#151518]">
+      <div class="max-w-7xl mx-auto space-y-12">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-semibold tracking-widest text-champagne uppercase">CORE PHILOSOPHY</span>
+          <h2 class="text-3xl sm:text-4xl font-light text-white mt-2">設計與手作交織的極致工序</h2>
+          <p class="text-zinc-400 text-sm mt-3 font-light leading-relaxed">
+            我們透過專業的設計、多元性的施作，提升您生活的品味。從毛胚規劃至客製木作細部，嚴守國家級合格認證施工標準。
+          </p>
+        </div>
+
+        <!-- Bento Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+          <!-- 卡片 1 (寬度2格) -->
+          <div class="glass-card p-8 rounded-2xl md:col-span-2 reveal flex flex-col justify-between group hover:-translate-y-1 transition duration-300">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-champagne/10 flex items-center justify-center text-champagne mb-6 border border-champagne/20">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <h3 class="text-xl font-medium text-white group-hover:text-champagne transition-colors">雙軌整合：室內裝修 ✕ 木創手作環保櫃</h3>
+              <p class="text-zinc-400 text-sm mt-3 leading-relaxed font-light">
+                不同於外包工班的零散品質，綠築旗下擁有自家「木創手作」工坊，從綠建材低甲醛板材挑選、五金開闔阻尼，到現場無縫收口，全流程高度掌控。
+              </p>
+            </div>
+            <div class="mt-8 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-champagne">
+              <span>國家專業認證 ✕ 板材專業認證</span>
+              <span>統一編號: 29170171</span>
+            </div>
+          </div>
+
+          <!-- 卡片 2 (高格) -->
+          <div class="glass-card p-8 rounded-2xl reveal group hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-champagne/10 flex items-center justify-center text-champagne mb-6 border border-champagne/20">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <h3 class="text-lg font-medium text-white group-hover:text-champagne transition-colors">大型企業與專櫃信賴</h3>
+              <p class="text-zinc-400 text-sm mt-2 font-light leading-relaxed">
+                瀚宇彩晶大展廳、信義新天地A4、誠品南西店無二專櫃、知芯心理治療所等實績見證。
+              </p>
+            </div>
+            <span class="text-xs text-zinc-500 mt-6 uppercase tracking-wider">Commercial & Public</span>
+          </div>
+
+          <!-- 卡片 3 -->
+          <div class="glass-card p-8 rounded-2xl reveal group hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-lg bg-champagne/10 flex items-center justify-center text-champagne mb-6 border border-champagne/20">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <h3 class="text-lg font-medium text-white group-hover:text-champagne transition-colors">高精密空間收納機能</h3>
+              <p class="text-zinc-400 text-sm mt-2 font-light leading-relaxed">
+                旋轉電視牆、隱藏暗櫃、爬梯書櫃、牆面隱藏門，化繁為簡的隱形式美學。
+              </p>
+            </div>
+            <span class="text-xs text-zinc-500 mt-6 uppercase tracking-wider">Innovative Storage</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 真實作品鑑賞 Portfolio -->
+    <section id="portfolio" class="py-24 px-6 relative bg-charcoal">
+      <div class="max-w-7xl mx-auto space-y-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+          <div>
+            <span class="text-xs font-semibold tracking-widest text-champagne uppercase">PORTFOLIO</span>
+            <h2 class="text-3xl sm:text-4xl font-light text-white mt-2">真實經典專案鑑賞</h2>
+            <p class="text-zinc-400 text-sm mt-2 font-light">住宅空間 ✕ 商業空間 ✕ 辦公展廳</p>
+          </div>
+          <div class="flex gap-2">
+            <span class="text-xs px-3 py-1.5 border border-champagne/30 text-champagne rounded-full">住宅豪邸</span>
+            <span class="text-xs px-3 py-1.5 border border-white/10 text-zinc-400 rounded-full">品牌展廳</span>
+            <span class="text-xs px-3 py-1.5 border border-white/10 text-zinc-400 rounded-full">商用專櫃</span>
+          </div>
+        </div>
+
+        <!-- 專案網格 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- 專案 1 -->
+          <div class="glass-card rounded-xl overflow-hidden group reveal">
+            <div class="h-60 bg-charcoal-800 relative overflow-hidden">
+              <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80');"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal-900 via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-charcoal/80 text-champagne">台北豪宅</span>
+            </div>
+            <div class="p-6">
+              <h4 class="text-lg font-medium text-white group-hover:text-champagne transition-colors">蘆洲百坪精品豪宅</h4>
+              <p class="text-zinc-400 text-xs mt-2 font-light leading-relaxed">
+                全室以純粹大地色調搭配客製無縫石材與深邃胡桃木櫃，勾勒低調沉著的大器格局。
+              </p>
+            </div>
+          </div>
+
+          <!-- 專案 2 -->
+          <div class="glass-card rounded-xl overflow-hidden group reveal">
+            <div class="h-60 bg-charcoal-800 relative overflow-hidden flex items-center justify-center p-6 text-center">
+              <div class="absolute inset-0 bg-charcoal-900/90"></div>
+              <div class="relative z-10">
+                <span class="text-champagne font-mono text-3xl font-light">SP JEWELRY</span>
+                <p class="text-xs text-zinc-400 mt-2">頂級 VIP 會館奢華挑高設計</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-lg font-medium text-white group-hover:text-champagne transition-colors">SP 珠寶精品會館</h4>
+              <p class="text-zinc-400 text-xs mt-2 font-light leading-relaxed">
+                針對高端私人訂製客群規劃之光影展示動線，融入防盜防震金庫級結構工藝。
+              </p>
+            </div>
+          </div>
+
+          <!-- 專案 3 -->
+          <div class="glass-card rounded-xl overflow-hidden group reveal">
+            <div class="h-60 bg-charcoal-800 relative overflow-hidden flex items-center justify-center p-6 text-center">
+              <div class="absolute inset-0 bg-charcoal-900/90"></div>
+              <div class="relative z-10">
+                <span class="text-champagne font-mono text-3xl font-light">HANNS TOUCH</span>
+                <p class="text-xs text-zinc-400 mt-2">寬敞科技大展廳・交流無國界</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-lg font-medium text-white group-hover:text-champagne transition-colors">瀚宇彩晶 辦公室展廳</h4>
+              <p class="text-zinc-400 text-xs mt-2 font-light leading-relaxed">
+                現代極簡俐落線條，配合大跨距開放多功能會議空間，詮釋科技大廠前瞻視野。
+              </p>
+            </div>
+          </div>
+
+          <!-- 專案 4 -->
+          <div class="glass-card rounded-xl overflow-hidden group reveal">
+            <div class="p-6 h-full flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-champagne/10 text-champagne border border-champagne/20">經典住宅</span>
+                <h4 class="text-lg font-medium text-white mt-3 group-hover:text-champagne transition-colors">桃園青埔 鐘公館</h4>
+                <p class="text-zinc-400 text-xs mt-2 font-light leading-relaxed">
+                  青埔特區新成屋，奶油大地色系溫潤宅。木作系統隱藏門完美融入牆面視覺。
+                </p>
+              </div>
+              <div class="text-[11px] text-zinc-500 pt-4 border-t border-white/5 mt-4">青埔特區 / 居住空間整體裝修</div>
+            </div>
+          </div>
+
+          <!-- 專案 5 -->
+          <div class="glass-card rounded-xl overflow-hidden group reveal">
+            <div class="p-6 h-full flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-champagne/10 text-champagne border border-champagne/20">時尚商業</span>
+                <h4 class="text-lg font-medium text-white mt-3 group-hover:text-champagne transition-colors">南京東路 輕奢網美宅</h4>
+                <p class="text-zinc-400 text-xs mt-2 font-light leading-relaxed">
+                  玻璃通透把陽光帶回家，通透視線延展坪效極限，以細節金屬勾邊顯現輕奢氣息。
+                </p>
+              </div>
+              <div class="text-[11px] text-zinc-500 pt-4 border-t border-white/5 mt-4">南京東路 / 輕奢住宅裝修</div>
+            </div>
+          </div>
+
+          <!-- 專案 6 -->
+          <div class="glass-card rounded-xl overflow-hidden group reveal">
+            <div class="p-6 h-full flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-champagne/10 text-champagne border border-champagne/20">專業空間</span>
+                <h4 class="text-lg font-medium text-white mt-3 group-hover:text-champagne transition-colors">知芯心理治療所</h4>
+                <p class="text-zinc-400 text-xs mt-2 font-light leading-relaxed">
+                  專為隱私與舒壓設計之無壓生活視野，隔音結構與柔和木創手作櫃體提供安心場域。
+                </p>
+              </div>
+              <div class="text-[11px] text-zinc-500 pt-4 border-t border-white/5 mt-4">醫療照護 / 聲學與隱私規劃</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center pt-4">
+          <p class="text-xs text-zinc-500">更多實績：誠品南西店無二專櫃 ｜ 信義新天地 A4 ｜ 泰興工程辦公室 ｜ 葳騰科技 ｜ 中嘉 home+ 健身計畫</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 木創手作環保系統櫃專利工藝清單 -->
+    <section id="custom-craft" class="py-20 px-6 bg-charcoal-900 border-t border-b border-white/5">
+      <div class="max-w-7xl mx-auto space-y-10">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <span class="text-xs font-semibold tracking-widest text-champagne uppercase">CRAFT & HARDWARE</span>
+          <h2 class="text-3xl font-light text-white mt-2">木創手作・系統客製工法</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm mt-2">綠築專屬訂製，無縫結合木作精工與系統櫃機能，打造如藝術品般的收納系統</p>
+        </div>
+
+        <!-- 標籤雲網格 -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5 reveal">
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統玄關櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統衣櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統書櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統櫥櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．旋轉電視牆</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．電視收納櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統書桌</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．爬梯書櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統矮櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統家具</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統隱藏床</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統隱藏桌</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統隱藏暗櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．系統隱藏鞋櫃</div>
+          <div class="glass-card p-3.5 rounded text-center text-xs text-zinc-300 hover:text-champagne hover:border-champagne/40 transition">木作．隱藏電視牆門</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 最新實績消息 News -->
+    <section id="news" class="py-24 px-6 bg-charcoal">
+      <div class="max-w-5xl mx-auto space-y-10">
+        <div class="flex items-end justify-between reveal">
+          <div>
+            <span class="text-xs font-semibold tracking-widest text-champagne uppercase">LATEST UPDATES</span>
+            <h2 class="text-3xl font-light text-white mt-1">最新完工工程紀事</h2>
+          </div>
+          <span class="text-xs text-zinc-500">2022 — 2024</span>
+        </div>
+
+        <div class="space-y-4">
+          <!-- 項目 1 -->
+          <div class="glass-card p-6 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-champagne/40 transition reveal">
+            <div class="space-y-1">
+              <span class="text-xs font-mono text-champagne">2024-09-04</span>
+              <h3 class="text-base font-medium text-white">挑高奢華精品會館 打造頂級VIP享受</h3>
+              <p class="text-xs text-zinc-400 font-light">高規格石材與木創手作櫃體融合，奠定奢華商業會館尊爵規格。</p>
+            </div>
+            <span class="text-xs text-champagne flex items-center gap-1 shrink-0">完工結案 <span class="text-base">→</span></span>
+          </div>
+
+          <!-- 項目 2 -->
+          <div class="glass-card p-6 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-champagne/40 transition reveal">
+            <div class="space-y-1">
+              <span class="text-xs font-mono text-champagne">2024-07-17</span>
+              <h3 class="text-base font-medium text-white">瀚宇彩晶 寬敞科技大展廳 交流無國界</h3>
+              <p class="text-xs text-zinc-400 font-light">大型辦公空間與多媒體展演廳，整合智慧控制與低眩光燈光工程。</p>
+            </div>
+            <span class="text-xs text-champagne flex items-center gap-1 shrink-0">完工結案 <span class="text-base">→</span></span>
+          </div>
+
+          <!-- 項目 3 -->
+          <div class="glass-card p-6 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-champagne/40 transition reveal">
+            <div class="space-y-1">
+              <span class="text-xs font-mono text-champagne">2023-09-28</span>
+              <h3 class="text-base font-medium text-white">青埔特區新成屋 奶油大地色系溫潤宅</h3>
+              <p class="text-xs text-zinc-400 font-light">無壓奶油米色調搭配原木質感，營造沉浸式溫馨家庭起居環境。</p>
+            </div>
+            <span class="text-xs text-champagne flex items-center gap-1 shrink-0">完工結案 <span class="text-base">→</span></span>
+          </div>
+
+          <!-- 項目 4 -->
+          <div class="glass-card p-6 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-champagne/40 transition reveal">
+            <div class="space-y-1">
+              <span class="text-xs font-mono text-champagne">2023-09-01</span>
+              <h3 class="text-base font-medium text-white">永和小坪數大空間 玻璃通透把陽光帶回家</h3>
+              <p class="text-xs text-zinc-400 font-light">打破空間疆界，採用穿透玻璃滑門與隱藏式旋轉電視牆收納。</p>
+            </div>
+            <span class="text-xs text-champagne flex items-center gap-1 shrink-0">完工結案 <span class="text-base">→</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30 秒線上快速詢價表單 -->
+    <section id="estimate" class="py-24 px-6 bg-charcoal-900 border-t border-white/5 relative">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center space-y-3 mb-10 reveal">
+          <span class="text-xs font-semibold tracking-widest text-champagne uppercase">FAST ESTIMATE</span>
+          <h2 class="text-3xl font-light text-white">30 秒專屬空間預約諮詢</h2>
+          <p class="text-xs sm:text-sm text-zinc-400 font-light">留下您的空間需求，設計總監 陳柏勳 親自與您深度對話</p>
+        </div>
+
+        <form onsubmit="handleDemoSubmit(event)" class="glass-card p-8 sm:p-10 rounded-2xl space-y-6 reveal">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-zinc-400 mb-2">貴賓姓名 *</label>
+              <input type="text" required placeholder="如：林先生 / 王總監" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-champagne">
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-zinc-400 mb-2">聯絡電話 / LINE ID *</label>
+              <input type="text" required placeholder="0988-xxx-xxx" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-champagne">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-zinc-400 mb-2">空間類型</label>
+              <select class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-4 py-3 text-sm text-zinc-300 focus:outline-none focus:border-champagne">
+                <option>住宅空間（新成屋／毛胚）</option>
+                <option>老屋翻新 / 住宅全裝修</option>
+                <option>木創手作．環保系統櫃專案</option>
+                <option>商業空間（展廳／精品專櫃／診所）</option>
+                <option>企業辦公大樓</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-zinc-400 mb-2">案件地點 / 預計坪數</label>
+              <input type="text" placeholder="例：台北市中山區 / 約 45 坪" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-champagne">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-zinc-400 mb-2">備註需求說明</label>
+            <textarea rows="3" placeholder="請簡要敘述風格偏好（例如：大地色系、隱藏門、旋轉電視牆）或預計開工時間..." class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-champagne"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 bg-champagne text-charcoal-900 font-semibold text-sm tracking-wider uppercase rounded-lg hover:bg-champagne-100 transition duration-300 shadow-lg">
+            立即送出預約（設計總監專人回覆）
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 聯繫網站設計團隊回信表單 (id="hire-designer") -->
+    <section id="hire-designer" class="py-20 px-6 bg-[#0E0E10] border-t-2 border-champagne/30 relative">
+      <div class="max-w-3xl mx-auto space-y-8">
+        <div class="border-l-2 border-champagne pl-4">
+          <span class="text-xs font-semibold tracking-widest text-champagne uppercase">WEBSITE REDESIGN CONTACT</span>
+          <h2 class="text-2xl sm:text-3xl font-light text-white mt-1">喜歡此版型？聯繫網站設計團隊客製製作</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm mt-2 leading-relaxed">
+            本頁面為專屬視覺提案雛形，若<strong>綠築室內裝修</strong>團隊或貴公司希望擁有正式上線版（支援 HTTPS 全域加密、手機自適應響應式、AI SEO 搜尋架構、作品動態後台管理），請透過下方即刻聯繫！
+          </p>
+          <div class="text-xs text-champagne-400 mt-2 font-mono">
+            設計師聯絡信箱：<strong>allanlinallan@gmail.com</strong>
+          </div>
+        </div>
+
+        <div class="glass-card p-6 sm:p-8 rounded-2xl space-y-5 border border-champagne/20">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1.5 font-medium">公司名稱</label>
+              <input type="text" id="dev-company" value="綠築室內裝修工程有限公司" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:border-champagne focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1.5 font-medium">聯絡人稱呼</label>
+              <input type="text" id="dev-name" placeholder="如：陳總監 / 專案負責人" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:border-champagne focus:outline-none">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1.5 font-medium">聯絡電話（建議填寫）</label>
+              <input type="text" id="dev-phone" value="0988-255-310" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:border-champagne focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs text-zinc-300 mb-1.5 font-medium">現有預算 / 期望上線時程</label>
+              <input type="text" id="dev-budget" placeholder="如：一個月內 / 評估報價中" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:border-champagne focus:outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs text-zinc-300 mb-1.5 font-medium">改版升級需求說明</label>
+            <textarea id="dev-notes" rows="3" class="w-full bg-charcoal-800 border border-zinc-700 rounded-lg px-3.5 py-2.5 text-xs sm:text-sm text-white focus:border-champagne focus:outline-none">我們對這款結合「炭黑與香檳米」的高質感官網版型很有興趣，請協助評估正式上線方案與後續維護細節。</textarea>
+          </div>
+
+          <!-- 雙寄信按鈕 -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <button type="button" onclick="sendViaGmail()" class="w-full py-3 bg-red-600/90 hover:bg-red-600 text-white font-medium text-xs sm:text-sm rounded-lg transition flex items-center justify-center gap-2 shadow-md">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              用 Gmail 網頁版一鍵回信
+            </button>
+            <button type="button" onclick="sendViaMailto()" class="w-full py-3 bg-champagne hover:bg-champagne-100 text-charcoal-900 font-medium text-xs sm:text-sm rounded-lg transition flex items-center justify-center gap-2 shadow-md">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              使用預設信箱寄出
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 Footer -->
+  <footer class="bg-[#101012] border-t border-white/5 py-16 px-6 text-xs text-zinc-400">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div class="space-y-3 md:col-span-1">
+        <span class="text-base font-semibold tracking-wider text-champagne block">綠築室內裝修工程有限公司</span>
+        <span class="text-xs text-zinc-400 block">木創手作環保系統櫃</span>
+        <p class="text-xs text-zinc-500 font-light leading-relaxed">
+          透過專業的設計，多元性的施作，提升您生活的品味。國家專業認證合格團隊。
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="text-white font-medium text-xs tracking-wider uppercase mb-3">總部資訊</h4>
+        <p>104096 台北市中山區伊通街19巷21號</p>
+        <p>統一編號：29170171</p>
+        <p>TEL：02-2568-1535</p>
+        <p>FAX：02-2568-1735</p>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="text-white font-medium text-xs tracking-wider uppercase mb-3">專案諮詢</h4>
+        <p>設計總監：陳柏勳</p>
+        <p>聯絡手機：0988-255-310</p>
+        <p>Email：greenofdesign@gmail.com</p>
+        <p>Email：ck.ck5412@msa.hinet.net</p>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="text-white font-medium text-xs tracking-wider uppercase mb-3">社群平台</h4>
+        <a href="https://www.facebook.com/profile.php?id=100010358675843" target="_blank" class="block hover:text-champagne transition">Facebook 官方粉絲頁</a>
+        <a href="https://www.instagram.com/greenofdesign/" target="_blank" class="block hover:text-champagne transition">Instagram 精選相本</a>
+        <a href="https://greenofdesign.com.tw" target="_blank" class="block hover:text-champagne transition text-zinc-500">原官方網站 Green of Design</a>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-12 mt-12 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-zinc-500">
+      <div>© 2024 綠築室內裝修工程有限公司 / 木創手作環保系統櫃. All Rights Reserved.</div>
+      <div class="flex gap-4">
+        <span>住宅空間</span>
+        <span>商業展廳</span>
+        <span>環保系統家具</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機版底部固定毛玻璃 CTA 列 -->
+  <aside class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-charcoal/90 backdrop-blur-lg border-t border-champagne/20 p-3 flex gap-2">
+    <a href="tel:0988255310" class="flex-1 py-2.5 px-3 rounded bg-charcoal-800 border border-zinc-700 text-champagne text-center text-xs font-medium flex items-center justify-center gap-1.5">
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      撥通電話
+    </a>
+    <a href="#estimate" class="flex-1 py-2.5 px-3 rounded bg-champagne text-charcoal-900 text-center text-xs font-semibold flex items-center justify-center gap-1.5 shadow-md">
+      預約空間規劃
+    </a>
+  </aside>
+
+  <!-- JavaScript 動畫與表單邏輯 -->
+  <script>
+    // 滾動漸顯 IntersectionObserver
+    document.addEventListener("DOMContentLoaded", function() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+
+      document.querySelectorAll('.reveal').forEach(el => {
+        observer.observe(el);
+      });
+    });
+
+    // 快速詢價表單提示
+    function handleDemoSubmit(event) {
+      event.preventDefault();
+      alert("【預覽模式提示】\n已成功模擬送出預約！於正式上線版本中，此表單將即時透過 LINE Notify 或專屬後台通知綠築設計總監陳柏勳。");
+    }
+
+    // 取得設計師回信參數
+    function getDesignerMailData() {
+      const company = document.getElementById('dev-company').value.trim() || '綠築室內裝修工程';
+      const name = document.getElementById('dev-name').value.trim() || '貴賓';
+      const phone = document.getElementById('dev-phone').value.trim() || '未提供';
+      const budget = document.getElementById('dev-budget').value.trim() || '評估中';
+      const notes = document.getElementById('dev-notes').value.trim();
+      const currentUrl = window.location.href;
+
+      const subject = encodeURIComponent(`我有興趣請貴公司幫我做網站 — ${company}`);
+      const bodyText = `網站設計團隊您好：
+
+我對貴公司為【${company}】打造的新版官網視覺提案（預覽網址：${currentUrl}）非常感興趣。
+
+聯絡資訊如下：
+- 公司名稱：${company}
+- 聯絡人稱呼：${name}
+- 聯絡電話：${phone}
+- 期望時程/預算：${budget}
+
+需求說明：
+${notes}
+
+期待您的回信與提案說明，謝謝！`;
+
+      return {
+        subject,
+        body: encodeURIComponent(bodyText)
+      };
+    }
+
+    // Gmail 網頁版發信
+    function sendViaGmail() {
+      const data = getDesignerMailData();
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=allanlinallan@gmail.com&su=${data.subject}&body=${data.body}`;
+      window.open(gmailUrl, '_blank');
+    }
+
+    // 預設 Mailto 客戶端發信
+    function sendViaMailto() {
+      const data = getDesignerMailData();
+      const mailtoUrl = `mailto:allanlinallan@gmail.com?subject=${data.subject}&body=${data.body}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+</body>
+</html>

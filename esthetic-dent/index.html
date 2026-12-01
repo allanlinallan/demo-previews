@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>怡登牙醫診所 Esthetic Dent ｜ 牙醫診所藝術美學新高度 ｜ 數位美學・隱適美・專科協同</title>
+  <meta name="description" content="怡登牙醫診所創立於2002年，秉持「最大的小診所‧最小的大醫院」核心理念。整合醫學中心專科分工與私人診所親切細膩服務，提供成人及兒童青少年隱適美®、齒顎矯正、兒童牙科笑氣治療、美容牙科與全人齒科照護。">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            medwhite: '#FAFBFD',
+            medteal: {
+              50: '#F0FDFA',
+              100: '#CCFBF1',
+              200: '#99F6E4',
+              300: '#5EEAD4',
+              400: '#2DD4BF',
+              500: '#14B8A6',
+              600: '#0D9488',
+              700: '#0F766E',
+              800: '#115E59',
+              900: '#134E4A',
+            },
+            medslate: {
+              50: '#F8FAFC',
+              100: '#F1F5F9',
+              200: '#E2E8F0',
+              600: '#475569',
+              700: '#334155',
+              800: '#1E293B',
+              900: '#0F172A',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'subtle': '0 4px 25px -2px rgba(15, 118, 110, 0.06)',
+            'glow': '0 0 40px -10px rgba(15, 118, 110, 0.25)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFBFD;
+      color: #0F172A;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+      overflow-x: hidden;
+    }
+    
+    /* Animation Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    /* Subtle Mesh Gradient */
+    .hero-mesh {
+      background-image: 
+        radial-gradient(at 10% 20%, rgba(204, 251, 241, 0.7) 0px, transparent 50%),
+        radial-gradient(at 90% 10%, rgba(240, 253, 250, 0.9) 0px, transparent 40%),
+        radial-gradient(at 50% 80%, rgba(204, 251, 241, 0.35) 0px, transparent 60%);
+    }
+
+    /* Custom Glassmorphism */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(15, 118, 110, 0.08);
+    }
+  </style>
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "怡登牙醫診所 Esthetic Dent",
+    "url": "https://esthetic-dent.com.tw",
+    "logo": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=400&q=80",
+    "description": "怡登牙醫診所藝術美學新高度。醫學中心級專科分會團隊，提供成人與青少年隱適美隱形矯正、齒顎矯正、兒童笑氣牙科及全方位美容齒科服務。",
+    "foundingDate": "2002",
+    "email": "service.esthetic.dent@gmail.com",
+    "medicalSpecialty": [
+      "Orthodontics",
+      "PediatricDentistry",
+      "Prosthodontics",
+      "CosmeticDentistry"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "TW",
+      "addressRegion": "台灣"
+    },
+    "sameAs": [
+      "https://www.facebook.com/estheticdent/"
+    ]
+  }
+  </script>
+</head>
+
+<body class="antialiased selection:bg-medteal-100 selection:text-medteal-800">
+
+  <!-- TOP PREVIEW NOTICE BANNER (Sticky Header) -->
+  <aside class="sticky top-0 z-50 bg-gradient-to-r from-medteal-900 via-medteal-800 to-medteal-900 text-white text-xs md:text-sm py-2.5 px-4 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2 text-center sm:text-left">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-medteal-400/20 text-medteal-200 text-xs shrink-0">✨</span>
+        <span class="font-medium tracking-wide">
+          專為<strong class="font-bold text-medteal-200">【怡登牙醫診所 Esthetic Dent】</strong>客製之旗艦醫療 RWD 官網概念預覽（支援 HTTPS / 智慧行動預約 / AI 醫療結構化語意）
+        </span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 hover:bg-white text-white hover:text-medteal-900 font-medium text-xs transition duration-300 border border-white/20 whitespace-nowrap shadow-sm">
+        <span>✉️ 喜歡此品牌設計？點此聯絡網站規劃團隊</span>
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- NAVIGATION -->
+  <header class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-[41px] z-40 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-medteal-700 to-medteal-500 flex items-center justify-center text-white font-bold text-xl shadow-subtle group-hover:shadow-glow transition-all duration-300">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-1.5">
+            <span class="text-xl font-extrabold tracking-tight text-slate-900 font-sans">怡登牙醫</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-medteal-50 text-medteal-700 font-semibold border border-medteal-200/60 hidden sm:inline-block">Esthetic Dent</span>
+          </div>
+          <span class="text-[11px] tracking-wider text-slate-500 uppercase font-medium">Paradigm Shift in Dentistry</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden lg:flex items-center gap-8 text-[15px] font-medium text-slate-700">
+        <a href="#about" class="hover:text-medteal-700 transition">關於怡登</a>
+        <a href="#services" class="hover:text-medteal-700 transition">醫療專科</a>
+        <a href="#invisalign" class="hover:text-medteal-700 transition flex items-center gap-1">
+          隱適美® 旗艦
+          <span class="w-1.5 h-1.5 rounded-full bg-medteal-500"></span>
+        </a>
+        <a href="#pediatric" class="hover:text-medteal-700 transition">小小怡登兒童齒科</a>
+        <a href="#alliance" class="hover:text-medteal-700 transition">聯合分院</a>
+        <a href="#booking" class="hover:text-medteal-700 transition">預約就診</a>
+      </nav>
+
+      <!-- Action Button -->
+      <div class="flex items-center gap-3">
+        <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 text-xs font-semibold px-4 py-2.5 rounded-full bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200 transition">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          LINE 官方預約
+        </a>
+        <a href="#booking" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-semibold bg-medteal-700 hover:bg-medteal-800 text-white shadow-sm hover:shadow-subtle transition">
+          立即預約門診
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative pt-12 pb-24 lg:pt-20 lg:pb-32 overflow-hidden hero-mesh">
+    <!-- Clean Minimalist Ambient Accents -->
+    <div class="absolute top-20 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 pointer-events-none opacity-40">
+      <div class="absolute top-0 right-10 w-96 h-96 rounded-full bg-medteal-200/40 blur-3xl"></div>
+      <div class="absolute bottom-0 left-20 w-80 h-80 rounded-full bg-sky-200/30 blur-3xl"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7 space-y-6 reveal">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-medteal-50/90 border border-medteal-200 text-medteal-800 text-xs sm:text-sm font-semibold shadow-xs">
+            <span class="inline-block w-2 h-2 rounded-full bg-medteal-600"></span>
+            牙醫診所藝術美學新高度 ｜ 創立於 2002 年
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.2]">
+            最大的小診所，最小的大醫院<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-medteal-700 via-medteal-600 to-teal-500">
+              專科醫術與藝術美學的安心交匯
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl font-normal">
+            我們提供醫學中心嚴謹的專科分工，兼具私人診所體貼細膩的溫度。優質的全民健保與專科醫療是我們的基本訴求，您自信、滿意而健康的微笑，才是怡登全體團隊衷心的期盼。
+          </p>
+
+          <!-- Core Value Badges -->
+          <div class="pt-2 flex flex-wrap gap-3 text-xs sm:text-sm text-slate-700">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-slate-200/80 shadow-xs">
+              <svg class="w-4 h-4 text-medteal-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              醫學中心專科分工
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-slate-200/80 shadow-xs">
+              <svg class="w-4 h-4 text-medteal-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              隱適美® 原廠認證團隊
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-slate-200/80 shadow-xs">
+              <svg class="w-4 h-4 text-medteal-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              小小怡登溫柔笑氣診療
+            </span>
+          </div>
+
+          <!-- CTAs -->
+          <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="#booking" class="px-8 py-3.5 rounded-xl bg-medteal-700 hover:bg-medteal-800 text-white font-semibold text-center shadow-md hover:shadow-subtle transition duration-200 flex items-center justify-center gap-2">
+              <span>預約專科醫師評估</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#services" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-center border border-slate-200 transition duration-200">
+              探索專科服務架構
+            </a>
+          </div>
+
+          <!-- Trust Citation -->
+          <div class="pt-6 border-t border-slate-200/70 text-xs text-slate-500 italic">
+            “ Each of us alone is one, Together we are a professional association. ”
+          </div>
+        </div>
+
+        <!-- Right Hero Visual + Floating Cards -->
+        <div class="lg:col-span-5 relative reveal">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Medical Visual Frame -->
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100 aspect-[4/5] object-cover">
+              <img 
+                src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1000&q=85" 
+                alt="怡登牙醫診所高科技潔淨醫療診療空間" 
+                class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                loading="eager"
+              >
+              <div class="absolute inset-0 bg-gradient-to-t from-medteal-950/60 via-transparent to-transparent"></div>
+              
+              <!-- Bottom Inner Image Overlay -->
+              <div class="absolute bottom-6 left-6 right-6 text-white">
+                <span class="text-xs uppercase tracking-widest text-medteal-200 font-semibold">Invisalign & Esthetic Clinic</span>
+                <p class="text-lg font-bold">嚴謹感控 ‧ 無塵數位診療室</p>
+              </div>
+            </div>
+
+            <!-- Floating Card 1: 專科團隊經驗 -->
+            <div class="glass-card absolute -top-5 -left-5 p-4 rounded-2xl shadow-xl hidden sm:flex items-center gap-3 animate-bounce-slow">
+              <div class="w-10 h-10 rounded-xl bg-medteal-50 border border-medteal-200 flex items-center justify-center text-medteal-700 font-bold">
+                22+
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">深耕微笑美學</p>
+                <p class="text-sm font-bold text-slate-800">逾 20 年專業信賴</p>
+              </div>
+            </div>
+
+            <!-- Floating Card 2: 四大院區聯盟 -->
+            <div class="glass-card absolute -bottom-6 -right-4 p-4 rounded-2xl shadow-xl flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-700">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">台北 / 新北旗艦陣容</p>
+                <p class="text-sm font-bold text-slate-800">4 大分院協同服務</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY STATS & TRUST BAR -->
+  <section class="border-y border-slate-200 bg-white py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="space-y-1">
+          <p class="text-3xl sm:text-4xl font-extrabold text-medteal-700 tracking-tight">2002</p>
+          <p class="text-sm font-medium text-slate-600">成立年分・奠定美學新標準</p>
+        </div>
+        <div class="space-y-1">
+          <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">4 <span class="text-base text-medteal-700 font-normal">大院所</span></p>
+          <p class="text-sm font-medium text-slate-600">怡登總院 / 唯美 / 千悅 / 小小怡登</p>
+        </div>
+        <div class="space-y-1">
+          <p class="text-3xl sm:text-4xl font-extrabold text-medteal-700 tracking-tight">100%</p>
+          <p class="text-sm font-medium text-slate-600">醫學中心同級感控滅菌流程</p>
+        </div>
+        <div class="space-y-1">
+          <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">萬例</p>
+          <p class="text-sm font-medium text-slate-600">滿意微笑齒顎矯正實績</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO GRID: CORE SERVICES & CLINICAL ADVANTAGES -->
+  <section id="services" class="py-24 bg-medwhite">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl mx-auto text-center space-y-4 mb-16 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-medteal-50 border border-medteal-200 text-medteal-700 text-xs font-semibold">
+          Paradigm Shift in Esthetic Dentistry
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          專科分工 ‧ 完整全人美學架構
+        </h2>
+        <p class="text-base text-slate-600">
+          結合數位科技與藝術美感，從精準隱形矯正、微創美學修復到無懼兒童笑氣治療，為全家人守護自信燦爛的笑容。
+        </p>
+      </div>
+
+      <!-- Bento Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        
+        <!-- Bento 1: 隱適美專科 (Large Feature: 2 Cols, 2 Rows on Desktop) -->
+        <div id="invisalign" class="md:col-span-2 lg:col-span-2 rounded-3xl bg-gradient-to-br from-white via-medteal-50/40 to-medteal-100/30 p-8 sm:p-10 border border-medteal-200/80 shadow-subtle hover:shadow-glow transition-all duration-300 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3.5 py-1.5 rounded-full bg-medteal-700 text-white text-xs font-bold tracking-wider">FLAGSHIP SPECIALTY</span>
+              <span class="text-xs text-slate-500 font-mono">Invisalign Certified</span>
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">
+              隱適美® 數位隱形矯正
+            </h3>
+            <p class="text-slate-600 leading-relaxed text-sm sm:text-base mb-6">
+              原廠認證專科醫師操刀，結合 3D 口腔立體掃描與臉部五官黃金比例分析。提供成人隱適美、青少年隱適美及兒童早期矯正，舒適透明、低異物感，在每一次微笑中自然悄悄蛻變。
+            </p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+              <div class="p-3.5 rounded-2xl bg-white border border-medteal-100">
+                <p class="font-bold text-slate-800 text-sm">隱適美® 成人</p>
+                <p class="text-xs text-slate-500 mt-0.5">兼顧職場社交與自信</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white border border-medteal-100">
+                <p class="font-bold text-slate-800 text-sm">青少年隱適美</p>
+                <p class="text-xs text-slate-500 mt-0.5">順應恆齒萌發引導</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white border border-medteal-100">
+                <p class="font-bold text-slate-800 text-sm">兒童隱適美 First</p>
+                <p class="text-xs text-slate-500 mt-0.5">骨骼黃金發育期擴弓</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-medteal-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-medteal-800 flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-medteal-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+              全客製模擬治療歷程
+            </span>
+            <a href="#booking" class="text-sm font-bold text-medteal-700 hover:text-medteal-800 flex items-center gap-1 group">
+              預約隱適美初診評估
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bento 2: 齒顎矯正專科 -->
+        <div class="rounded-3xl bg-white p-7 sm:p-8 border border-slate-200/90 shadow-subtle hover:shadow-md transition-all duration-300 flex flex-col justify-between reveal">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-100 text-sky-700 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">齒顎矯正專科</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              針對齒列擁擠、錯咬、開咬、骨性暴牙等複雜咬合異常，提供傳統精準金屬、自鎖式戴蒙及隱形協同矯正治療方案。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
+            全方位兼顧顏面輪廓美感與咬合機能
+          </div>
+        </div>
+
+        <!-- Bento 3: 兒童牙科 ＆ 小小怡登 (笑氣治療) -->
+        <div id="pediatric" class="rounded-3xl bg-white p-7 sm:p-8 border border-slate-200/90 shadow-subtle hover:shadow-md transition-all duration-300 flex flex-col justify-between reveal">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-100 text-amber-700 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <h3 class="text-xl font-bold text-slate-900">小小怡登 兒童牙科</h3>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">笑氣治療</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              專為孩子打造的溫馨看診環境。提供安全合規的吸入性笑氣鎮靜治療（Nitrous Oxide），讓看牙過程放鬆平靜，告別看牙恐懼。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
+            乳牙齲齒預防 ‧ 早期塗氟 ‧ 空間維持器
+          </div>
+        </div>
+
+        <!-- Bento 4: 美容牙科與微創美學 -->
+        <div class="rounded-3xl bg-white p-7 sm:p-8 border border-slate-200/90 shadow-subtle hover:shadow-md transition-all duration-300 flex flex-col justify-between reveal">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-teal-50 border border-teal-100 text-teal-700 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">美容牙科 ‧ 微笑美學</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              陶瓷美白貼片、全瓷冠修復、冷光美白與牙齦微整形。透過精準比例對稱雕琢，量身打造透亮自然且堅固耐用的自信微笑線。
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 text-xs text-slate-500 font-medium">
+            保留珍貴齒質 ‧ 頂級瓷塊生物相容材質
+          </div>
+        </div>
+
+        <!-- Bento 5: 一般牙科與全方位照護 -->
+        <div class="md:col-span-2 lg:col-span-3 rounded-3xl bg-white p-7 sm:p-8 border border-slate-200/90 shadow-subtle hover:shadow-md transition-all duration-300 flex flex-col sm:flex-row items-center justify-between gap-6 reveal">
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-2 text-xs font-semibold text-medteal-700 bg-medteal-50 px-2.5 py-1 rounded-md">
+              醫學中心級醫療品質
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">一般牙科 ‧ 全民健保與牙周守護</h3>
+            <p class="text-sm text-slate-600 max-w-2xl leading-relaxed">
+              優質的全民健保醫療是我們的核心初衷。提供顯微根管治療、定期洗牙與口腔篩檢、深層牙周病照護、微創拔牙與補牙，為口腔奠定深厚健康的基石。
+            </p>
+          </div>
+          <div class="shrink-0 w-full sm:w-auto">
+            <a href="#booking" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition">
+              預約一般健保檢查
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ALLIANCE CLINICS: 怡登聯合體系分院 -->
+  <section id="alliance" class="py-20 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+        <div>
+          <span class="text-xs uppercase font-bold tracking-widest text-medteal-700">CLINIC LOCATIONS</span>
+          <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">怡登牙醫 ‧ 聯合體系服務據點</h2>
+          <p class="text-slate-600 text-sm mt-2">雙北多點佈局，提供一致高規格的滅菌環境與專科轉診網絡。</p>
+        </div>
+        <div class="text-xs text-slate-500 font-medium">
+          各分院均落實完整預約制，保障充裕專注的診療時段
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Clinic 1: 怡登總院 -->
+        <div class="p-6 rounded-2xl bg-medwhite border border-slate-200/90 hover:border-medteal-300 transition-all duration-300 group">
+          <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-medteal-700 font-bold mb-4 group-hover:bg-medteal-700 group-hover:text-white transition">
+            01
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-1">怡登總院</h4>
+          <p class="text-xs text-medteal-700 font-semibold mb-3">綜合齒科 ‧ 專科轉診核心</p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            配備多間高規格無菌診療室，提供整合式全口齒顎重建與健保家庭牙醫照護。
+          </p>
+          <span class="inline-flex items-center text-xs font-semibold text-slate-800 gap-1">
+            台北市核心院區 <span>→</span>
+          </span>
+        </div>
+
+        <!-- Clinic 2: 怡登唯美 -->
+        <div class="p-6 rounded-2xl bg-medwhite border border-slate-200/90 hover:border-medteal-300 transition-all duration-300 group">
+          <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-medteal-700 font-bold mb-4 group-hover:bg-medteal-700 group-hover:text-white transition">
+            02
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-1">怡登唯美</h4>
+          <p class="text-xs text-medteal-700 font-semibold mb-3">隱適美® 旗艦 ‧ 微笑美學</p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            著重前牙美學修復、全瓷美白貼片與數位隱適美療程，營造精品私塾般的靜謐隱私感。
+          </p>
+          <span class="inline-flex items-center text-xs font-semibold text-slate-800 gap-1">
+            高質感美學中心 <span>→</span>
+          </span>
+        </div>
+
+        <!-- Clinic 3: 小小怡登 -->
+        <div class="p-6 rounded-2xl bg-medwhite border border-slate-200/90 hover:border-medteal-300 transition-all duration-300 group">
+          <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-medteal-700 font-bold mb-4 group-hover:bg-medteal-700 group-hover:text-white transition">
+            03
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-1">小小怡登</h4>
+          <p class="text-xs text-medteal-700 font-semibold mb-3">兒童牙科專門 ‧ 笑氣輔助治療</p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            專門為幼童與青少年規劃之童趣減壓空間，耐心的兒童專科醫師團隊帶領孩子快樂看牙。
+          </p>
+          <span class="inline-flex items-center text-xs font-semibold text-slate-800 gap-1">
+            零恐懼兒童診療 <span>→</span>
+          </span>
+        </div>
+
+        <!-- Clinic 4: 新店千悅 -->
+        <div class="p-6 rounded-2xl bg-medwhite border border-slate-200/90 hover:border-medteal-300 transition-all duration-300 group">
+          <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-medteal-700 font-bold mb-4 group-hover:bg-medteal-700 group-hover:text-white transition">
+            04
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-1">新店千悅牙醫</h4>
+          <p class="text-xs text-medteal-700 font-semibold mb-3">新北旗艦聯合 ‧ 全人專科照護</p>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">
+            在地深耕家庭醫療與齒顎矯正，引進高階 3D 斷層掃描設備，守護新北居民牙齒健康。
+          </p>
+          <span class="inline-flex items-center text-xs font-semibold text-slate-800 gap-1">
+            新店核心醫療 <span>→</span>
+          </span>
+        </div>
+
+      </div>
+
+      <!-- Holiday / Notice Alert Box from Original Site -->
+      <div class="mt-10 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 flex items-start gap-3">
+        <svg class="w-5 h-5 text-medteal-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <div>
+          <span class="font-bold text-slate-800">就診提醒：</span>
+          為維護醫療品質，國定假日與連續假期看診時間調整請依現場及電話預約專案公告為準；怡登總院、唯美、小小怡登與千悅牙醫診所皆採預約看診制，敬請先行來電或使用 LINE 線上排診，避免現場久候。
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAST ONLINE CONSULTATION / APPOINTMENT FORM -->
+  <section id="booking" class="py-20 bg-medwhite relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="rounded-3xl bg-white p-8 sm:p-12 shadow-xl border border-medteal-100/90 relative">
+        <div class="max-w-2xl mx-auto text-center space-y-3 mb-10">
+          <span class="px-3 py-1 rounded-full bg-medteal-50 text-medteal-700 text-xs font-bold border border-medteal-200">
+            30 SECONDS QUICK BOOKING
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            線上預約 ‧ 專業醫師諮詢門診
+          </h2>
+          <p class="text-slate-600 text-sm">
+            填寫您的基本資訊與諮詢項目，我們將由專屬健康管理顧問於 1 個工作日內致電或 LINE 與您確認時間。
+          </p>
+        </div>
+
+        <form id="clinic-booking-form" class="space-y-6" onsubmit="event.preventDefault(); alert('【預覽展示模式】此為怡登牙醫診所官方網站概念預覽頁。\n您的預約諮詢資料已在前端成功驗證！真實上線後可即時串接診所 LINE Official 或 HIS 預約系統。');">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-2">貴賓姓名 *</label>
+              <input type="text" required placeholder="例如：林雅婷" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-medteal-600 focus:border-transparent transition bg-slate-50/50">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-2">聯絡電話 / 手機 *</label>
+              <input type="tel" required placeholder="0912-345-678" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-medteal-600 focus:border-transparent transition bg-slate-50/50">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-2">欲諮詢診療項目 *</label>
+              <select class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-medteal-600 focus:border-transparent transition bg-slate-50/50 text-slate-700">
+                <option value="invisalign">隱適美® 隱形矯正諮詢（成人 / 青少年）</option>
+                <option value="pediatric">小小怡登 兒童牙科 / 笑氣鎮靜門診</option>
+                <option value="orthodontics">傳統 / 戴蒙齒顎矯正評估</option>
+                <option value="cosmetic">美容牙科（陶瓷貼片 / 冷光美白）</option>
+                <option value="general">一般牙科 / 洗牙 / 健保定期檢查</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-2">偏好就診院所 *</label>
+              <select class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-medteal-600 focus:border-transparent transition bg-slate-50/50 text-slate-700">
+                <option value="main">怡登牙醫診所（總院）</option>
+                <option value="aesthetic">怡登唯美牙醫診所</option>
+                <option value="kids">小小怡登牙醫診所（兒童專責）</option>
+                <option value="xindian">新店千悅牙醫診所</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-2">您的口腔狀況或備註需求（選填）</label>
+            <textarea rows="3" placeholder="例如：想諮詢前牙齒列不整問題，方便聯繫時段為平日下午..." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-medteal-600 focus:border-transparent transition bg-slate-50/50"></textarea>
+          </div>
+
+          <div class="text-center pt-2">
+            <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-xl bg-medteal-700 hover:bg-medteal-800 text-white font-bold text-sm tracking-wide shadow-md hover:shadow-subtle transition duration-200">
+              確認送出預約需求
+            </button>
+            <p class="text-[11px] text-slate-400 mt-3">送出後將由診所人員以電話或簡訊與您聯繫最終掛號時段。</p>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HIRE DESIGNER / CONTACT WEB ARCHITECT SECTION (Mandatory Specification) -->
+  <section id="hire-designer" class="py-20 bg-gradient-to-b from-slate-900 to-medslate-900 text-white relative overflow-hidden border-t-2 border-medteal-600">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-medteal-500/20 text-medteal-300 text-xs font-semibold border border-medteal-400/30">
+          WEBSITE REDESIGN PROPOSAL
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+          喜歡為【怡登牙醫】量身打造的新版視覺？
+        </h2>
+        <p class="text-slate-300 text-sm leading-relaxed">
+          本頁面為專業數位架構師團隊針對「怡登牙醫」品牌現有網站進行的現代化升級預覽版（強化醫療安全感、手機 RWD 體驗、診所聯盟導流及高轉化預約模組）。如果您希望將此設計完整落地或洽詢合作，歡迎直接與我們聯絡！
+        </p>
+        <div class="text-xs text-medteal-400 font-mono pt-1">
+          設計總監聯絡信箱：<a href="mailto:allanlinallan@gmail.com" class="underline hover:text-white transition">allanlinallan@gmail.com</a>
+        </div>
+      </div>
+
+      <!-- Designer Contact Box -->
+      <div class="glass-card bg-slate-800/80 p-8 sm:p-10 rounded-3xl border border-slate-700 shadow-2xl">
+        <form id="designer-contact-form" class="space-y-6" onsubmit="event.preventDefault();">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-2">公司 / 診所名稱</label>
+              <input type="text" id="prop-company" value="怡登牙醫診所 (Esthetic Dent)" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-medteal-400 focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-2">您的稱呼 / 職稱 *</label>
+              <input type="text" id="prop-name" placeholder="例如：院長秘書 / 陳醫師" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-medteal-400 focus:border-transparent">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-2">聯絡電話（建議填寫）</label>
+              <input type="tel" id="prop-phone" placeholder="09xx-xxx-xxx" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-medteal-400 focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-2">您的電子郵件信箱</label>
+              <input type="email" id="prop-email" placeholder="name@esthetic-dent.com.tw" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-medteal-400 focus:border-transparent">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-2">需求說明或想進一步討論的項目</label>
+            <textarea id="prop-notes" rows="3" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-medteal-400 focus:border-transparent" placeholder="我想詢問網站改版費用、上線時程、LINE 預約模組與多據點 SEO 架構串接細節..."></textarea>
+          </div>
+
+          <!-- Dual Email Buttons -->
+          <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <button type="button" onclick="sendViaGmail()" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-medteal-500 hover:bg-medteal-600 text-slate-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition duration-200">
+              <svg class="w-4 h-4 text-slate-950" viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              <span>用 Gmail 網頁版一鍵回信</span>
+            </button>
+            <button type="button" onclick="sendViaMailto()" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white font-semibold text-sm flex items-center justify-center gap-2 border border-slate-600 transition duration-200">
+              <svg class="w-4 h-4 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>使用預設信箱寄出</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-14 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <!-- Col 1 -->
+        <div class="space-y-3 md:col-span-1">
+          <div class="flex items-center gap-2 text-white font-bold text-lg">
+            <span>怡登牙醫診所</span>
+          </div>
+          <p class="text-[12px] leading-relaxed text-slate-400">
+            創立於 2002 年。醫學中心級嚴謹分科與私人診所親切照護。您自信而滿意的微笑，是我們衷心的期盼。
+          </p>
+          <p class="text-[11px] text-slate-400">
+            原廠官方信箱：service.esthetic.dent@gmail.com
+          </p>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="space-y-2">
+          <p class="text-white font-bold text-sm">主要專科服務</p>
+          <ul class="space-y-1.5 text-[12px]">
+            <li><a href="#invisalign" class="hover:text-medteal-400 transition">隱適美® 數位隱形矯正</a></li>
+            <li><a href="#invisalign" class="hover:text-medteal-400 transition">兒童與青少年隱形矯正</a></li>
+            <li><a href="#services" class="hover:text-medteal-400 transition">齒顎矯正專科</a></li>
+            <li><a href="#pediatric" class="hover:text-medteal-400 transition">小小怡登 兒童笑氣牙科</a></li>
+            <li><a href="#services" class="hover:text-medteal-400 transition">全瓷冠 ‧ 陶瓷美白貼片</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="space-y-2">
+          <p class="text-white font-bold text-sm">體系聯合分院</p>
+          <ul class="space-y-1.5 text-[12px]">
+            <li>怡登牙醫總院</li>
+            <li>怡登唯美牙醫診所</li>
+            <li>小小怡登牙醫診所（兒童專責）</li>
+            <li>新店千悅牙醫診所</li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="space-y-2">
+          <p class="text-white font-bold text-sm">安心醫療聲明</p>
+          <p class="text-[11px] leading-relaxed text-slate-400">
+            本網站療程案例與衛教資訊僅供醫療知識參考，每位患者口腔骨骼條件與體質皆有不同，實際診療方式與效果請遵照醫師親自門診診斷評估為準。
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
+        <p>版權所有 © 2002 - 2025 怡登牙醫診所 Esthetic Dent. All Rights Reserved.</p>
+        <p class="text-slate-400">Concept Redesign Spec for Esthetic Dent ｜ Modern Medical UX Architecture</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- MOBILE FIXED CTA BAR (Bottom Floating) -->
+  <div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-lg border-t border-slate-200 px-4 py-2.5 flex items-center justify-between gap-2 shadow-lg">
+    <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-emerald-50 text-emerald-700 font-bold text-xs border border-emerald-200">
+      <svg class="w-4 h-4 fill-emerald-600" viewBox="0 0 24 24"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.814 4.269 8.846 10.019 9.585.39.084.922.258 1.057.592.12.303.079.778.039 1.085l-.171 1.026c-.053.303-.242 1.186 1.039.646 1.281-.54 6.918-4.074 9.448-6.975 1.76-1.933 2.569-3.896 2.569-5.959z"/></svg>
+      LINE 諮詢
+    </a>
+    <a href="#booking" class="flex-1 inline-flex items-center justify-center py-2.5 rounded-xl bg-medteal-700 text-white font-bold text-xs shadow-sm">
+      線上預約門診
+    </a>
+  </div>
+
+  <!-- JAVASCRIPT: Scroll Reveal & Email Form Logic -->
+  <script>
+    // Reveal On Scroll via IntersectionObserver
+    document.addEventListener("DOMContentLoaded", function() {
+      const reveals = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: "0px 0px -40px 0px"
+      });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+
+    // Hire Designer Email Helper Logic
+    function getHireFormData() {
+      const company = document.getElementById('prop-company').value || '怡登牙醫診所';
+      const name = document.getElementById('prop-name').value || '貴賓';
+      const phone = document.getElementById('prop-phone').value || '未填寫';
+      const email = document.getElementById('prop-email').value || '未填寫';
+      const notes = document.getElementById('prop-notes').value || '我有興趣請貴公司幫我做網站（參考新版怡登牙醫概念預覽版）';
+      const currentUrl = window.location.href;
+
+      const subject = `【網站改版委託諮詢】來自 ${company} - ${name}`;
+      const body = `您好，我們對「怡登牙醫診所」這份新版 RWD 官網概念設計非常有興趣，希望能進一步洽詢：
+
+公司 / 診所名稱：${company}
+聯絡人姓名：${name}
+聯絡電話：${phone}
+電子信箱：${email}
+
+具體需求或說明：
+${notes}
+
+--------------------------
+參考預覽頁面連結：${currentUrl}
+期待您的專業回覆，謝謝！`;
+
+      return { subject, body };
+    }
+
+    function sendViaGmail() {
+      const { subject, body } = getHireFormData();
+      const targetEmail = "allanlinallan@gmail.com";
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(targetEmail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank');
+    }
+
+    function sendViaMailto() {
+      const { subject, body } = getHireFormData();
+      const targetEmail = "allanlinallan@gmail.com";
+      const mailtoUrl = `mailto:${targetEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+
+</body>
+</html>
