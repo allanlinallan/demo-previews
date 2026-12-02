@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>王百鋼模股份有限公司 | Wangbai Steel Mold Co., Ltd. - 高精密塑膠射出模具與代工製造</title>
+  <meta name="description" content="王百鋼模（Wangbai Steel Mold Co., Ltd.）擁有20年以上精密模具工程經驗，榮獲 ISO 9001 TUV 與 D&B D-U-N-S 鄧白氏企業認證。專注於汽車零配件、3C電子、家用電器與文具等雙色模、熱澆道、氣輔模具設計製造。">
+  
+  <!-- Open Graph / Schema Meta -->
+  <meta property="og:title" content="王百鋼模股份有限公司 | 精密模具製造專家">
+  <meta property="og:description" content="20+年塑膠模具設計、射出成型OEM、ISO 9001 TUV品質認證，提供全球信賴的精密鋼模解決方案。">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Noto Sans TC & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0F172A',
+              slate: '#1E293B',
+              surface: '#334155',
+              gold: '#F59E0B',
+              goldHover: '#D97706',
+              goldLight: '#FEF3C7',
+              accent: '#38BDF8',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          backgroundImage: {
+            'radial-gradient': 'radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.15) 0%, rgba(15, 23, 42, 0) 70%)',
+            'mesh-pattern': 'radial-gradient(at 100% 0%, rgba(245, 158, 11, 0.12) 0px, transparent 50%), radial-gradient(at 0% 100%, rgba(56, 189, 248, 0.08) 0px, transparent 50%)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "王百鋼模股份有限公司",
+    "alternateName": "Wangbai Steel Mold Co., Ltd.",
+    "url": "https://wb-mold.com.tw",
+    "logo": "https://wb-mold.com.tw/logo.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+886-6-2434152",
+      "contactType": "customer service",
+      "email": "wangbai.mold@msa.hinet.net",
+      "areaServed": ["TW", "Worldwide"],
+      "availableLanguage": ["zh-TW", "en"]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "鹽信街146巷31號",
+      "addressLocality": "永康區",
+      "addressRegion": "台南市",
+      "postalCode": "710",
+      "addressCountry": "TW"
+    },
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "ISO 9001:2008 TUV Certification"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "D&B D-U-N-S Registered Parts Certificate"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* 滾動動畫核心樣式 */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .text-glow {
+      text-shadow: 0 0 24px rgba(245, 158, 11, 0.35);
+    }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.65);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-card:hover {
+      border-color: rgba(245, 158, 11, 0.35);
+      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), 0 0 20px 0 rgba(245, 158, 11, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-brand-navy text-slate-100 font-sans antialiased selection:bg-brand-gold selection:text-brand-navy overflow-x-hidden">
+
+  <!-- 1. 頂部概念預覽頂部橫幅 (Preview Banner) -->
+  <div class="relative z-50 bg-gradient-to-r from-slate-900 via-brand-navy to-slate-900 border-b border-brand-gold/30 px-4 py-2.5 sm:px-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
+      <div class="flex items-center gap-2 text-slate-200">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-brand-gold text-brand-navy font-black text-xs animate-pulse">!</span>
+        <span>專為 <strong class="text-white font-semibold">王百鋼模 (Wangbai Steel Mold)</strong> 打造之新版 RWD 官網概念預覽（支援全球高安全 HTTPS / 現代響應式 / 雙語架構）</span>
+      </div>
+      <a href="#hire-designer" class="group shrink-0 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-brand-gold/15 hover:bg-brand-gold text-brand-gold hover:text-brand-navy border border-brand-gold/40 font-medium transition-all duration-300">
+        <span>✉️ 喜歡此旗艦版型？點此聯絡設計團隊</span>
+        <svg class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- 導航列 (Global Navigation) -->
+  <header class="sticky top-0 z-40 bg-brand-navy/80 backdrop-blur-md border-b border-white/5 transition-all duration-300" id="main-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- 品牌標誌與英文名稱 -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-gold to-amber-700 flex items-center justify-center font-black text-brand-navy text-xl tracking-tighter shadow-lg shadow-brand-gold/20 group-hover:scale-105 transition-transform">
+          WB
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold text-lg sm:text-xl tracking-wide text-white">王百鋼模</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-brand-gold/20 text-brand-gold font-mono border border-brand-gold/30">ISO 9001</span>
+          </div>
+          <p class="text-[11px] text-slate-400 font-medium tracking-wider uppercase">Wangbai Steel Mold Co., Ltd.</p>
+        </div>
+      </a>
+
+      <!-- 導航連結 -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-brand-gold transition-colors">關於王百</a>
+        <a href="#advantages" class="hover:text-brand-gold transition-colors">經營理念</a>
+        <a href="#products" class="hover:text-brand-gold transition-colors">模具與射出技術</a>
+        <a href="#certification" class="hover:text-brand-gold transition-colors">國際品質認證</a>
+        <a href="#inquiry" class="hover:text-brand-gold transition-colors">線上諮詢</a>
+      </nav>
+
+      <!-- 右側 CTA -->
+      <div class="hidden sm:flex items-center gap-4">
+        <div class="text-right text-xs">
+          <p class="text-slate-400">廠區專線 (台南永康)</p>
+          <a href="tel:886-6-2434152" class="font-bold text-white hover:text-brand-gold transition-colors">06-2434152</a>
+        </div>
+        <a href="#inquiry" class="px-5 py-2.5 rounded-lg bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm shadow-lg shadow-brand-gold/20 hover:shadow-brand-gold/40 transition-all transform hover:-translate-y-0.5">
+          技術評估與報價
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. 電影級 Hero 區塊 -->
+  <section class="relative pt-12 pb-24 lg:pt-20 lg:pb-32 overflow-hidden bg-mesh-pattern">
+    <!-- 背景光暈裝飾 -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-brand-gold/10 blur-[130px] rounded-full pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <!-- 左側主標與訴求 -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/80 border border-brand-gold/30 text-brand-gold text-xs font-semibold tracking-wide shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+            台灣精密塑膠鋼模製造廠 ‧ 20+ 年淬鍊技術
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.15] text-white">
+            卓越精度 ‧ 穩健品質<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold via-amber-200 to-amber-500 text-glow">塑膠射出鋼模</span> 與 OEM 製造專家
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal">
+            王百鋼模（WB）深耕模具領域逾 20 年，配備精密自動化加工設備與專精模具工程團隊。我們以嚴格把關的品質承諾、即時交期及合理競爭力價格，為客戶量身打造汽車零配件、3C電子、家用電器及各式精密模具。
+          </p>
+
+          <!-- 動作按鈕 -->
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#inquiry" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-brand-gold to-amber-600 hover:from-amber-500 hover:to-brand-gold text-brand-navy font-extrabold text-base shadow-xl shadow-brand-gold/25 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              <span>立即洽詢模具開發</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="#products" class="w-full sm:w-auto px-7 py-3.5 rounded-xl glass-card text-white hover:text-brand-gold font-semibold text-base transition-colors flex items-center justify-center gap-2">
+              <span>瀏覽模具範疇</span>
+              <svg class="w-4 h-4 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+          </div>
+
+          <!-- 信任指標微型標籤 -->
+          <div class="pt-6 border-t border-slate-800 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-slate-400">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+              <span>TÜV ISO 9001:2008 驗證</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+              <span>D&B 鄧白氏全球企業認證</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+              <span>模具設計開發 ‧ 射出 OEM 一貫作業</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側：高質感主視覺圖與動態數據卡片 -->
+        <div class="lg:col-span-5 relative reveal">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- 裝飾邊框背板 -->
+            <div class="absolute -inset-1.5 bg-gradient-to-tr from-brand-gold/30 to-sky-500/20 rounded-2xl blur-lg opacity-70"></div>
+            
+            <div class="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-slate-900">
+              <img 
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85" 
+                alt="Wangbai Steel Mold 精密製造與現代企業形象" 
+                class="w-full h-[430px] object-cover object-center filter brightness-90 contrast-105 transform hover:scale-105 transition-transform duration-700"
+                loading="eager"
+              >
+              <!-- 遮罩圖層 -->
+              <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent"></div>
+              
+              <!-- 浮動數據卡片 1 -->
+              <div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl glass-card border border-white/15">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="text-xs text-brand-gold font-bold tracking-wider uppercase">品質技術保證</p>
+                    <p class="text-sm font-semibold text-white mt-0.5">全自動高精度加工機台群備便</p>
+                  </div>
+                  <div class="text-right">
+                    <span class="text-2xl font-black text-brand-gold tracking-tight">20+</span>
+                    <span class="text-[11px] block text-slate-300 font-medium">年實戰經驗</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 浮動徽章 2 -->
+            <div class="absolute -top-4 -right-4 px-4 py-2.5 rounded-xl glass-card border border-brand-gold/40 shadow-xl hidden sm:flex items-center gap-2.5">
+              <div class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse"></div>
+              <span class="text-xs font-semibold text-white">台灣永康廠區 ‧ 產能即時對接</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 核心數據與信賴指標 (Metrics Strip) -->
+  <section class="py-10 bg-slate-900/80 border-y border-white/5 relative z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8 text-center reveal">
+        <div class="p-4 rounded-xl bg-slate-800/40 border border-white/5">
+          <p class="text-3xl lg:text-4xl font-extrabold text-brand-gold font-mono">20<span class="text-xl">+</span></p>
+          <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">模具設計與製造資歷</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-800/40 border border-white/5">
+          <p class="text-3xl lg:text-4xl font-extrabold text-white font-mono">ISO 9001</p>
+          <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">TÜV 國際品質認證標準</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-800/40 border border-white/5">
+          <p class="text-3xl lg:text-4xl font-extrabold text-brand-gold font-mono">100<span class="text-xl">%</span></p>
+          <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">準時交期與滿意服務保證</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-800/40 border border-white/5">
+          <p class="text-3xl lg:text-4xl font-extrabold text-white font-mono">D&B</p>
+          <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">鄧白氏全球企業登錄企業</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 現代 Bento Grid 非對稱網格：核心優勢與經營理念 -->
+  <section id="advantages" class="py-24 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold px-3 py-1 rounded bg-brand-gold/10 border border-brand-gold/20">Business Philosophy</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mt-3">王百鋼模 ‧ 三大核心經營承諾</h2>
+        <p class="text-slate-400 mt-3 text-sm sm:text-base">
+          ※ Quality, Technology, Services guarantee ※ 我們不一味承諾削價犧牲品質，而是致力於為客戶提供經得起考驗的精密技術與售後支援。
+        </p>
+      </div>
+
+      <!-- Bento Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-6 reveal">
+        
+        <!-- 卡片 1: 品質導向 Quality Focus (佔 7 欄) -->
+        <div class="lg:col-span-7 rounded-2xl glass-card p-8 sm:p-10 relative overflow-hidden transition-all duration-300 flex flex-col justify-between">
+          <div class="absolute -right-12 -top-12 w-48 h-48 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center font-black text-xl mb-6">
+              01
+            </div>
+            <span class="text-xs font-mono font-bold text-brand-gold uppercase tracking-wider">Quality Focus</span>
+            <h3 class="text-2xl font-bold text-white mt-1 mb-3">品質第一 ‧ 品質嚴格堅持</h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              「我們絕不承諾超低價卻產出劣質模具。」王百鋼模始終將模具與射出製品的鋼性、公差及表面精度放在首位。以合理的競爭價格、完善負責的後續保固，成為客戶最堅實的後盾。
+            </p>
+          </div>
+          <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap gap-3">
+            <span class="px-3 py-1 rounded-md bg-slate-800/70 text-xs text-slate-300 border border-white/5">高精度公差控制</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/70 text-xs text-slate-300 border border-white/5">鋼材與熱處理嚴選</span>
+            <span class="px-3 py-1 rounded-md bg-slate-800/70 text-xs text-slate-300 border border-white/5">責任保固與修模機制</span>
+          </div>
+        </div>
+
+        <!-- 卡片 2: 技術創新 Technology Innovation (佔 5 欄) -->
+        <div class="lg:col-span-5 rounded-2xl glass-card p-8 sm:p-10 relative overflow-hidden transition-all duration-300 flex flex-col justify-between">
+          <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-sky-500/10 rounded-full blur-3xl pointer-events-none"></div>
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center font-black text-xl mb-6">
+              02
+            </div>
+            <span class="text-xs font-mono font-bold text-sky-400 uppercase tracking-wider">Technology Innovation</span>
+            <h3 class="text-2xl font-bold text-white mt-1 mb-3">技術領先 ‧ 先進機台持續投資</h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              王百積極導入先進加工工藝與高效自動化設備。透過持續的技術革新，有效提高生產效能並優化量產成本，維持企業長青的競爭優勢。
+            </p>
+          </div>
+          <div class="mt-8 pt-6 border-t border-white/10">
+            <p class="text-xs text-slate-400">配備先進放電加工機 (EDM)、CNC 精密加工與自動量測系統</p>
+          </div>
+        </div>
+
+        <!-- 卡片 3: 服務滿意 Services Satisfaction (佔 5 欄) -->
+        <div class="lg:col-span-5 rounded-2xl glass-card p-8 sm:p-10 relative overflow-hidden transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-black text-xl mb-6">
+              03
+            </div>
+            <span class="text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider">Services Satisfaction</span>
+            <h3 class="text-2xl font-bold text-white mt-1 mb-3">客戶為本 ‧ 一站式全方位服務</h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              從初期模具圖面設計、射出流道分析、精準開模製造到試模調校與 OEM 代工量產，貫徹「以客戶為中心」原則，提供無微不至的技術諮詢與滿意服務。
+            </p>
+          </div>
+          <div class="mt-8 pt-6 border-t border-white/10 flex items-center gap-2 text-xs text-emerald-400">
+            <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            <span>建立長期夥伴信賴與互信價值</span>
+          </div>
+        </div>
+
+        <!-- 卡片 4: 模具製造流程簡介 (佔 7 欄) -->
+        <div class="lg:col-span-7 rounded-2xl glass-card p-8 sm:p-10 relative overflow-hidden transition-all duration-300 flex flex-col justify-between border-brand-gold/20">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono font-bold text-brand-gold uppercase tracking-wider">Processing Procedure</span>
+              <span class="text-xs text-slate-400">標準作業程序</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-6">嚴謹透明的模具開發五步流程</h3>
+
+            <!-- 流程步驟橫向網格 -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+              <div class="p-3.5 rounded-xl bg-slate-800/80 border border-white/5 text-center">
+                <span class="text-xs text-brand-gold font-bold block mb-1">STEP 01</span>
+                <p class="font-bold text-white text-sm">圖面與流道評估</p>
+                <p class="text-[11px] text-slate-400 mt-1">DFM & 結構檢討</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-800/80 border border-white/5 text-center">
+                <span class="text-xs text-brand-gold font-bold block mb-1">STEP 02</span>
+                <p class="font-bold text-white text-sm">精密數控加工</p>
+                <p class="text-[11px] text-slate-400 mt-1">CNC / EDM / 線切割</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-800/80 border border-white/5 text-center">
+                <span class="text-xs text-brand-gold font-bold block mb-1">STEP 03</span>
+                <p class="font-bold text-white text-sm">合模與組配工程</p>
+                <p class="text-[11px] text-slate-400 mt-1">匠人級細修配模</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-800/80 border border-white/5 text-center">
+                <span class="text-xs text-brand-gold font-bold block mb-1">STEP 04</span>
+                <p class="font-bold text-white text-sm">試模與量產交付</p>
+                <p class="text-[11px] text-slate-400 mt-1">T1 試模樣品確認</p>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 mt-6 pt-4 border-t border-white/10">
+            提供及時樣品檢測報告（FAI）與後續射出成型生產對策，縮短客戶新產品上市週期（Time-to-Market）。
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 模具類型與主力產品 (Products & Mold Types) -->
+  <section id="products" class="py-24 bg-slate-900/60 relative z-10 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-gold px-3 py-1 rounded bg-brand-gold/10 border border-brand-gold/20">Manufacturing Capabilities</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white mt-3">核心模具技術與應用領域</h2>
+          <p class="text-slate-400 mt-2 text-sm sm:text-base">針對不同產業的塑膠機構件，提供高耐用度、高穩定性的射出鋼模解決方案。</p>
+        </div>
+        <div class="mt-4 md:mt-0">
+          <span class="text-xs font-mono text-slate-400 bg-slate-800 px-3 py-1.5 rounded-lg border border-white/10">Taiwan Precision Mold Center</span>
+        </div>
+      </div>
+
+      <!-- 兩大核心分類展示 -->
+      <div class="grid lg:grid-cols-2 gap-8 mb-12 reveal">
+        
+        <!-- 左分類：模具特殊工藝類別 (Types of Mold) -->
+        <div class="glass-card rounded-2xl p-8 border-brand-gold/20">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b border-white/10">
+            <div class="w-10 h-10 rounded-lg bg-brand-gold/20 text-brand-gold flex items-center justify-center font-bold">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-white">先進模具工法 (Types of Mold)</h3>
+              <p class="text-xs text-slate-400">多樣化射出製程工藝支援</p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-brand-gold/30 transition-all">
+              <h4 class="text-base font-bold text-brand-gold">雙色模具 (Bi-color Mold)</h4>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                支援雙色、雙料複合射出成型（2K Injection），提升產品外觀質感與機構密封密合度。
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-brand-gold/30 transition-all">
+              <h4 class="text-base font-bold text-brand-gold">熱澆道系統 (Hot Runner)</h4>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                精確溫控澆口設計，大幅降低廢料與成型週期，提高自動化連續生產效能。
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-brand-gold/30 transition-all">
+              <h4 class="text-base font-bold text-brand-gold">氣體輔助射出 (Gas Assist Mold)</h4>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                利用高壓氮氣掏空厚件核心，杜絕縮水痕與變形，實現輕量化且高強度之結構件。
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-brand-gold/30 transition-all">
+              <h4 class="text-base font-bold text-brand-gold">薄肉成型技術 (Thin Wall Products)</h4>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                針對高流動性與高速射出開發之超薄壁高強度模具，極致追求成型週期最短化。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右分類：主要製品應用領域 (Main Products) -->
+        <div class="glass-card rounded-2xl p-8 border-brand-gold/20">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b border-white/10">
+            <div class="w-10 h-10 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-white">模具應用領域 (Main Products)</h3>
+              <p class="text-xs text-slate-400">日常生活與工業級產品應用</p>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-sky-400/30 transition-all">
+              <h4 class="text-base font-bold text-white flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>汽車零配件 (Auto Parts)
+              </h4>
+              <p class="text-xs text-slate-300 mt-1">
+                車用燈具座、儀表板飾框、出風口、內外裝飾件與汽車機構塑膠件模具。
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-sky-400/30 transition-all">
+              <h4 class="text-base font-bold text-white flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>3C 與電子零件 (Electronic Molds)
+              </h4>
+              <p class="text-xs text-slate-300 mt-1">
+                手機外殼與零組件、PC 電腦週邊外殼、數位影音機殼及高精度接插件模具。
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-sky-400/30 transition-all">
+              <h4 class="text-base font-bold text-white flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>家用電器模具 (Appliance Mold)
+              </h4>
+              <p class="text-xs text-slate-300 mt-1">
+                日常家電外殼、廚房電器配件、清淨機等中大型外觀件與結構鋼模。
+              </p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-800/70 border border-white/5 hover:border-sky-400/30 transition-all">
+              <h4 class="text-base font-bold text-white flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-gold"></span>文具與生活用品 (Stationery Mold)
+              </h4>
+              <p class="text-xs text-slate-300 mt-1">
+                精密書寫工具機構模具、辦公事務文具外殼與耐衝擊日常消耗製品模具。
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- OEM 射出代工服務條列 -->
+      <div class="p-6 rounded-2xl bg-gradient-to-r from-slate-800/90 via-slate-850 to-slate-800 border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6 reveal">
+        <div class="space-y-1 text-center md:text-left">
+          <h4 class="text-lg font-bold text-white">模具開發 ‧ 試模 ‧ 射出成型 OEM 一貫化服務</h4>
+          <p class="text-xs sm:text-sm text-slate-400">
+            從鋼模設計（Plastic Mold Design）、模具諮詢顧問到後續塑料射出加工（Injection Molding OEM），王百為您整合供應鏈。
+          </p>
+        </div>
+        <a href="#inquiry" class="shrink-0 px-6 py-2.5 rounded-xl bg-brand-gold text-brand-navy font-bold text-sm hover:bg-brand-goldHover transition-colors shadow-md">
+          諮詢模具設計與試模
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. 國際品質認證專區 (Certifications & Credentials) -->
+  <section id="certification" class="py-20 relative z-10 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold px-3 py-1 rounded bg-brand-gold/10 border border-brand-gold/20">Certifications & Trust</span>
+        <h2 class="text-3xl font-black text-white mt-3">國際品保體系與企業信譽</h2>
+        <p class="text-slate-400 mt-2 text-sm">嚴謹品保流程，符合外銷歐美日全球供應鏈的稽核要求。</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto reveal">
+        
+        <!-- ISO 9001 -->
+        <div class="glass-card rounded-2xl p-6 sm:p-8 flex items-start gap-5 border-l-4 border-l-brand-gold">
+          <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h3 class="text-lg font-bold text-white">ISO 9001: 2008 TÜV 認證</h3>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300">Verified</span>
+            </div>
+            <p class="text-xs text-brand-gold font-mono mt-0.5">Injection Mold Supplier the ISO 9001 TUV</p>
+            <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
+              通過德國萊因 TÜV 嚴格評鑑之 ISO 9001 品質管理系統，落實自模具鋼材檢核、CNC 加工檢測、試模到出貨檢驗的全程品管。
+            </p>
+          </div>
+        </div>
+
+        <!-- D&B D-U-N-S -->
+        <div class="glass-card rounded-2xl p-6 sm:p-8 flex items-start gap-5 border-l-4 border-l-sky-500">
+          <div class="w-12 h-12 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h3 class="text-lg font-bold text-white">D&B D-U-N-S 鄧白氏企業認證</h3>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-sky-500/20 text-sky-300">Registered</span>
+            </div>
+            <p class="text-xs text-sky-400 font-mono mt-0.5">D&B D-U-N-S Registered Parts Certificate</p>
+            <p class="text-slate-300 text-xs sm:text-sm mt-3 leading-relaxed">
+              登錄美國鄧白氏全球企業專屬編碼體系，具備國際企業誠信認證，為海內外採購經理人提供高透明度與可信賴之商務交易信賴。
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. 30秒線上模具快速詢價表單 (Instant Inquiry Form) -->
+  <section id="inquiry" class="py-24 bg-gradient-to-b from-slate-900 to-brand-navy relative z-10 border-t border-white/5">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold px-3 py-1 rounded bg-brand-gold/10 border border-brand-gold/20">Rapid Inquiry</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mt-3">30 秒線上模具諮詢與開模評估</h2>
+        <p class="text-slate-400 mt-2 text-sm sm:text-base">
+          請填寫您的產品模具需求或附上 2D/3D 圖檔說明，王百工程團隊將在 24 小時內與您聯繫。
+        </p>
+      </div>
+
+      <div class="glass-card rounded-3xl p-6 sm:p-10 border border-brand-gold/25 shadow-2xl reveal">
+        <form onsubmit="handleInquirySubmit(event)" class="space-y-6">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">貴公司寶號 / 聯絡姓名 <span class="text-brand-gold">*</span></label>
+              <input type="text" required placeholder="例如：台塑企業 / 陳經理" class="w-full px-4 py-3 rounded-xl bg-slate-800/80 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-brand-gold transition-colors">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">聯絡電話 / 手機 <span class="text-brand-gold">*</span></label>
+              <input type="tel" required placeholder="例如：0912-345-678 或 06-2434152" class="w-full px-4 py-3 rounded-xl bg-slate-800/80 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-brand-gold transition-colors">
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">電子郵件 (E-mail) <span class="text-brand-gold">*</span></label>
+              <input type="email" required placeholder="contact@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-800/80 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-brand-gold transition-colors">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">模具應用類別</label>
+              <select class="w-full px-4 py-3 rounded-xl bg-slate-800/80 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-gold transition-colors">
+                <option value="auto">汽車零配件模具 (Auto Parts)</option>
+                <option value="electronics">3C 電子 / PC 電腦週邊模具</option>
+                <option value="appliance">家用電器模具 (Appliance Mold)</option>
+                <option value="stationery">文具用品 / 日用品模具</option>
+                <option value="special">雙色模 / 熱澆道 / 氣輔特殊工法</option>
+                <option value="oem">塑膠射出 OEM 代工諮詢</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">模具規格與圖面需求說明</label>
+            <textarea rows="4" placeholder="請簡要敘述穴數（Cavity）、模仁鋼材要求（如 NAK80, S136）、預估量產數量或特殊成型條件..." class="w-full px-4 py-3 rounded-xl bg-slate-800/80 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-brand-gold transition-colors"></textarea>
+          </div>
+
+          <div class="flex items-center justify-between flex-wrap gap-4 pt-2">
+            <span class="text-xs text-slate-400">廠區工程師直接評估 ‧ 恪守客戶商業圖面保密協定 (NDA)</span>
+            <button type="submit" class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-brand-gold to-amber-600 hover:from-amber-500 hover:to-brand-gold text-brand-navy font-bold text-sm shadow-xl shadow-brand-gold/20 transition-all transform hover:-translate-y-0.5">
+              立即送出開模諮詢
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 8. 專屬聯絡網站設計團隊回信表單 (ID: hire-designer，位於 Footer 之前) -->
+  <section id="hire-designer" class="py-20 bg-slate-950 relative z-20 border-t-2 border-brand-gold/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="p-8 sm:p-12 rounded-3xl bg-slate-900 border border-brand-gold/30 shadow-2xl relative overflow-hidden">
+        <div class="absolute -right-16 -top-16 w-56 h-56 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 pb-6 border-b border-white/10">
+          <div>
+            <span class="text-xs font-bold tracking-wider text-brand-gold uppercase">Website Redesign Project</span>
+            <h3 class="text-2xl sm:text-3xl font-black text-white mt-1">喜歡此新版設計嗎？聯繫設計師團隊啟動製作</h3>
+            <p class="text-slate-400 text-xs sm:text-sm mt-1">
+              為「王百鋼模股份有限公司」量身打造的現代化企業門面預覽概念。
+            </p>
+          </div>
+          <div class="text-xs sm:text-right shrink-0 bg-slate-800/80 px-4 py-2.5 rounded-xl border border-white/5">
+            <p class="text-slate-400">設計總監官方信箱</p>
+            <p class="font-mono text-brand-gold font-bold">allanlinallan@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">貴公司名稱</label>
+              <input type="text" id="hire-company" value="王百鋼模股份有限公司 (Wangbai Steel Mold Co., Ltd.)" class="w-full px-4 py-2.5 rounded-lg bg-slate-800 border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">您的稱呼 / 職稱</label>
+              <input type="text" id="hire-name" placeholder="例如：李副總 / 王特助" class="w-full px-4 py-2.5 rounded-lg bg-slate-800 border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">聯絡電話（建議填寫便於快速溝通）</label>
+            <input type="tel" id="hire-phone" placeholder="例如：0987-654-321 或 06-2434152" class="w-full px-4 py-2.5 rounded-lg bg-slate-800 border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">改版需求與期待說明</label>
+            <textarea id="hire-demand" rows="3" class="w-full px-4 py-2.5 rounded-lg bg-slate-800 border border-slate-700 text-white text-sm focus:border-brand-gold outline-none" placeholder="我們對這份新版概念網頁的風格很感興趣，希望能進一步洽談正式上線、雙語切換、後台產品上架或 HTTPS 遷移服務...">我們對這份專屬王百鋼模的新版官網設計非常感興趣，希望進一步討論正式製作與上線時程！</textarea>
+          </div>
+
+          <!-- 兩個發送按鈕：Gmail 網頁版 & 預設郵件用戶端 -->
+          <div class="pt-4 flex flex-col sm:flex-row items-center gap-4">
+            <button type="button" onclick="sendViaGmail()" class="w-full sm:flex-1 py-3.5 px-6 rounded-xl bg-gradient-to-r from-red-600 to-rose-700 hover:from-red-500 hover:to-rose-600 text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition-all">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.272H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              <span>用 Gmail 網頁版一鍵回信</span>
+            </button>
+
+            <button type="button" onclick="sendViaMailto()" class="w-full sm:flex-1 py-3.5 px-6 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>使用本機預設郵件寄出</span>
+            </button>
+          </div>
+          
+          <p class="text-[11px] text-center text-slate-400 mt-2">
+            點擊將自動匯入公司名稱、聯絡人、電話與預覽頁連結，直接展開信件洽談，省時便利。
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 官方 Footer -->
+  <footer class="bg-brand-navy border-t border-slate-800 text-slate-400 text-xs py-14 pb-28 md:pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
+        <!-- 企業基本資訊 -->
+        <div class="md:col-span-2 space-y-3">
+          <div class="flex items-center gap-2 text-white font-bold text-base">
+            <span class="w-6 h-6 rounded bg-brand-gold text-brand-navy flex items-center justify-center text-xs font-black">WB</span>
+            <span>王百鋼模股份有限公司</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-md">
+            Wangbai Steel Mold Co., Ltd. — 台灣專業塑膠模具製造廠（Mold Maker / Injection Mold Supplier）。具備二十餘年精密模具設計與射出 OEM 代工經驗，深獲國內外知名品牌信賴。
+          </p>
+          <div class="pt-2 text-slate-300 space-y-1 font-mono text-xs">
+            <p>工廠地址：台南市永康區鹽信街146巷31號</p>
+            <p class="text-[11px] text-slate-400">NO.31, Lane 146, Yansin St., Yongkang Dist., Tainan City 710, Taiwan</p>
+          </div>
+        </div>
+
+        <!-- 聯絡方式 -->
+        <div>
+          <h4 class="text-white font-bold text-sm mb-3 border-l-2 border-brand-gold pl-2">廠務聯繫管道</h4>
+          <ul class="space-y-2">
+            <li>電話：<a href="tel:886-6-2434152" class="text-slate-300 hover:text-brand-gold">06-2434152 (886-6-2434152)</a></li>
+            <li>傳真：<span>06-2434151 (886-6-2434151)</span></li>
+            <li>信箱：<a href="mailto:wangbai.mold@msa.hinet.net" class="text-slate-300 hover:text-brand-gold">wangbai.mold@msa.hinet.net</a></li>
+            <li>慣用聯絡：<span class="text-emerald-400 font-semibold">LINE 即時專人支援</span></li>
+          </ul>
+        </div>
+
+        <!-- 認證與專有名詞 -->
+        <div>
+          <h4 class="text-white font-bold text-sm mb-3 border-l-2 border-brand-gold pl-2">認證與品質標準</h4>
+          <ul class="space-y-2">
+            <li>ISO 9001: 2008 TÜV 登錄</li>
+            <li>D&B D-U-N-S 鄧白氏認證廠商</li>
+            <li>Plastic Mold / Mold Maker / Injection Mold</li>
+            <li>雙色模 / 熱澆道 / 氣體輔助成型</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
+        <p>Wangbai Steel Mold Co., Ltd. Copyright © 2025 All rights reserved. 塑膠模具 / 鋼模射出成型</p>
+        <p class="text-slate-400">Design Concept Powered for Precision Manufacturing</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機版底部固定毛玻璃 CTA 列 (Mobile Sticky Bar) -->
+  <aside aria-label="手機快速聯繫列" class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-slate-900/90 backdrop-blur-lg border-t border-brand-gold/30 px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
+    <a href="tel:886-6-2434152" class="flex-1 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white border border-white/10 text-xs font-bold flex items-center justify-center gap-1.5 transition-colors">
+      <svg class="w-4 h-4 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      <span>通話諮詢</span>
+    </a>
+    <a href="#inquiry" class="flex-1 py-2.5 rounded-lg bg-brand-gold text-brand-navy font-bold text-xs flex items-center justify-center gap-1.5 shadow-md">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+      <span>開模詢價</span>
+    </a>
+    <a href="#hire-designer" class="flex-1 py-2.5 rounded-lg bg-gradient-to-r from-red-600 to-amber-600 text-white font-bold text-xs flex items-center justify-center gap-1 text-center shadow-md">
+      <span>聯絡網頁設計</span>
+    </a>
+  </aside>
+
+  <!-- 互動腳本：滾動淡入動畫 & 設計師一鍵郵件回覆處理 -->
+  <script>
+    // 1. IntersectionObserver 滾動淡入
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+
+    // 2. 詢價表單提示
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      alert("【概念展示模式】感謝您的測試！王百鋼模新版模具詢價系統已接收到您的訊息。若您是王百鋼模管理者，歡迎滑動至頁尾與設計師聯繫上線！");
+    }
+
+    // 3. 聯絡網站設計團隊邏輯（組裝收件信箱、主旨與內文）
+    const DESIGNER_EMAIL = 'allanlinallan@gmail.com';
+
+    function getHireMailData() {
+      const company = document.getElementById('hire-company').value.trim() || '王百鋼模股份有限公司';
+      const name = document.getElementById('hire-name').value.trim() || '貴賓';
+      const phone = document.getElementById('hire-phone').value.trim() || '未填寫';
+      const demand = document.getElementById('hire-demand').value.trim() || '想了解新版官網製作與費用時程。';
+      const currentUrl = window.location.href;
+
+      const subject = `我有興趣請貴公司幫我做網站 - ${company}`;
+      const body = `您好，我是 ${company} 的 ${name}。
+
+我們在預覽貴團隊打造的概念頁面後非常喜歡，希望能進一步洽談新版官方網站的正式建置。
+
+【聯絡人詳細資訊】
+- 公司名稱：${company}
+- 聯絡人：${name}
+- 聯絡電話：${phone}
+- 需求簡述：${demand}
+- 參考之預覽頁面：${currentUrl}
+
+請您撥冗回覆或透過電話與我們聯繫，謝謝！`;
+
+      return { subject, body };
+    }
+
+    // A. Gmail 網頁版跳轉
+    function sendViaGmail() {
+      const { subject, body } = getHireMailData();
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(DESIGNER_EMAIL)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank');
+    }
+
+    // B. Mailto 本地客戶端
+    function sendViaMailto() {
+      const { subject, body } = getHireMailData();
+      const mailtoUrl = `mailto:${DESIGNER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+</body>
+</html>

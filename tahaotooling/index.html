@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大豪精密股份有限公司｜專業鋁合金壓鑄模具設計、CNC精密加工與一站式成型整合</title>
+  <meta name="description" content="大豪精密擁有30年專業累積，通過IATF 16949與ISO 9001雙認證。整合鋁合金壓鑄模具設計製造、壓鑄成型、CNC銑床車床加工至表面處理，深獲全球知名車廠與上市櫃客戶信賴。">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#060913',
+            'obsidian-surface': '#0c1220',
+            'obsidian-card': '#111827',
+            'obsidian-border': '#1f293d',
+            industrial: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'glow-amber': '0 0 40px -10px rgba(245, 158, 11, 0.35)',
+            'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.45)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Utilities */
+    .mesh-gradient {
+      background: radial-gradient(circle at 15% 20%, rgba(245, 158, 11, 0.12) 0%, transparent 45%),
+                  radial-gradient(circle at 85% 60%, rgba(217, 119, 6, 0.08) 0%, transparent 50%),
+                  radial-gradient(circle at 50% 90%, rgba(245, 158, 11, 0.05) 0%, transparent 40%),
+                  #060913;
+    }
+    .text-glow {
+      text-shadow: 0 0 24px rgba(245, 158, 11, 0.4);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: all 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .metal-border {
+      position: relative;
+    }
+    .metal-border::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.45), rgba(255, 255, 255, 0.05), rgba(245, 158, 11, 0.1));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "大豪精密股份有限公司",
+    "alternateName": "豪力國際研發有限公司",
+    "url": "https://tahaotooling.com.tw",
+    "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1000&q=85",
+    "description": "專業鋁合金壓鑄產品製造、壓鑄模具設計、CNC成品加工、外觀表面處理與組立包裝一站式整合服務。",
+    "telephone": "+886-6-2530291",
+    "email": "q1212976@ms33.hinet.net",
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "streetAddress": "中正五街61號",
+        "addressLocality": "永康區",
+        "addressRegion": "臺南市",
+        "addressCountry": "TW",
+        "name": "大豪模具廠"
+      },
+      {
+        "@type": "PostalAddress",
+        "streetAddress": "長和路一段823巷528號",
+        "addressLocality": "安南區",
+        "addressRegion": "台南市",
+        "addressCountry": "TW",
+        "name": "豪力CNC廠"
+      }
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "IATF 16949 : 2016 國際汽車品質管理系統認證"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "ISO 9001 : 2015 品質管理系統認證"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-obsidian text-slate-200 antialiased font-sans selection:bg-industrial-500 selection:text-obsidian min-h-screen">
+
+  <!-- 1. Top Concept Banner -->
+  <aside class="sticky top-0 z-50 bg-gradient-to-r from-obsidian via-[#141b2d] to-obsidian border-b border-industrial-500/30 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-2 w-2 rounded-full bg-industrial-400 animate-pulse"></span>
+        <span class="font-medium text-slate-300">
+          <strong class="text-white">✨ 專為【大豪精密股份有限公司】客製之新版 RWD 官網概念預覽</strong>
+          <span class="hidden md:inline text-slate-400">（升級 HTTPS / 現代手機雙廠架構 / 國際車規認證展示）</span>
+        </span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-industrial-500 text-obsidian font-bold text-xs uppercase tracking-wide hover:bg-industrial-400 hover:shadow-glow-amber transition-all duration-300">
+        <span>✉️ 喜歡此版型？點此聯絡製作</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- 2. Header / Nav -->
+  <header class="relative z-40 border-b border-obsidian-border/70 backdrop-blur-xl bg-obsidian/85 sticky top-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-industrial-500 to-amber-700 p-0.5 shadow-lg group-hover:scale-105 transition-transform duration-300">
+          <div class="w-full h-full bg-obsidian-surface rounded-[6px] flex items-center justify-center border border-industrial-400/30">
+            <span class="font-black text-industrial-400 tracking-tighter text-xl">DH</span>
+          </div>
+        </div>
+        <div>
+          <div class="font-extrabold text-white text-lg tracking-wider flex items-center gap-2">
+            大豪精密 <span class="text-xs px-2 py-0.5 rounded bg-industrial-500/10 border border-industrial-500/30 text-industrial-400 font-semibold tracking-normal hidden sm:inline">TAHAO</span>
+          </div>
+          <div class="text-[11px] text-slate-400 font-mono tracking-tight">豪力國際研發｜CNC・壓鑄模具</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-industrial-400 transition-colors">關於大豪</a>
+        <a href="#capabilities" class="hover:text-industrial-400 transition-colors">一站式整合服務</a>
+        <a href="#facilities" class="hover:text-industrial-400 transition-colors">雙廠設備實力</a>
+        <a href="#certifications" class="hover:text-industrial-400 transition-colors">車規雙認證</a>
+        <a href="#contact" class="hover:text-industrial-400 transition-colors">聯絡資訊</a>
+      </nav>
+
+      <!-- Quick Action -->
+      <div class="flex items-center gap-3">
+        <a href="tel:062530291" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 text-xs font-mono text-slate-300 hover:text-white border border-obsidian-border rounded-lg bg-obsidian-surface/60">
+          <svg class="w-3.5 h-3.5 text-industrial-400" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 4V3z"></path>
+          </svg>
+          06-2530291
+        </a>
+        <a href="#quote-form" class="px-4 py-2 text-xs font-bold rounded-lg bg-gradient-to-r from-industrial-500 to-industrial-600 text-obsidian hover:brightness-110 shadow-glow-amber transition-all">
+          立即線上估價
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. Hero Section -->
+  <section class="mesh-gradient relative overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-32">
+    <!-- Precision Grid Background Pattern -->
+    <div class="absolute inset-0 opacity-[0.03] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:4rem_4rem] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 space-y-7 reveal">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-industrial-500/10 border border-industrial-500/30 text-industrial-400 text-xs font-semibold tracking-wider uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-industrial-400"></span>
+            30年經驗累積｜只找大豪，就做到好
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]">
+            專業鋁合金壓鑄製造<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-industrial-400 via-amber-200 to-industrial-500">
+              從模具到成品的極致精準
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl font-light leading-relaxed">
+            整合「大豪模具廠」與「豪力CNC加工廠」雙廠動能，提供鋁合金壓鑄模具設計、壓鑄成型、CNC銑車床加工、表面處理至組立包裝的「從無到有一站式整合製造」，產品深獲國際知名車廠與上市櫃公司長期肯定。
+          </p>
+
+          <!-- Key Metrics -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-2 pb-2 max-w-xl">
+            <div class="p-3.5 rounded-xl bg-obsidian-surface/80 border border-obsidian-border metal-border">
+              <div class="text-2xl sm:text-3xl font-extrabold text-industrial-400 font-mono">30+</div>
+              <div class="text-xs text-slate-400 mt-1">年淬鍊製造工藝</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-obsidian-surface/80 border border-obsidian-border metal-border">
+              <div class="text-2xl sm:text-3xl font-extrabold text-white font-mono">IATF</div>
+              <div class="text-xs text-slate-400 mt-1">16949 國際車規認證</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-obsidian-surface/80 border border-obsidian-border metal-border">
+              <div class="text-2xl sm:text-3xl font-extrabold text-industrial-400 font-mono">100%</div>
+              <div class="text-xs text-slate-400 mt-1">一條龍量產服務</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#quote-form" class="px-6 py-3.5 rounded-xl bg-industrial-500 text-obsidian font-bold text-sm tracking-wide hover:bg-industrial-400 hover:shadow-glow-amber transition-all flex items-center gap-2">
+              <span>立即諮詢開模與加工需求</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="#capabilities" class="px-6 py-3.5 rounded-xl border border-slate-700 text-slate-300 font-medium text-sm hover:border-industrial-400 hover:text-white transition-all bg-obsidian-card/40">
+              探索整合製程
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative group">
+            <!-- Ambient Glow -->
+            <div class="absolute -inset-1 bg-gradient-to-r from-industrial-500/30 to-amber-600/20 rounded-2xl blur-xl group-hover:blur-2xl transition duration-500 opacity-70"></div>
+            
+            <div class="relative rounded-2xl overflow-hidden border border-obsidian-border bg-obsidian-surface shadow-2xl">
+              <!-- High-res Precision Manufacturing Photo -->
+              <div class="relative h-[380px] sm:h-[440px] w-full overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1000&q=85" 
+                  alt="大豪精密高階CNC機台加工與金屬模具製程實景" 
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 filter brightness-95"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+              </div>
+
+              <!-- Overlaid Floating Badge -->
+              <div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-obsidian-card/90 border border-industrial-500/30 backdrop-blur-md">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-xs uppercase font-mono tracking-wider text-industrial-400">Precision Standard</span>
+                    <h4 class="text-white font-bold text-sm sm:text-base">穩定・精準・快速 高規格交期承諾</h4>
+                    <p class="text-slate-400 text-xs mt-0.5">模具設計高精度標準 × CNC成品加工公差把關</p>
+                  </div>
+                  <div class="h-10 w-10 rounded-full bg-industrial-500/20 border border-industrial-500 flex items-center justify-center shrink-0 ml-3">
+                    <span class="text-industrial-400 font-bold text-xs">DH</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Certification & Credibility Bar -->
+  <section class="border-y border-obsidian-border bg-obsidian-surface/60 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-6">
+        <div class="text-xs uppercase font-mono tracking-widest text-slate-400 font-semibold">
+          國際品質管理標準認證體系
+        </div>
+        <div class="flex flex-wrap items-center gap-4 sm:gap-8">
+          <div class="flex items-center gap-2.5 px-4 py-2 rounded-lg bg-obsidian-card border border-industrial-500/20">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <span class="font-bold text-sm text-white">IATF 16949 : 2016</span>
+            <span class="text-xs text-slate-400 border-l border-slate-700 pl-2">國際汽車工業體系認證</span>
+          </div>
+          <div class="flex items-center gap-2.5 px-4 py-2 rounded-lg bg-obsidian-card border border-industrial-500/20">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <span class="font-bold text-sm text-white">ISO 9001 : 2015</span>
+            <span class="text-xs text-slate-400 border-l border-slate-700 pl-2">品質管理系統認證</span>
+          </div>
+        </div>
+        <div class="text-xs text-industrial-400 font-mono">
+          ✓ 經全球知名車廠驗證認可
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Core Advantages & Services Bento Grid -->
+  <section id="capabilities" class="py-24 bg-obsidian relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-16 reveal">
+        <span class="text-industrial-400 font-mono text-xs uppercase tracking-widest font-semibold">One-Stop Manufacturing</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 tracking-tight">
+          從無到有的一站式製造整合實力
+        </h2>
+        <p class="text-slate-400 mt-3 text-base">
+          大豪精密以「品質第一、價格合理、誠信實在」為經營理念，透過自建完整產業鏈，免除客戶多工序外包協調成本，確保每件產品自模具起即享有高精度控制。
+        </p>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-6">
+        
+        <!-- Bento 1: 模具製造 (Large Card) -->
+        <div class="lg:col-span-8 p-8 rounded-2xl bg-obsidian-surface border border-obsidian-border hover:border-industrial-500/40 transition-all duration-300 relative overflow-hidden group reveal">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-industrial-500/5 rounded-full blur-3xl pointer-events-none group-hover:bg-industrial-500/10 transition-all"></div>
+          <div class="relative z-10 space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-industrial-500/10 border border-industrial-500/30 flex items-center justify-center text-industrial-400">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+            </div>
+            <span class="text-xs uppercase font-mono tracking-wider text-industrial-400">Core Specialty 01</span>
+            <h3 class="text-2xl font-bold text-white">鋁合金壓鑄模具設計與精密製造</h3>
+            <p class="text-slate-300 text-sm leading-relaxed max-w-2xl">
+              壓鑄模具高精度的標準、及時和細心的售後服務。專注於金屬模具設計、流道分析與高耐久鋼材配置，確保壓鑄射出成型穩定性，大幅降低後續毛邊與變形率。
+            </p>
+            <div class="pt-4 flex flex-wrap gap-2">
+              <span class="text-xs px-3 py-1 rounded-md bg-obsidian-card border border-obsidian-border text-slate-300">模具結構設計</span>
+              <span class="text-xs px-3 py-1 rounded-md bg-obsidian-card border border-obsidian-border text-slate-300">3D曲面分析</span>
+              <span class="text-xs px-3 py-1 rounded-md bg-obsidian-card border border-obsidian-border text-slate-300">模具保養與即時維修</span>
+              <span class="text-xs px-3 py-1 rounded-md bg-obsidian-card border border-industrial-500/30 text-industrial-400">準時交貨保證</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 2: 豪力CNC 加工廠能力 -->
+        <div class="lg:col-span-4 p-8 rounded-2xl bg-obsidian-surface border border-obsidian-border hover:border-industrial-500/40 transition-all duration-300 flex flex-col justify-between reveal">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-industrial-500/10 border border-industrial-500/30 flex items-center justify-center text-industrial-400">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <span class="text-xs uppercase font-mono tracking-wider text-industrial-400">Core Specialty 02</span>
+            <h3 class="text-xl font-bold text-white">豪力國際研發 CNC成品加工</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              2001年成立豪力國際研發，專注CNC銑床與CNC車床精密加工，直接針對壓鑄後毛胚進行高公差幾何精密削切。
+            </p>
+          </div>
+          <div class="pt-6 border-t border-obsidian-border mt-6">
+            <span class="text-xs text-industrial-400 font-mono">安南區長和路專屬加工廠</span>
+          </div>
+        </div>
+
+        <!-- Bento 3: 壓鑄成型 -->
+        <div class="lg:col-span-4 p-8 rounded-2xl bg-obsidian-surface border border-obsidian-border hover:border-industrial-500/40 transition-all duration-300 reveal">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-industrial-500/10 border border-industrial-500/30 flex items-center justify-center text-industrial-400">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <span class="text-xs uppercase font-mono tracking-wider text-industrial-400">Core Specialty 03</span>
+            <h3 class="text-xl font-bold text-white">鋁合金壓鑄成型</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              嚴格控制壓鑄溫度與鎖模壓力，解決氣孔與密度問題，產出剛性結構卓越的鋁合金壓鑄件，適應車用與重工業規格。
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 4: 表面處理與組立包裝 -->
+        <div class="lg:col-span-4 p-8 rounded-2xl bg-obsidian-surface border border-obsidian-border hover:border-industrial-500/40 transition-all duration-300 reveal">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-xl bg-industrial-500/10 border border-industrial-500/30 flex items-center justify-center text-industrial-400">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+            </div>
+            <span class="text-xs uppercase font-mono tracking-wider text-industrial-400">Core Specialty 04</span>
+            <h3 class="text-xl font-bold text-white">外觀表面處理與組立</h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              提供噴砂、陽極、粉體塗裝、電鍍以及成品配件組立與客製化工業包裝，完成品直接供應終端產線裝配。
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 5: 30年品質保證承諾 -->
+        <div class="lg:col-span-4 p-8 rounded-2xl bg-gradient-to-br from-obsidian-surface to-obsidian-card border border-industrial-500/30 reveal">
+          <div class="space-y-3">
+            <span class="text-xs font-mono text-industrial-400 uppercase tracking-wider font-semibold">Tahao Philosophy</span>
+            <h3 class="text-xl font-bold text-white">只找大豪，就做到好</h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              「穩定、精準、快速」。不論少量打樣或大規模量產，以最完善且可靠的台南在地技術團隊為客戶解決每一道模具與加工難題。
+            </p>
+            <div class="pt-2">
+              <a href="https://line.me" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-bold text-industrial-400 hover:text-industrial-300">
+                LINE 專人即時技術諮詢 
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Dual Facilities & Equipment Section -->
+  <section id="facilities" class="py-24 bg-obsidian-surface/40 border-t border-obsidian-border relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 reveal">
+        <div>
+          <span class="text-industrial-400 font-mono text-xs uppercase tracking-widest font-semibold">Factory Locations</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 tracking-tight">雙廠營運規模・精準機械設備</h2>
+          <p class="text-slate-400 mt-2 text-sm sm:text-base">台南模具廠與安南CNC加工廠專業分工，發揮最大量產效率</p>
+        </div>
+        <div class="text-slate-400 text-xs font-mono">
+          LOCATION: TAINAN, TAIWAN
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- Factory 1 -->
+        <div class="p-8 rounded-2xl bg-obsidian-card border border-obsidian-border hover:border-industrial-500/40 transition-all reveal">
+          <div class="flex items-start justify-between">
+            <div>
+              <span class="px-2.5 py-1 rounded bg-industrial-500/10 text-industrial-400 font-mono text-xs font-semibold">FACILITY 01</span>
+              <h3 class="text-2xl font-bold text-white mt-3">大豪模具廠</h3>
+              <p class="text-slate-400 text-xs mt-1 font-mono">TAHAO DIE-CASTING TOOLING PLANT</p>
+            </div>
+            <div class="w-10 h-10 rounded-full bg-obsidian-surface border border-obsidian-border flex items-center justify-center text-industrial-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+          </div>
+
+          <div class="mt-6 space-y-3 text-sm text-slate-300 border-t border-obsidian-border pt-6">
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">主營核心:</span>
+              <span class="text-white font-medium">鋁合金壓鑄模具設計、開模製造、壓鑄成型</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">廠區地址:</span>
+              <span>臺南市永康區中正五街61號</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">聯絡電話:</span>
+              <a href="tel:062530291" class="text-industrial-400 hover:underline font-mono">06-2530291</a>
+              <span class="text-slate-600">/ 傳真: 06-2541550</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">電子信箱:</span>
+              <a href="mailto:q1212976@ms33.hinet.net" class="text-slate-300 hover:text-white font-mono text-xs">q1212976@ms33.hinet.net</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Factory 2 -->
+        <div class="p-8 rounded-2xl bg-obsidian-card border border-obsidian-border hover:border-industrial-500/40 transition-all reveal">
+          <div class="flex items-start justify-between">
+            <div>
+              <span class="px-2.5 py-1 rounded bg-industrial-500/10 text-industrial-400 font-mono text-xs font-semibold">FACILITY 02</span>
+              <h3 class="text-2xl font-bold text-white mt-3">豪力CNC廠</h3>
+              <p class="text-slate-400 text-xs mt-1 font-mono">HAOLI CNC MACHINING CENTER</p>
+            </div>
+            <div class="w-10 h-10 rounded-full bg-obsidian-surface border border-obsidian-border flex items-center justify-center text-industrial-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/></svg>
+            </div>
+          </div>
+
+          <div class="mt-6 space-y-3 text-sm text-slate-300 border-t border-obsidian-border pt-6">
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">主營核心:</span>
+              <span class="text-white font-medium">CNC銑床加工、CNC車床精密加工、零件成品量產</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">廠區地址:</span>
+              <span>台南市安南區長和路一段823巷528號</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">聯絡電話:</span>
+              <a href="tel:063960331" class="text-industrial-400 hover:underline font-mono">06-3960331</a>
+              <span class="text-slate-600">/ 傳真: 06-3960975</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-slate-500 font-mono text-xs w-16">專屬官網:</span>
+              <a href="https://www.haoli.com.tw/" target="_blank" rel="noopener" class="text-industrial-400 hover:underline font-mono text-xs">www.haoli.com.tw</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. News & Quality Milestones -->
+  <section id="certifications" class="py-20 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="border border-obsidian-border rounded-2xl bg-obsidian-surface p-8 sm:p-12 reveal">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          <div>
+            <span class="text-xs uppercase font-mono tracking-widest text-industrial-400 font-bold">Latest Achievements</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">最新消息與品質里程碑</h3>
+            <p class="text-slate-400 text-sm mt-2">大豪精密以最高規格品保標準，持續擴展海內外重工精密件市場。</p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-4 w-full lg:w-auto">
+            <div class="p-4 rounded-xl bg-obsidian-card border border-obsidian-border flex-1">
+              <div class="text-xs text-industrial-400 font-mono">2024-01-31 最新消息</div>
+              <div class="text-white font-bold text-base mt-1">通過 ISO 9001 : 2015 認證</div>
+              <div class="text-xs text-slate-400 mt-1">持續提升品質管理系統與國際接軌</div>
+            </div>
+            <div class="p-4 rounded-xl bg-obsidian-card border border-obsidian-border flex-1">
+              <div class="text-xs text-industrial-400 font-mono">2024-01-30 最新消息</div>
+              <div class="text-white font-bold text-base mt-1">通過 IATF 16949 : 2016 認證</div>
+              <div class="text-xs text-slate-400 mt-1">達成國際頂尖車用零組件供應規格</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Rapid RFQ Form (30-Sec Quote) -->
+  <section id="quote-form" class="py-24 bg-gradient-to-b from-obsidian to-obsidian-surface border-t border-obsidian-border relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12 reveal">
+        <span class="text-xs uppercase font-mono tracking-widest text-industrial-400 font-semibold">Quick Quotation</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">30 秒線上開模與加工快速詢價</h2>
+        <p class="text-slate-400 text-sm mt-2">請填妥您的需求資訊，大豪工程業務團隊將於 24 小時內與您聯繫討論圖面細節</p>
+      </div>
+
+      <div class="p-8 sm:p-10 rounded-2xl bg-obsidian-card/90 border border-obsidian-border shadow-2xl backdrop-blur-md reveal">
+        <form onsubmit="event.preventDefault(); alert('【概念預覽提示】此為官網概念設計範本。如欲落實現有新網站或與我們團隊合作，請點擊下方「聯繫網站設計團隊」專用按鈕，我們將第一時間為您客製專屬企業官網！');" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2 font-mono">貴公司名稱 *</label>
+              <input type="text" required placeholder="例如：台灣精機工業股份有限公司" class="w-full px-4 py-3 rounded-lg bg-obsidian-surface border border-obsidian-border text-white placeholder-slate-500 focus:outline-none focus:border-industrial-400 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2 font-mono">聯絡人姓名 *</label>
+              <input type="text" required placeholder="例如：陳經理 / 林先生" class="w-full px-4 py-3 rounded-lg bg-obsidian-surface border border-obsidian-border text-white placeholder-slate-500 focus:outline-none focus:border-industrial-400 text-sm">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2 font-mono">聯絡電話 *</label>
+              <input type="tel" required placeholder="例如：0912-345-678 或 06-2530291" class="w-full px-4 py-3 rounded-lg bg-obsidian-surface border border-obsidian-border text-white placeholder-slate-500 focus:outline-none focus:border-industrial-400 text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-2 font-mono">電子信箱 *</label>
+              <input type="email" required placeholder="例如：service@company.com" class="w-full px-4 py-3 rounded-lg bg-obsidian-surface border border-obsidian-border text-white placeholder-slate-500 focus:outline-none focus:border-industrial-400 text-sm">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-2 font-mono">需求類別（可複選）</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+              <label class="flex items-center gap-2 p-3 rounded bg-obsidian-surface border border-obsidian-border cursor-pointer hover:border-industrial-500/50">
+                <input type="checkbox" class="accent-industrial-500" checked>
+                <span>鋁合金壓鑄模具</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded bg-obsidian-surface border border-obsidian-border cursor-pointer hover:border-industrial-500/50">
+                <input type="checkbox" class="accent-industrial-500">
+                <span>CNC 銑床/車床加工</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded bg-obsidian-surface border border-obsidian-border cursor-pointer hover:border-industrial-500/50">
+                <input type="checkbox" class="accent-industrial-500">
+                <span>壓鑄成型量產</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded bg-obsidian-surface border border-obsidian-border cursor-pointer hover:border-industrial-500/50">
+                <input type="checkbox" class="accent-industrial-500">
+                <span>一站式代工組立</span>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-2 font-mono">產品規格 / 需求說明</label>
+            <textarea rows="4" placeholder="請簡述您的金屬材質、預計批量、圖面格式（如 STEP/IGES/CAD）或需達成的特殊表面處理..." class="w-full px-4 py-3 rounded-lg bg-obsidian-surface border border-obsidian-border text-white placeholder-slate-500 focus:outline-none focus:border-industrial-400 text-sm"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-industrial-500 to-industrial-600 hover:from-industrial-400 hover:to-industrial-500 text-obsidian font-bold text-base tracking-wide transition-all duration-300 shadow-glow-amber">
+            送出線上詢價需求（大豪精密專人評估）
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. DESIGNER CONTACT SECTION (Required: #hire-designer) -->
+  <section id="hire-designer" class="py-20 bg-gradient-to-b from-obsidian-surface via-obsidian to-black border-t-2 border-industrial-500/50 relative overflow-hidden">
+    <!-- Ambient Light -->
+    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-96 h-96 bg-industrial-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="p-8 sm:p-12 rounded-3xl bg-obsidian-card/95 border border-industrial-500/40 shadow-2xl">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-industrial-500/20 text-industrial-400 text-xs font-bold uppercase tracking-wider mb-3">
+            Web Design & Modernization
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
+            喜歡這份為【大豪精密股份有限公司】打造的現代官網嗎？
+          </h2>
+          <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+            我們致力於為台灣傳產精工企業導入 Apple / Linear 級別的高級視覺語彙與 AI 友善搜尋架構。歡迎填寫下方表單一鍵寄信，直接與設計團隊負責人聯絡製作！
+          </p>
+          <div class="mt-3 text-xs font-mono text-slate-400">
+            聯絡信箱：<span class="text-industrial-400 font-bold select-all">allanlinallan@gmail.com</span>
+          </div>
+        </div>
+
+        <form id="contact-designer-form" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-mono text-slate-300 mb-1.5">公司名稱</label>
+              <input type="text" id="df-company" value="大豪精密股份有限公司" class="w-full px-4 py-2.5 rounded-lg bg-obsidian-surface border border-obsidian-border text-white text-sm focus:border-industrial-400 focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-mono text-slate-300 mb-1.5">您的稱呼 / 職稱 *</label>
+              <input type="text" id="df-name" required placeholder="例如：王總經理 / 廠務負責人" class="w-full px-4 py-2.5 rounded-lg bg-obsidian-surface border border-obsidian-border text-white text-sm focus:border-industrial-400 focus:outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-mono text-slate-300 mb-1.5">聯絡電話（建議填寫）</label>
+            <input type="tel" id="df-phone" value="06-2530291" placeholder="例如：0912-345-678 或 市話" class="w-full px-4 py-2.5 rounded-lg bg-obsidian-surface border border-obsidian-border text-white text-sm focus:border-industrial-400 focus:outline-none">
+          </div>
+
+          <div>
+            <label class="block text-xs font-mono text-slate-300 mb-1.5">需求說明 / 預計改版重點</label>
+            <textarea id="df-message" rows="3" placeholder="例如：希望全面翻新大豪精密與豪力CNC雙廠官網，支援手機自適應與多國語言（繁中/EN）..." class="w-full px-4 py-2.5 rounded-lg bg-obsidian-surface border border-obsidian-border text-white text-sm focus:border-industrial-400 focus:outline-none">希望進一步討論大豪精密官方網站的改版報價、交期與多語系架構規劃。</textarea>
+          </div>
+
+          <!-- Dual Email Dispatch Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+            <button type="button" onclick="sendViaGmail()" class="w-full py-3.5 px-4 rounded-xl bg-industrial-500 hover:bg-industrial-400 text-obsidian font-bold text-sm flex items-center justify-center gap-2 shadow-glow-amber transition-all duration-300">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              <span>用 Gmail 網頁版一鍵回信</span>
+            </button>
+            <button type="button" onclick="sendViaMailto()" class="w-full py-3.5 px-4 rounded-xl bg-obsidian-surface hover:bg-obsidian-border text-white border border-obsidian-border font-bold text-sm flex items-center justify-center gap-2 transition-all duration-300">
+              <svg class="w-4 h-4 text-industrial-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>使用預設信箱寄出 (Mailto)</span>
+            </button>
+          </div>
+          <div class="text-center text-[11px] text-slate-500 font-mono mt-2">
+            點擊後將自動帶入您的需求內容與當前預覽網址
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Comprehensive Footer -->
+  <footer id="contact" class="bg-black text-slate-400 text-xs border-t border-obsidian-border py-16 pb-28 md:pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        
+        <!-- Company Identity -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold text-white text-lg tracking-wider">大豪精密股份有限公司</span>
+            <span class="text-xs text-industrial-400 font-mono">TAHAO TOOLING</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-md">
+            專注鋁合金壓鑄模具、CNC精密車銑加工的一站式製造商。30年經驗積累，穩定・精準・快速。深獲全球指標車廠與科技上市櫃大廠信賴。
+          </p>
+          <div class="pt-2 text-slate-500 font-mono space-y-1">
+            <div>大豪模具廠：臺南市永康區中正五街61號</div>
+            <div>豪力CNC廠：台南市安南區長和路一段823巷528號</div>
+          </div>
+        </div>
+
+        <!-- Quick Contacts -->
+        <div class="lg:col-span-4 space-y-3 font-mono">
+          <div class="text-white font-bold text-sm tracking-wider uppercase">聯絡管道與服務電話</div>
+          <ul class="space-y-2 text-xs">
+            <li>大豪電話：<a href="tel:062530291" class="text-white hover:text-industrial-400">06-2530291</a> / 傳真：06-2541550</li>
+            <li>豪力電話：<a href="tel:063960331" class="text-white hover:text-industrial-400">06-3960331</a> / 傳真：06-3960975</li>
+            <li>業務信箱：<a href="mailto:q1212976@ms33.hinet.net" class="text-industrial-400 hover:underline">q1212976@ms33.hinet.net</a></li>
+            <li>豪力官網：<a href="https://www.haoli.com.tw/" target="_blank" rel="noopener" class="text-slate-300 hover:underline">https://www.haoli.com.tw</a></li>
+          </ul>
+        </div>
+
+        <!-- Social & Map -->
+        <div class="lg:col-span-3 space-y-3">
+          <div class="text-white font-bold text-sm tracking-wider uppercase">即時通訊與地圖導航</div>
+          <div class="flex flex-col gap-2">
+            <a href="https://line.me" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3 py-2 rounded bg-emerald-950/60 border border-emerald-700/40 text-emerald-300 hover:bg-emerald-900/60 transition-colors">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>加入大豪 LINE 官方好友</span>
+            </a>
+            <a href="https://maps.google.com/?q=臺南市永康區中正五街61號" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3 py-2 rounded bg-obsidian-surface border border-obsidian-border text-slate-300 hover:text-white transition-colors">
+              <svg class="w-3.5 h-3.5 text-industrial-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+              <span>開啟 Google Map 導航 (大豪廠)</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-t border-obsidian-border/80 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 font-mono gap-4">
+        <div>
+          © 大豪精密股份有限公司 & 豪力國際研發有限公司 版權所有
+        </div>
+        <div class="flex gap-4">
+          <span>IATF 16949 認證</span>
+          <span>•</span>
+          <span>ISO 9001 認證</span>
+          <span>•</span>
+          <span>金屬模具設計與精密製造</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 11. Mobile Bottom Glass CTA Dock (Visible only on mobile/tablet) -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 p-3 bg-obsidian/90 backdrop-blur-lg border-t border-industrial-500/30 flex items-center gap-2">
+    <a href="tel:062530291" class="flex-1 py-2.5 px-3 rounded-lg bg-obsidian-card border border-obsidian-border text-white text-xs font-bold text-center flex items-center justify-center gap-1.5">
+      <svg class="w-3.5 h-3.5 text-industrial-400" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 4V3z"/></svg>
+      <span>撥打電話</span>
+    </a>
+    <a href="https://line.me" target="_blank" rel="noopener" class="flex-1 py-2.5 px-3 rounded-lg bg-emerald-900/80 border border-emerald-600/50 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5">
+      <span>LINE 諮詢</span>
+    </a>
+    <a href="#hire-designer" class="flex-1 py-2.5 px-3 rounded-lg bg-industrial-500 text-obsidian text-xs font-extrabold text-center shadow-glow-amber">
+      <span>聯絡改版</span>
+    </a>
+  </div>
+
+  <!-- JavaScript for Scroll Reveal & Email Links -->
+  <script>
+    // Smooth Scroll Reveal via IntersectionObserver
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+
+    // Helper to extract designer contact form content
+    function getDesignerEmailContent() {
+      const company = document.getElementById('df-company').value.trim() || '大豪精密股份有限公司';
+      const name = document.getElementById('df-name').value.trim() || '未填寫稱呼';
+      const phone = document.getElementById('df-phone').value.trim() || '未填寫電話';
+      const message = document.getElementById('df-message').value.trim() || '我有興趣請貴公司幫我做網站';
+      const currentUrl = window.location.href;
+
+      const subject = `我有興趣請貴公司幫我做網站 - ${company} (${name})`;
+      const body = `您好，
+
+我們是 ${company}，在看過貴團隊製作的新版官方網站概念預覽頁面後，對網站改版非常感興趣。
+
+【聯絡人資訊】
+・公司名稱：${company}
+・聯絡人：${name}
+・聯絡電話：${phone}
+・參考預覽網址：${currentUrl}
+
+【改版需求說明】
+${message}
+
+請盡速安排負責人與我們聯絡，謝謝！`;
+
+      return { subject, body };
+    }
+
+    // Gmail Web Client Trigger
+    function sendViaGmail() {
+      const { subject, body } = getDesignerEmailContent();
+      const targetEmail = 'allanlinallan@gmail.com';
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(targetEmail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank');
+    }
+
+    // Mailto Default Email Trigger
+    function sendViaMailto() {
+      const { subject, body } = getDesignerEmailContent();
+      const targetEmail = 'allanlinallan@gmail.com';
+      const mailtoUrl = `mailto:${targetEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+</body>
+</html>
