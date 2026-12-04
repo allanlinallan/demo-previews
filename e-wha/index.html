@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>億驊企業股份有限公司 | 醫療光學機構件・微型射出・超精密模具一貫化製造 (E-Wha)</title>
+  <meta name="description" content="億驊企業股份有限公司具備 ISO 9001:2015 認證，深耕醫療光學機構件、微型射出件、精密模具設計開發與射出量產。以潔淨、精確、持續改善的標準作業體系，提供全球頂級 OEM/ODM 專案解決方案。">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              surface: '#FAFBFD',
+              subtle: '#F0F6F6',
+              teal: '#0F766E',
+              tealLight: '#14B8A6',
+              tealDark: '#115E59',
+              tealHaze: '#CCFBF1',
+              charcoal: '#0F172A',
+              muted: '#475569'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'clean': '0 20px 40px -15px rgba(15, 118, 110, 0.07), 0 0 1px 1px rgba(15, 118, 110, 0.05)',
+            'clean-lg': '0 30px 60px -20px rgba(15, 118, 110, 0.12), 0 0 1px 1px rgba(15, 118, 110, 0.08)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "億驊企業股份有限公司",
+    "alternateName": "E-Wha Enterprise Co., Ltd.",
+    "url": "https://e-wha.com.tw",
+    "logo": "https://e-wha.com.tw/logo.png",
+    "description": "億驊企業專注於醫療與光學精密模具設計開發、零件超精密加工、微型微差射出成型與一貫化量產作業。",
+    "telephone": "+886-2-89901777",
+    "faxNumber": "+886-2-89901776",
+    "email": "rfq@e-wha.com.tw",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "五權一路3號之1(206室)",
+      "addressLocality": "新莊區",
+      "addressRegion": "新北市",
+      "postalCode": "248",
+      "addressCountry": "TW"
+    },
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "ISO 9001:2015 品質管理系統認證"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "人才發展品質管理系統評核 (TTQS)"
+      }
+    ],
+    "areaServed": "Global"
+  }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFBFD;
+      color: #0F172A;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      -webkit-font-smoothing: antialiased;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .mesh-gradient {
+      background: radial-gradient(circle at 10% 20%, rgba(204, 251, 241, 0.55) 0%, transparent 40%),
+                  radial-gradient(circle at 85% 30%, rgba(240, 246, 246, 0.8) 0%, transparent 45%),
+                  radial-gradient(circle at 50% 80%, rgba(15, 118, 110, 0.06) 0%, transparent 50%);
+    }
+    .badge-blur {
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.82);
+    }
+  </style>
+</head>
+<body class="selection:bg-brand-teal selection:text-white">
+
+  <!-- 頂部精緻預覽橫幅 (Concept Preview Banner) -->
+  <aside class="sticky top-0 z-50 bg-gradient-to-r from-brand-charcoal via-slate-900 to-brand-teal text-white text-xs sm:text-sm font-medium border-b border-teal-500/20 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2 tracking-wide overflow-hidden text-ellipsis whitespace-nowrap">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-teal-400/20 text-teal-300 text-xs shrink-0">✨</span>
+        <span class="truncate">專為 <strong class="text-teal-300 font-semibold">億驊企業股份有限公司</strong> 客製之新版 RWD 官網概念預覽（強化醫療與精密光學級安全感）</span>
+      </div>
+      <a href="#hire-designer" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 transition-all text-xs font-semibold border border-white/20 text-white tracking-wider">
+        <span>✉️ 喜歡此版型？點此聯絡製作</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- 導航列 Header Navigation -->
+  <header class="sticky top-[41px] z-40 bg-[#FAFBFD]/90 backdrop-blur-xl border-b border-slate-200/60 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <!-- 品牌識別 Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-teal to-brand-tealDark flex items-center justify-center text-white font-extrabold text-xl shadow-md shadow-brand-teal/20 group-hover:scale-105 transition-transform">
+          E
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-1.5">
+            <span class="font-bold text-lg sm:text-xl tracking-tight text-brand-charcoal">億驊企業</span>
+            <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-brand-tealHaze text-brand-tealDark uppercase tracking-wider">E-WHA</span>
+          </div>
+          <span class="text-[11px] text-brand-muted tracking-widest font-medium uppercase">Precision Mold & Micro Injection</span>
+        </div>
+      </a>
+
+      <!-- 導覽連結 -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#company" class="hover:text-brand-teal transition-colors">關於億驊</a>
+        <a href="#capabilities" class="hover:text-brand-teal transition-colors">核心技術項目</a>
+        <a href="#process" class="hover:text-brand-teal transition-colors">一貫化製程</a>
+        <a href="#products" class="hover:text-brand-teal transition-colors">產品範疇</a>
+        <a href="#certifications" class="hover:text-brand-teal transition-colors">品質認證</a>
+      </nav>
+
+      <!-- 語系與聯絡行動按鈕 -->
+      <div class="flex items-center gap-3">
+        <div class="hidden sm:flex items-center text-xs font-semibold text-slate-500 bg-white border border-slate-200/80 rounded-lg p-1 shadow-sm">
+          <span class="px-2 py-1 rounded bg-brand-teal text-white">繁中</span>
+          <span class="px-2 py-1 hover:text-brand-teal cursor-pointer">EN</span>
+          <span class="px-2 py-1 hover:text-brand-teal cursor-pointer">日本語</span>
+        </div>
+        <a href="#rfq-section" class="inline-flex items-center gap-1.5 px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-brand-teal hover:bg-brand-tealDark text-white text-xs sm:text-sm font-semibold tracking-wide transition-all shadow-md shadow-brand-teal/25 hover:shadow-brand-teal/40 hover:-translate-y-0.5">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          <span>快速線上詢價 (RFQ)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 電影級 Hero 區塊 (Hero Section) -->
+  <section class="relative pt-12 pb-24 lg:pt-20 lg:pb-32 mesh-gradient overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- 左側文案 -->
+        <div class="lg:col-span-7 space-y-6 reveal active">
+          <!-- 潔淨無塵認證標籤 -->
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-teal/10 border border-brand-teal/20 text-brand-teal text-xs font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-brand-teal animate-pulse"></span>
+            ISO 9001:2015 國際認證專案管理體系
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-brand-charcoal leading-[1.15] tracking-tight">
+            模具設計 ＞ 零件加工<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-teal to-teal-500">試模量產一貫化作業</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-brand-muted max-w-2xl leading-relaxed font-normal">
+            億驊企業擁有專業化 OEM/ODM 專案管理團隊，專注於<strong class="text-slate-800 font-semibold">醫療光學機構件、3C外殼、汽機車高精度微型零件</strong>。從微米級模具研發到潔淨射出量產，持續改善以超越嚴苛規格需求。
+          </p>
+
+          <!-- 關鍵服務與信任特點標籤 -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+            <div class="flex items-center gap-2 text-xs font-semibold text-slate-700 bg-white/70 border border-slate-200/80 px-3 py-2.5 rounded-lg shadow-sm">
+              <svg class="w-4 h-4 text-brand-teal shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span>超微差精密模具</span>
+            </div>
+            <div class="flex items-center gap-2 text-xs font-semibold text-slate-700 bg-white/70 border border-slate-200/80 px-3 py-2.5 rounded-lg shadow-sm">
+              <svg class="w-4 h-4 text-brand-teal shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span>微型射出件成型</span>
+            </div>
+            <div class="flex items-center gap-2 text-xs font-semibold text-slate-700 bg-white/70 border border-slate-200/80 px-3 py-2.5 rounded-lg shadow-sm col-span-2 sm:col-span-1">
+              <svg class="w-4 h-4 text-brand-teal shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+              <span>TTQS 評核認證</span>
+            </div>
+          </div>
+
+          <!-- 行動呼籲雙按鈕 -->
+          <div class="pt-4 flex flex-wrap items-center gap-4">
+            <a href="#rfq-section" class="px-7 py-3.5 rounded-xl bg-brand-teal hover:bg-brand-tealDark text-white font-semibold text-sm shadow-clean hover:shadow-clean-lg transition-all flex items-center gap-2">
+              <span>立即提交專案規格評估</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="tel:+886289901777" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-brand-charcoal font-semibold text-sm border border-slate-200 shadow-sm transition-all flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <span>02-89901777</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 右側高質感視覺圖卡與數據 -->
+        <div class="lg:col-span-5 relative reveal">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- 潔淨光暈底座 -->
+            <div class="absolute -inset-4 bg-gradient-to-r from-teal-200/50 to-cyan-100/40 rounded-3xl blur-2xl -z-10"></div>
+            
+            <!-- 主視覺展示圖 -->
+            <div class="relative rounded-2xl overflow-hidden border border-white/80 shadow-2xl bg-white">
+              <img 
+                src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1000&q=85" 
+                alt="億驊企業高規格潔淨無塵與光學精密加工生產環境" 
+                class="w-full h-[380px] sm:h-[420px] object-cover hover:scale-105 transition-transform duration-700 ease-out"
+                loading="eager"
+              >
+              <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal/70 via-transparent to-transparent"></div>
+              
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="text-[11px] font-bold tracking-widest uppercase text-teal-300">Cleanroom Standard</span>
+                <p class="text-sm font-semibold mt-0.5">醫療與光學精密射出・符合無塵與生物相容規格管控</p>
+              </div>
+            </div>
+
+            <!-- 浮動數據卡片 1 (左下) -->
+            <div class="absolute -bottom-6 -left-6 badge-blur border border-white/90 p-4 rounded-xl shadow-clean hidden sm:flex items-center gap-3">
+              <div class="w-10 h-10 rounded-lg bg-brand-tealHaze text-brand-teal flex items-center justify-center font-bold text-lg">
+                4+
+              </div>
+              <div>
+                <div class="text-xs font-bold text-slate-800">一貫化整合流程</div>
+                <div class="text-[11px] text-slate-500">設計 ＞ 加工 ＞ 試模 ＞ 量產</div>
+              </div>
+            </div>
+
+            <!-- 浮動數據卡片 2 (右上) -->
+            <div class="absolute -top-4 -right-4 badge-blur border border-white/90 px-3.5 py-2.5 rounded-xl shadow-clean flex items-center gap-2">
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <span class="text-xs font-bold text-slate-700">誠信・品質・效率・創新</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 企業精神與四大核心優勢 (Bento Grid) -->
+  <section id="capabilities" class="py-24 bg-brand-surface relative border-t border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <!-- 區塊標題 -->
+      <div class="max-w-3xl mb-16 reveal">
+        <span class="text-xs font-bold text-brand-teal uppercase tracking-widest bg-brand-tealHaze px-2.5 py-1 rounded-md">Core Capabilities</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-charcoal mt-3 tracking-tight">
+          專注極致精密的 OEM / ODM 專案管理實力
+        </h2>
+        <p class="text-brand-muted text-sm sm:text-base mt-3">
+          億驊企業透過標準化模具設計開發、尖端零件加工製造及嚴謹的塑膠射出成型，協助全球客戶在醫療機構件與電子科技領域贏得領先優勢。
+        </p>
+      </div>
+
+      <!-- Bento 非對稱網格 (Bento Grid) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- 卡片 1 (占 2 欄)：醫療光學機構件與微型射出 -->
+        <div class="md:col-span-2 rounded-2xl bg-white border border-slate-200/80 p-8 shadow-sm hover:shadow-clean hover:border-brand-teal/40 transition-all duration-300 reveal flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+            </div>
+            <span class="text-xs font-bold text-brand-teal uppercase tracking-wider">旗艦核心</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-brand-charcoal mt-2 mb-3">醫療 / 光學機構件 & 微型射出技術</h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              因應微型化生醫儀器與精密光學組件之極致需求，億驊導入超微細射出技術與高精度多穴模具，嚴格杜絕毛邊、縮水與微米誤差，確保每次成型均達醫藥無塵級高標準。
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>適用：微型感測器、光學濾鏡座、微流道檢驗組件</span>
+            <span class="text-brand-teal group-hover:translate-x-1 transition-transform">查看詳情 →</span>
+          </div>
+        </div>
+
+        <!-- 卡片 2 (占 1 欄)：精密模具設計開發 -->
+        <div class="rounded-2xl bg-white border border-slate-200/80 p-8 shadow-sm hover:shadow-clean hover:border-brand-teal/40 transition-all duration-300 reveal flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/></svg>
+            </div>
+            <span class="text-xs font-bold text-brand-teal uppercase tracking-wider">模具工藝</span>
+            <h3 class="text-xl font-bold text-brand-charcoal mt-2 mb-3">模具設計與開發</h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              由資深機構工程師運用先進 CAD/CAE 流道模擬分析，確保模具結構剛性、冷卻均勻性及長效耐磨耗壽命。
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100 text-xs font-semibold text-brand-teal flex items-center justify-between">
+            <span>流道最佳化分析</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </div>
+
+        <!-- 卡片 3 (占 1 欄)：零件加工製造 -->
+        <div class="rounded-2xl bg-white border border-slate-200/80 p-8 shadow-sm hover:shadow-clean hover:border-brand-teal/40 transition-all duration-300 reveal flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+            </div>
+            <span class="text-xs font-bold text-brand-teal uppercase tracking-wider">超精密加工</span>
+            <h3 class="text-xl font-bold text-brand-charcoal mt-2 mb-3">高精度零件製造</h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              配備精密 CNC、放電加工機 (EDM) 及光學量測檢驗儀器，零件公差控管達到微米級嚴謹標準。
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100 text-xs font-semibold text-brand-teal flex items-center justify-between">
+            <span>微米級量測保證</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </div>
+
+        <!-- 卡片 4 (占 2 欄)：3C外殼與汽機車精密組件射出成型 -->
+        <div class="md:col-span-2 rounded-2xl bg-white border border-slate-200/80 p-8 shadow-sm hover:shadow-clean hover:border-brand-teal/40 transition-all duration-300 reveal flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <span class="text-xs font-bold text-brand-teal uppercase tracking-wider">多元應用領域</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-brand-charcoal mt-2 mb-3">3C 高階外殼 & 汽機車安全零組件成型</h3>
+            <p class="text-sm text-brand-muted leading-relaxed">
+              從耐候工程塑膠到外觀高光澤、雙色成型，億驊兼具剛性結構與精品外觀雙重訴求，滿足車用電子抗震抗溫及消費電子精緻質感的嚴格信賴度試驗。
+            </p>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+            <span>工程級塑料：PEEK, PPS, PC+ABS, LCP 等複合材</span>
+            <span class="text-brand-teal group-hover:translate-x-1 transition-transform">檢視工程數據 →</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 一貫化整合流程 (Process Flow) -->
+  <section id="process" class="py-24 bg-white border-t border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <span class="text-xs font-bold text-brand-teal uppercase tracking-widest bg-brand-tealHaze px-2.5 py-1 rounded-md">Integrated Workflow</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-charcoal mt-3 tracking-tight">一貫化作業，縮短您的上市週期</h2>
+        <p class="text-brand-muted text-sm sm:text-base mt-2">單一窗口跨部門高效協同，從設計到量產零斷層。</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+        <!-- 步驟 1 -->
+        <div class="relative bg-brand-surface rounded-2xl p-6 border border-slate-200/80 shadow-sm reveal">
+          <div class="w-10 h-10 rounded-xl bg-brand-teal text-white font-bold flex items-center justify-center text-sm mb-4 shadow-md shadow-brand-teal/20">
+            01
+          </div>
+          <h3 class="text-base font-bold text-brand-charcoal mb-2">模具設計開發</h3>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed">3D CAD 機構檢討、模流分析與材料收縮率精密運算，預先排除量產變異。</p>
+        </div>
+
+        <!-- 步驟 2 -->
+        <div class="relative bg-brand-surface rounded-2xl p-6 border border-slate-200/80 shadow-sm reveal">
+          <div class="w-10 h-10 rounded-xl bg-brand-teal text-white font-bold flex items-center justify-center text-sm mb-4 shadow-md shadow-brand-teal/20">
+            02
+          </div>
+          <h3 class="text-base font-bold text-brand-charcoal mb-2">零件精密加工</h3>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed">精密加工設備及全檢把關，確保模仁尺寸與表面粗糙度符合微米級標準。</p>
+        </div>
+
+        <!-- 步驟 3 -->
+        <div class="relative bg-brand-surface rounded-2xl p-6 border border-slate-200/80 shadow-sm reveal">
+          <div class="w-10 h-10 rounded-xl bg-brand-teal text-white font-bold flex items-center justify-center text-sm mb-4 shadow-md shadow-brand-teal/20">
+            03
+          </div>
+          <h3 class="text-base font-bold text-brand-charcoal mb-2">試模與工程驗證</h3>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed">嚴謹的首件樣品尺寸檢測報告 (FAI)、注塑參數記錄，確保品質極限穩定。</p>
+        </div>
+
+        <!-- 步驟 4 -->
+        <div class="relative bg-brand-surface rounded-2xl p-6 border border-slate-200/80 shadow-sm reveal">
+          <div class="w-10 h-10 rounded-xl bg-brand-teal text-white font-bold flex items-center justify-center text-sm mb-4 shadow-md shadow-brand-teal/20">
+            04
+          </div>
+          <h3 class="text-base font-bold text-brand-charcoal mb-2">射出量產作業</h3>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed">標準化射出量產與出貨檢驗，具備持續改善機制，準時交付全球合規成品。</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 品質保證與專業認證 (Quality & Certifications) -->
+  <section id="certifications" class="py-20 bg-brand-subtle/50 border-t border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-5 space-y-4 reveal">
+          <span class="text-xs font-bold text-brand-teal uppercase tracking-widest bg-brand-tealHaze px-2.5 py-1 rounded-md">Quality Commitment</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-charcoal tracking-tight">國際品質體系驗證，誠信打造堅實信任</h2>
+          <p class="text-sm text-brand-muted leading-relaxed">
+            億驊企業秉持「誠信、品質、效率、創新」之經營哲學，落實持續改善精神。從原物料溯源、無塵成型到品管出貨，全面滿足國際一流品牌客戶對精密公差與高純淨度的信賴要求。
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal">
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-800 text-sm">ISO 9001:2015 認證</h4>
+              <p class="text-xs text-brand-muted mt-1">完整品質管理標準作業程序 (SOP)，確保製程再現性與可追溯性。</p>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-teal-50 text-brand-teal flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-800 text-sm">TTQS 人才發展品質評核</h4>
+              <p class="text-xs text-brand-muted mt-1">團隊技術實力持續培力精進，確保專案工程師掌握次世代射出工藝。</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 線上 30 秒快速詢價表單 (30s RFQ Form) -->
+  <section id="rfq-section" class="py-24 bg-white border-t border-slate-200/60 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-brand-surface rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-clean reveal">
+        
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="text-xs font-bold text-brand-teal uppercase tracking-widest bg-brand-tealHaze px-2.5 py-1 rounded-md">Online RFQ</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-charcoal mt-2 tracking-tight">快速啟動專案估價需求</h2>
+          <p class="text-xs sm:text-sm text-brand-muted mt-2">填寫您的產品屬性與加工需求，億驊專案工程團隊將於 24 小時內與您聯繫。</p>
+        </div>
+
+        <form id="rfq-demo-form" class="space-y-6" onsubmit="event.preventDefault(); alert('【億驊企業 - 預覽模式提示】\n\n感謝您的測試！此為新版官網視覺架構預覽頁。若需立即洽談專案量產或尋求報價，請直接寄信至 rfq@e-wha.com.tw 或致電 02-89901777。');">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-2">貴公司名稱 / 單位 *</label>
+              <input type="text" required placeholder="例如：美商生物科技股份有限公司" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal/40 bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-2">聯絡人姓名 *</label>
+              <input type="text" required placeholder="例如：王經理" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal/40 bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-2">聯絡電話 / 手機 *</label>
+              <input type="tel" required placeholder="例如：02-89901777 或 0912-345-678" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal/40 bg-white">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-2">電子郵件 Email *</label>
+              <input type="email" required placeholder="例如：procurement@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal/40 bg-white">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-2">專案需求類型</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+              <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-teal">
+                <input type="checkbox" name="services" class="rounded text-brand-teal focus:ring-brand-teal">
+                <span class="font-medium text-slate-700">精密模具開發</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-teal">
+                <input type="checkbox" name="services" class="rounded text-brand-teal focus:ring-brand-teal" checked>
+                <span class="font-medium text-slate-700">醫療光學射出</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-teal">
+                <input type="checkbox" name="services" class="rounded text-brand-teal focus:ring-brand-teal">
+                <span class="font-medium text-slate-700">微型精密零件</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-teal">
+                <input type="checkbox" name="services" class="rounded text-brand-teal focus:ring-brand-teal">
+                <span class="font-medium text-slate-700">OEM/ODM 代工</span>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-2">規格說明與預估數量（選填）</label>
+            <textarea rows="3" placeholder="請填寫材質需求（如 PC, PEEK, ABS）、目標月產量或公差規範..." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal/40 bg-white"></textarea>
+          </div>
+
+          <div class="pt-2 text-center">
+            <button type="submit" class="w-full sm:w-auto px-10 py-3.5 rounded-xl bg-brand-teal hover:bg-brand-tealDark text-white font-semibold text-sm shadow-clean hover:shadow-clean-lg transition-all inline-flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+              <span>送出詢價需求單</span>
+            </button>
+            <p class="text-[11px] text-slate-400 mt-3">所有客戶圖面與專案技術資訊均受嚴格保密協議 (NDA) 保護</p>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- 聯繫網站設計團隊回信表單 (#hire-designer)  -->
+  <!-- ========================================== -->
+  <section id="hire-designer" class="py-24 bg-gradient-to-b from-slate-900 to-brand-charcoal text-white relative overflow-hidden border-t border-slate-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
+      
+      <!-- 設計師署名與認證徽章 -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-400/10 border border-teal-400/20 text-teal-300 text-xs font-semibold mb-4">
+          <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+          由資深數位設計指導操刀之高規預覽
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+          喜歡為「億驊企業」量身打造的新版視覺嗎？
+        </h2>
+        <p class="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
+          若貴公司滿意這份充滿<strong>潔淨醫療無塵感、符合國際高精度代工水準</strong>的新版官網概念，歡迎直接透過下方表單一鍵聯絡網站設計團隊，立即推進正式上線製作。
+        </p>
+        <div class="mt-4 inline-flex items-center gap-2 text-xs text-teal-300/90 font-mono bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+          <span>聯絡設計信箱：</span>
+          <span class="font-bold underline">allanlinallan@gmail.com</span>
+        </div>
+      </div>
+
+      <!-- 回信表單容器 -->
+      <div class="bg-slate-800/80 border border-slate-700/80 rounded-3xl p-6 sm:p-10 backdrop-blur-xl shadow-2xl">
+        <form id="contact-designer-form" class="space-y-5" onsubmit="event.preventDefault(); sendToMailClient('mailto');">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">貴公司名稱</label>
+              <input type="text" id="designer-corp" value="億驊企業股份有限公司" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white text-sm focus:outline-none focus:border-teal-400 font-medium">
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">聯絡人姓名 *</label>
+              <input type="text" id="designer-name" required placeholder="例如：林協理 / 專案負責人" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white text-sm focus:outline-none focus:border-teal-400">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">聯絡電話（建議填寫）</label>
+              <input type="tel" id="designer-phone" placeholder="例如：02-89901777 或 手機號碼" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white text-sm focus:outline-none focus:border-teal-400">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-1.5">需求說明或想保留/擴充的特色</label>
+            <textarea id="designer-notes" rows="3" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 text-white text-sm focus:outline-none focus:border-teal-400" placeholder="例如：我們很喜歡這個潔淨醫療風格，想進一步確認報價與上線時程，請與我們聯繫..."></textarea>
+          </div>
+
+          <!-- 兩個一鍵回信按鈕 -->
+          <div class="pt-4 flex flex-col sm:flex-row items-center gap-3 justify-center">
+            <button 
+              type="button" 
+              onclick="sendToMailClient('gmail')" 
+              class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-semibold text-xs sm:text-sm shadow-lg transition-all flex items-center justify-center gap-2 group cursor-pointer"
+            >
+              <svg class="w-4 h-4 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.264H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              <span>用 Gmail 網頁版一鍵回信</span>
+            </button>
+
+            <button 
+              type="button" 
+              onclick="sendToMailClient('mailto')" 
+              class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-brand-teal hover:bg-teal-500 text-white font-semibold text-xs sm:text-sm shadow-lg transition-all flex items-center justify-center gap-2 group cursor-pointer"
+            >
+              <svg class="w-4 h-4 text-white group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>使用預設信箱寄出 (Outlook / Mail)</span>
+            </button>
+          </div>
+
+          <p class="text-center text-[11px] text-slate-400 mt-2">
+            點擊按鈕將自動帶入：公司名稱、聯絡人、電話、需求內容及此預覽網址
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 企業官方頁尾 (Official Footer) -->
+  <footer class="bg-brand-charcoal text-slate-400 text-xs py-14 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+        
+        <div class="md:col-span-2 space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-bold text-white tracking-wide">億驊企業股份有限公司</span>
+            <span class="text-[10px] bg-slate-800 text-teal-300 px-1.5 py-0.5 rounded">ISO 9001:2015</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed max-w-md">
+            模具設計 ＞ 零件加工 ＞ 試模量產一貫化作業。專注醫療/光學機構件、3C外殼、汽機車微型射出與超精密模具開發，持續改善以滿足客戶嚴苛需求。
+          </p>
+          <div class="pt-2 text-slate-300 space-y-1">
+            <p>📍 地址：新北市新莊區五權一路3號之1 (206室)</p>
+            <p>📞 電話：886-2-89901777 ｜ 傳真：886-2-89901776</p>
+            <p>✉️ RFQ 信箱：<a href="mailto:rfq@e-wha.com.tw" class="text-teal-400 hover:underline">rfq@e-wha.com.tw</a></p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white mb-3 tracking-wider uppercase text-xs">營業項目與核心產品</h4>
+          <ul class="space-y-2">
+            <li><a href="#capabilities" class="hover:text-teal-300 transition-colors">模具設計開發</a></li>
+            <li><a href="#capabilities" class="hover:text-teal-300 transition-colors">精密零件加工製造</a></li>
+            <li><a href="#capabilities" class="hover:text-teal-300 transition-colors">醫療/光學機構件成型</a></li>
+            <li><a href="#capabilities" class="hover:text-teal-300 transition-colors">微型精密射出件</a></li>
+            <li><a href="#capabilities" class="hover:text-teal-300 transition-colors">3C 外殼與車用零件</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white mb-3 tracking-wider uppercase text-xs">品質與專案服務</h4>
+          <ul class="space-y-2">
+            <li><a href="#certifications" class="hover:text-teal-300 transition-colors">ISO 9001:2015 品質系統</a></li>
+            <li><a href="#certifications" class="hover:text-teal-300 transition-colors">TTQS 人才評核等級證書</a></li>
+            <li><a href="#process" class="hover:text-teal-300 transition-colors">OEM / ODM 專案管理團隊</a></li>
+            <li><a href="#rfq-section" class="hover:text-teal-300 transition-colors">線上規格諮詢 (RFQ)</a></li>
+            <li><a href="https://line.me" target="_blank" rel="noopener" class="text-teal-400 hover:underline flex items-center gap-1">
+              <span>LINE 線上專人快速對談</span>
+            </a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
+        <p>© 2024 億驊企業股份有限公司 版權所有. E-Wha Enterprise Co., Ltd. All Rights Reserved.</p>
+        <p class="flex items-center gap-3">
+          <span>隱私權保護政策</span>
+          <span>•</span>
+          <span>無塵與材料相容標準</span>
+          <span>•</span>
+          <a href="#hire-designer" class="text-teal-400 hover:underline">設計團隊重構概念版</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機版底部固定毛玻璃 CTA 列 (Mobile Sticky Action Bar) -->
+  <div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-md border-t border-slate-200 px-4 py-2.5 flex items-center justify-between gap-3 shadow-lg">
+    <a href="tel:+886289901777" class="flex-1 py-2.5 rounded-xl bg-slate-100 text-slate-800 font-bold text-xs flex items-center justify-center gap-1.5 border border-slate-200">
+      <svg class="w-3.5 h-3.5 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      <span>致電洽詢</span>
+    </a>
+    <a href="#rfq-section" class="flex-1 py-2.5 rounded-xl bg-brand-teal text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-md shadow-brand-teal/20">
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+      <span>線上 RFQ</span>
+    </a>
+    <a href="#hire-designer" class="px-3 py-2.5 rounded-xl bg-slate-900 text-teal-300 font-bold text-xs flex items-center justify-center shrink-0 border border-slate-700">
+      <span>✉️ 聯絡設計</span>
+    </a>
+  </div>
+
+  <!-- JavaScript: 滾動淡入動畫 & 一鍵信件生成 -->
+  <script>
+    // 滾動漸現 IntersectionObserver
+    document.addEventListener("DOMContentLoaded", function () {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+
+      document.querySelectorAll('.reveal').forEach(el => {
+        observer.observe(el);
+      });
+    });
+
+    // 動態組成回信信件內文並開啟用戶選定的 Mail Client
+    function sendToMailClient(mode) {
+      const targetEmail = 'allanlinallan@gmail.com';
+      const corp = document.getElementById('designer-corp').value || '億驊企業股份有限公司';
+      const name = document.getElementById('designer-name').value || '未填寫';
+      const phone = document.getElementById('designer-phone').value || '未填寫';
+      const notes = document.getElementById('designer-notes').value || '希望了解新版官網製作方案與時程費用。';
+      const pageUrl = window.location.href;
+
+      const subject = `我有興趣請貴公司幫我做網站 - ${corp}`;
+      const body = `您好，我們對「${corp}」的新版官網概念預覽頁面很有興趣！
+
+【聯絡人資訊】
+• 企業名稱：${corp}
+• 聯絡人：${name}
+• 聯絡電話：${phone}
+• 需求說明：
+${notes}
+
+----------------------------------------
+預覽頁面網址：${pageUrl}
+（請盡速與我聯絡討論細節，謝謝！）`;
+
+      if (mode === 'gmail') {
+        const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(targetEmail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.open(gmailUrl, '_blank');
+      } else {
+        const mailtoUrl = `mailto:${targetEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = mailtoUrl;
+      }
+    }
+  </script>
+</body>
+</html>

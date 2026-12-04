@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>玖孟企業有限公司｜北部專業精密塑膠模具製造開發廠商 JOUMON</title>
+  <meta name="description" content="創立於1997年，累積40年專業模具經驗。玖孟企業深耕台灣，專注於醫療級製品、精密家電、3C電子與運輸配件塑膠模具開發與射出製造，提供高精度一站式模具解決方案。">
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "玖孟企業有限公司",
+    "alternateName": "JOUMON Plastic Mold Manufacturing Co., Ltd.",
+    "url": "https://www.joumon.com.tw/",
+    "logo": "https://www.joumon.com.tw/favicon.ico",
+    "image": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1000&q=85",
+    "description": "創立於1997年，累積40年本業經驗，專注於中大型塑膠模具、醫療類、電器類、3C與汽車配件之高精密模具研發與製造。",
+    "telephone": "+886-2-26761357",
+    "email": "q6761357@ms34.hinet.net",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "三德街53號",
+      "addressLocality": "樹林區",
+      "addressRegion": "新北市",
+      "postalCode": "238",
+      "addressCountry": "TW"
+    },
+    "foundingDate": "1997",
+    "knowsAbout": ["醫療塑膠模具", "精密家電模具", "3C電子模具", "汽車配件模具", "模具移轉出口防鏽", "高精密射出成型"]
+  }
+  </script>
+
+  <!-- Google Fonts & Tailwind CSS CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              canvas: '#FAFBFD',
+              teal: '#0F766E',
+              tealDark: '#115E59',
+              tealLight: '#14B8A6',
+              mint: '#F0FDFA',
+              mintBorder: '#CCFBF1',
+              slate: '#0F172A',
+              muted: '#475569'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          boxShadow: {
+            'clean': '0 10px 30px -10px rgba(15, 118, 110, 0.08), 0 4px 6px -2px rgba(15, 23, 42, 0.03)',
+            'clean-lg': '0 20px 40px -15px rgba(15, 118, 110, 0.12), 0 0 0 1px rgba(204, 251, 241, 0.6)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom clean mesh & smooth transitions */
+    body {
+      background-color: #FAFBFD;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    .bg-mesh-clean {
+      background: radial-gradient(at 0% 0%, rgba(204, 251, 241, 0.55) 0px, transparent 50%),
+                  radial-gradient(at 90% 10%, rgba(240, 253, 250, 0.8) 0px, transparent 55%),
+                  radial-gradient(at 50% 100%, rgba(241, 245, 249, 0.6) 0px, transparent 50%);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(204, 251, 241, 0.8);
+    }
+  </style>
+</head>
+
+<body class="font-sans antialiased selection:bg-brand-teal selection:text-white">
+
+  <!-- 頂部精緻預覽橫幅 (Sticky Top Prototype Banner) -->
+  <aside class="sticky top-0 z-50 bg-slate-900/95 text-white backdrop-blur-md border-b border-slate-800 text-xs sm:text-sm py-2.5 px-4 transition-all shadow-sm">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-brand-teal text-[10px] font-bold">✨</span>
+        <span class="tracking-wide">
+          專為<strong>【玖孟企業有限公司】</strong>客製之新版 RWD 官網概念預覽（升級 HTTPS / 極致響應式 / 潔淨精密醫療調性 / AI 搜尋架構）
+        </span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 px-3 py-1 bg-brand-teal hover:bg-brand-tealLight text-white text-xs font-semibold rounded-full transition-colors whitespace-nowrap shadow-sm">
+        <span>✉️ 喜歡此版型？點此聯絡製作</span>
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- 主導覽列 Navigation -->
+  <header class="sticky top-10 z-40 bg-[#FAFBFD]/85 backdrop-blur-lg border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- 品牌識別 Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-teal to-brand-tealLight flex items-center justify-center text-white font-extrabold text-xl shadow-md shadow-brand-teal/20 group-hover:scale-105 transition-transform">
+          J
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-extrabold text-xl tracking-tight text-slate-900 font-sans">JOUMON</span>
+            <span class="text-xs px-1.5 py-0.5 rounded bg-brand-mint text-brand-teal font-semibold border border-brand-mintBorder">台灣精密</span>
+          </div>
+          <div class="text-xs text-slate-500 font-medium tracking-wider">玖孟企業有限公司｜專業模具開發</div>
+        </div>
+      </a>
+
+      <!-- 導覽連結 -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-brand-teal transition-colors">關於玖孟</a>
+        <a href="#advantages" class="hover:text-brand-teal transition-colors">核心優勢</a>
+        <a href="#products" class="hover:text-brand-teal transition-colors">模具與成品分類</a>
+        <a href="#insights" class="hover:text-brand-teal transition-colors">最新技術專欄</a>
+        <a href="#quote-form" class="hover:text-brand-teal transition-colors">快速詢價</a>
+      </nav>
+
+      <!-- 聯絡與行動按鈕 -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="tel:0226761357" class="text-xs font-semibold text-slate-700 bg-white border border-slate-200 hover:border-brand-teal/40 px-3.5 py-2 rounded-lg flex items-center gap-1.5 shadow-sm transition-all">
+          <svg class="w-3.5 h-3.5 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>(02) 2676-1357</span>
+        </a>
+        <a href="#quote-form" class="text-xs font-semibold text-white bg-brand-teal hover:bg-brand-tealDark px-4 py-2 rounded-lg shadow-sm hover:shadow-clean transition-all">
+          立即評估開模
+        </a>
+      </div>
+
+      <!-- 行動版選單開關 -->
+      <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- 行動版展開選單 -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white/95 px-6 py-4 space-y-3">
+      <a href="#about" class="block text-slate-700 font-medium py-1">關於玖孟</a>
+      <a href="#advantages" class="block text-slate-700 font-medium py-1">核心優勢</a>
+      <a href="#products" class="block text-slate-700 font-medium py-1">模具與成品分類</a>
+      <a href="#insights" class="block text-slate-700 font-medium py-1">最新技術專欄</a>
+      <a href="#quote-form" class="block text-brand-teal font-semibold py-1">30秒線上需求評估</a>
+      <div class="pt-2 flex flex-col gap-2">
+        <a href="tel:0226761357" class="text-center py-2 rounded-lg border border-slate-200 text-xs font-medium text-slate-700">致電 (02) 2676-1357</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 電影級 Hero 區塊 -->
+    <section class="relative pt-12 pb-24 md:pt-20 md:pb-32 bg-mesh-clean overflow-hidden">
+      <!-- 幾何光暈裝飾 -->
+      <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[900px] h-[360px] bg-gradient-to-r from-teal-200/30 via-emerald-100/40 to-cyan-100/30 blur-3xl -z-10 rounded-full pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Hero 核心文案 -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-mint border border-brand-mintBorder text-brand-teal text-xs font-semibold tracking-wide shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-brand-teal animate-pulse"></span>
+              累積40年本業經驗・創立於1997年・純粹台灣精造
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-[2.75rem] font-black text-slate-900 leading-[1.2] tracking-tight">
+              卓越客製化塑膠模具製造<br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-teal via-brand-tealDark to-teal-800">
+                潔淨醫療・精密機構・一站式量產
+              </span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl font-normal">
+              玖孟企業深耕台灣北部，堅持<strong>『精益求精、客戶至上』</strong>。結合40年的塑膠模具研發底蘊，為醫療、家電、3C電子及專業工程配件提供極致公差控制、完整模流分析及快速交付的客製化模具製造。
+            </p>
+
+            <!-- 原站核心價值標語徽章 -->
+            <div class="py-2 border-y border-slate-200/80 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold text-slate-700">
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-teal"></span>
+                <span>領先技術</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-teal"></span>
+                <span>根留台灣</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-teal"></span>
+                <span>永續經營</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-teal"></span>
+                <span>走向國際</span>
+              </div>
+            </div>
+
+            <!-- 行動按鈕 -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#quote-form" class="px-6 py-3.5 bg-brand-teal hover:bg-brand-tealDark text-white font-semibold text-sm rounded-xl shadow-clean hover:shadow-clean-lg transition-all duration-300 flex items-center gap-2">
+                <span>提出模具開發需求</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+              <a href="#products" class="px-6 py-3.5 bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm rounded-xl border border-slate-200 shadow-sm transition-all duration-200">
+                檢視模具成品實績
+              </a>
+            </div>
+
+            <!-- 信任指標 -->
+            <div class="pt-4 flex items-center gap-6 text-xs text-slate-500 font-medium">
+              <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-brand-teal" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>全方位客製量產</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-brand-teal" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>高潔淨射出規範</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-brand-teal" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <span>模具移轉出口防護</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero 高質感主視覺圖與數據卡片 (使用指定的純淨醫療/無塵氛圍高畫質照片) -->
+          <div class="lg:col-span-5 relative reveal">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                <img 
+                  src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1000&q=85" 
+                  alt="玖孟企業精密製造與醫療級模具開發" 
+                  class="w-full h-[460px] object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                  loading="eager"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/20 to-transparent"></div>
+                
+                <div class="absolute bottom-6 left-6 right-6 text-white">
+                  <div class="text-xs uppercase tracking-widest text-teal-300 font-bold mb-1">Precision & Hygiene Standard</div>
+                  <div class="font-bold text-lg leading-snug">無塵級精準度・醫療與民生食品安全規格</div>
+                  <p class="text-xs text-slate-200 mt-1">嚴格把關鋼材硬度、冷卻水路配置與表面拋光處理</p>
+                </div>
+              </div>
+
+              <!-- 浮動卡片 1：40年經驗 -->
+              <div class="absolute -top-4 -left-4 sm:-left-6 glass-card p-4 rounded-2xl shadow-clean max-w-[190px] border border-teal-100 reveal">
+                <div class="text-2xl font-black text-brand-teal">40+<span class="text-sm font-bold text-slate-600"> 年</span></div>
+                <div class="text-xs font-bold text-slate-800 mt-0.5">本業模具實務淬煉</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">自1997年創立不斷突破</div>
+              </div>
+
+              <!-- 浮動卡片 2：一站式解決方案 -->
+              <div class="absolute -bottom-6 -right-4 sm:-right-6 glass-card p-4 rounded-2xl shadow-clean max-w-[210px] border border-teal-100 reveal">
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                  <span class="text-xs font-bold text-slate-800">全方位一站式服務</span>
+                </div>
+                <div class="text-[11px] text-slate-600 leading-tight">
+                  外觀設計 ➔ 結構評估 ➔ 模具製造 ➔ 射出量產
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 關鍵數字信任條 (Stats Ribbon) -->
+    <section class="border-y border-slate-200/80 bg-white py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div class="reveal">
+            <div class="text-3xl lg:text-4xl font-extrabold text-brand-teal font-sans">1997<span class="text-lg font-bold text-slate-600">年</span></div>
+            <div class="text-xs sm:text-sm text-slate-600 font-medium mt-1">公司創立立足北部</div>
+          </div>
+          <div class="reveal">
+            <div class="text-3xl lg:text-4xl font-extrabold text-slate-900 font-sans">40<span class="text-lg font-bold text-slate-600">+年</span></div>
+            <div class="text-xs sm:text-sm text-slate-600 font-medium mt-1">專業塑膠模具研發經驗</div>
+          </div>
+          <div class="reveal">
+            <div class="text-3xl lg:text-4xl font-extrabold text-brand-teal font-sans">6<span class="text-lg font-bold text-slate-600">大領域</span></div>
+            <div class="text-xs sm:text-sm text-slate-600 font-medium mt-1">醫療 / 電器 / 3C / 汽車 / 托盤</div>
+          </div>
+          <div class="reveal">
+            <div class="text-3xl lg:text-4xl font-extrabold text-slate-900 font-sans">100<span class="text-lg font-bold text-slate-600">%</span></div>
+            <div class="text-xs sm:text-sm text-slate-600 font-medium mt-1">根留台灣・卓越交付率</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心優勢 Bento Grid (便當盒現代網格) -->
+    <section id="advantages" class="py-24 bg-brand-canvas relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+          <div class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-2">Core Engineering Competence</div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            實現客戶追求完美品質的關鍵實力
+          </h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+            面對中大型與精密射出需求，玖孟企業以累積40年的本業經驗，整合材料工程、機構優化與精密放電加工，為全球客戶排除開模痛點。
+          </p>
+        </div>
+
+        <!-- Bento Grid 佈局 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-6">
+          
+          <!-- 大卡片 1：高潔淨醫療級規範 (佔7欄) -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-8 border border-slate-200/90 shadow-clean hover:shadow-clean-lg transition-all duration-300 reveal flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-teal flex items-center justify-center font-bold mb-6 border border-brand-mintBorder">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+              </div>
+              <div class="text-xs font-bold text-brand-teal uppercase tracking-wider mb-1">Medical & Food Safety</div>
+              <h3 class="text-2xl font-bold text-slate-900 mb-3">潔淨醫療與生物科技模具開發</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                針對醫療耗材、試管托盤、醫療儀器外殼與生醫檢驗器材，嚴格採用符合無毒認證模具鋼材。嚴格管控拔模角、微米級分模線，杜絕毛邊與應力殘留，支援潔淨室射出生產標準。
+              </p>
+            </div>
+            <div class="grid grid-cols-3 gap-3 pt-4 border-t border-slate-100 text-center">
+              <div class="bg-brand-canvas p-3 rounded-xl border border-slate-100">
+                <div class="text-xs font-semibold text-slate-500">公差容許度</div>
+                <div class="text-base font-bold text-brand-teal">±0.005 mm</div>
+              </div>
+              <div class="bg-brand-canvas p-3 rounded-xl border border-slate-100">
+                <div class="text-xs font-semibold text-slate-500">鋼材選用</div>
+                <div class="text-base font-bold text-slate-800">S136 / NAK80</div>
+              </div>
+              <div class="bg-brand-canvas p-3 rounded-xl border border-slate-100">
+                <div class="text-xs font-semibold text-slate-500">表面處理</div>
+                <div class="text-base font-bold text-slate-800">SPI-A2 鏡面級</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 卡片 2：模具移轉出口與防鏽保護 (佔5欄) -->
+          <div class="lg:col-span-5 bg-gradient-to-br from-brand-teal to-teal-800 text-white rounded-3xl p-8 shadow-clean reveal flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-white/10 backdrop-blur text-white flex items-center justify-center font-bold mb-6 border border-white/20">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div class="text-xs font-bold text-teal-200 uppercase tracking-wider mb-1">Global Mold Transfer</div>
+              <h3 class="text-2xl font-bold mb-3">專業跨國模具搬遷與出口防護</h3>
+              <p class="text-teal-50/90 text-sm leading-relaxed mb-6">
+                因應全球供應鏈重組，玖孟提供完整「模具移轉 (Tooling Transfer)」檢查評估、水路除垢、高分子氣相防鏽處理與精密裝箱，確保移轉後即插即產。
+              </p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/15">
+              <div class="flex items-center gap-2 text-xs font-semibold text-teal-200">
+                <span>防鏽保證</span>・<span>海運防潮</span>・<span>試模驗證標準</span>
+              </div>
+              <div class="text-xs text-white/80 mt-1">杜絕搬運碰撞與鏽蝕損傷，保障長期量產穩定度。</div>
+            </div>
+          </div>
+
+          <!-- 卡片 3：家電產品開發一站式 (佔4欄) -->
+          <div class="lg:col-span-4 bg-white rounded-3xl p-8 border border-slate-200/90 shadow-clean hover:shadow-clean-lg transition-all duration-300 reveal">
+            <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-teal flex items-center justify-center font-bold mb-6 border border-brand-mintBorder">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+            </div>
+            <div class="text-xs font-bold text-brand-teal uppercase tracking-wider mb-1">One-Stop Appliances</div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">家電與生活製品開發</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              專注中大型塑膠模具領域。從外觀造型設計、機構卡勾評估、模流分析，到快速打樣與大量射出，縮短產品上市時程與整體開發成本。
+            </p>
+          </div>
+
+          <!-- 卡片 4：3C精密電子與結構件 (佔4欄) -->
+          <div class="lg:col-span-4 bg-white rounded-3xl p-8 border border-slate-200/90 shadow-clean hover:shadow-clean-lg transition-all duration-300 reveal">
+            <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-teal flex items-center justify-center font-bold mb-6 border border-brand-mintBorder">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            </div>
+            <div class="text-xs font-bold text-brand-teal uppercase tracking-wider mb-1">Electronics & 3C</div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">3C 電子與手機周邊配件</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              手機殼、防護配件、微型開關與散熱構件模具。高腔數模穴精密平衡進膠，確保薄壁射出之強度與絕佳手感。
+            </p>
+          </div>
+
+          <!-- 卡片 5：運輸工程與工業托盤 (佔4欄) -->
+          <div class="lg:col-span-4 bg-white rounded-3xl p-8 border border-slate-200/90 shadow-clean hover:shadow-clean-lg transition-all duration-300 reveal">
+            <div class="w-12 h-12 rounded-2xl bg-brand-mint text-brand-teal flex items-center justify-center font-bold mb-6 border border-brand-mintBorder">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+            </div>
+            <div class="text-xs font-bold text-brand-teal uppercase tracking-wider mb-1">Industrial & Transport</div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">運輸工具與物流托盤模具</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              汽車配件、車內地板壓條、高承重物流運輸托盤模具。耐衝擊工程塑膠材料配方調校，兼顧輕量化與結構抗壓強度。
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 關於我們 玖孟歷程區塊 -->
+    <section id="about" class="py-20 bg-white border-y border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-5 reveal">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-mint border border-brand-mintBorder text-brand-teal text-xs font-bold mb-4">
+              ABOUT JOUMON
+            </div>
+            <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight leading-tight">
+              走過近半世紀的堅持<br>
+              <span class="text-brand-teal">以匠人精神持續推動模具轉型</span>
+            </h2>
+            <div class="mt-4 space-y-4 text-slate-600 text-sm leading-relaxed">
+              <p>
+                <strong>玖孟企業有限公司</strong> 創立於1997年，座落於新北市樹林區，從事塑膠模具專業製造及開發。團隊累積超過 <strong>40年的本業技術經驗</strong>，始終堅持『精益求精、客戶至上』的精神。
+              </p>
+              <p>
+                本公司目前具備全方位開模射出能量，從前端 3D 繪圖設計、高精密 CNC 加工、放電加工、試模修整到量產交付，實現客戶追求完美品質的嚴苛標準。
+              </p>
+            </div>
+            
+            <div class="mt-6 p-4 rounded-2xl bg-brand-canvas border border-slate-200/80">
+              <div class="text-xs font-bold text-slate-800 mb-1">玖孟鋼模・核心五大方針：</div>
+              <p class="text-xs text-brand-teal font-semibold">
+                領先技術 ｜ 根留台灣 ｜ 永續經營 ｜ 走向國際 ｜ 友好聯盟
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal">
+            <!-- 歷史特質卡 1 -->
+            <div class="p-6 rounded-2xl bg-brand-canvas border border-slate-200">
+              <div class="text-2xl font-black text-brand-teal mb-1">1997</div>
+              <div class="font-bold text-slate-800 text-sm">公司正式設立</div>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                正式登記成立於新北樹林，立足台灣北部模具聚落，專精高階工業塑膠模具製造。
+              </p>
+            </div>
+            <!-- 歷史特質卡 2 -->
+            <div class="p-6 rounded-2xl bg-brand-canvas border border-slate-200">
+              <div class="text-2xl font-black text-brand-teal mb-1">40年+</div>
+              <div class="font-bold text-slate-800 text-sm">深厚工藝底蘊</div>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                累積豐富現場成型實戰數據，熟稔各類工程塑膠收縮率，開模一次試模成功率極高。
+              </p>
+            </div>
+            <!-- 歷史特質卡 3 -->
+            <div class="p-6 rounded-2xl bg-brand-canvas border border-slate-200">
+              <div class="text-2xl font-black text-brand-teal mb-1">CAD/CAM</div>
+              <div class="font-bold text-slate-800 text-sm">數位全流程開發</div>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                模流模擬、結構應力分析、CNC 刀具路徑最佳化，有效縮短開發週期 30% 以上。
+              </p>
+            </div>
+            <!-- 歷史特質卡 4 -->
+            <div class="p-6 rounded-2xl bg-brand-canvas border border-slate-200">
+              <div class="text-2xl font-black text-brand-teal mb-1">Taiwan</div>
+              <div class="font-bold text-slate-800 text-sm">堅定根留台灣</div>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                持續投資精密量測儀器與智慧加工機台，培育新一代技術青年，建立國際級競爭力。
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 產品與模具分類展示 (純真實原站類別) -->
+    <section id="products" class="py-24 bg-brand-canvas">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <div class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-2">Portfolio & Capabilities</div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            全系列塑膠模具與成品涵蓋領域
+          </h2>
+          <p class="mt-3 text-slate-600 text-sm">
+            玖孟為各種行業生產模具，提供快速交付、有競爭力的價格和卓越的客戶服務。
+          </p>
+        </div>
+
+        <!-- 6大產品分類卡片 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- 1. 醫療類 (高潔淨) -->
+          <div class="bg-white rounded-2xl border border-teal-100 p-6 shadow-clean hover:border-brand-teal/50 hover:shadow-clean-lg transition-all reveal">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-2.5 py-1 rounded bg-teal-50 text-brand-teal border border-teal-200">最高衛生標準</span>
+              <span class="text-xs text-slate-600">塑膠模具 / 射出成品</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">醫療類 (Medical)</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              無菌檢驗容器、生技托盤、醫療器材機構外殼、無毒醫療器材專用模具。符合生醫級嚴苛潔淨度要求。
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brand-teal">
+              <span>高規格防鏽耐磨鋼材</span>
+              <span>•</span>
+              <span>零毛邊射出控制</span>
+            </div>
+          </div>
+
+          <!-- 2. 電器類 (家電產品一站式) -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-clean hover:border-brand-teal/50 hover:shadow-clean-lg transition-all reveal">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-2.5 py-1 rounded bg-slate-100 text-slate-700">家電模具領導</span>
+              <span class="text-xs text-slate-600">塑膠模具 / 射出成品</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">電器類 (Appliances)</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              中大型家電外觀件、內部骨架結構、導風通道、控制面板。兼顧外觀高光鏡面度與內部卡扣尺寸穩定度。
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brand-teal">
+              <span>縮短上市週期</span>
+              <span>•</span>
+              <span>一站式解決方案</span>
+            </div>
+          </div>
+
+          <!-- 3. 3C類 (手機殼與電子機構) -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-clean hover:border-brand-teal/50 hover:shadow-clean-lg transition-all reveal">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-2.5 py-1 rounded bg-slate-100 text-slate-700">微米級微距</span>
+              <span class="text-xs text-slate-600">塑膠模具 / 射出成品</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">3C類 (Electronics)</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              手機保護殼、穿戴裝置零件、電腦周邊、電子防護結構件。多穴精密熱澆道系統設計，均勻充填不包風。
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brand-teal">
+              <span>薄壁高速射出</span>
+              <span>•</span>
+              <span>低內應力成型</span>
+            </div>
+          </div>
+
+          <!-- 4. 運輸工具與汽車配件 -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-clean hover:border-brand-teal/50 hover:shadow-clean-lg transition-all reveal">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-2.5 py-1 rounded bg-slate-100 text-slate-700">耐衝擊結構</span>
+              <span class="text-xs text-slate-600">塑膠模具 / 射出成品</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">汽車與運輸工具類</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              汽車地板壓條、內裝塑料卡條、車載固定治具、各型客製運輸配件模具，耐候防脆化材料調配。
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brand-teal">
+              <span>抗變形模溫控制</span>
+              <span>•</span>
+              <span>長效耐用壽命</span>
+            </div>
+          </div>
+
+          <!-- 5. 運輸托盤 (Logistics Tray) -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-clean hover:border-brand-teal/50 hover:shadow-clean-lg transition-all reveal">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-2.5 py-1 rounded bg-slate-100 text-slate-700">高負載強韌</span>
+              <span class="text-xs text-slate-600">中大型模具開發</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">運輸托盤 (Pallets & Trays)</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              高耐重物料搬運盤、倉儲物流托盤、自動化傳送定位盤。強化肋肋厚優化設計，具備極佳抗撓曲度。
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brand-teal">
+              <span>中大型鋼模專業</span>
+              <span>•</span>
+              <span>循環使用耐久度</span>
+            </div>
+          </div>
+
+          <!-- 6. 玩具及其他精緻塑膠 -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-clean hover:border-brand-teal/50 hover:shadow-clean-lg transition-all reveal">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold px-2.5 py-1 rounded bg-slate-100 text-slate-700">安全無毒</span>
+              <span class="text-xs text-slate-600">客製化模具製造</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">玩具與民生休閒類</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              各類玩具機構件、精巧組裝模型零件、戶外休閒塑膠部件。注重圓角防割傷及材料環保安全規範。
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brand-teal">
+              <span>多色雙色射出配合</span>
+              <span>•</span>
+              <span>快速換模系統</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-12 text-center reveal">
+          <p class="text-xs sm:text-sm text-slate-500">
+            * 備有完整電子型錄與成型實機影音影片，如需索取詳細規格請直接聯繫業務工程部門。
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 最新消息與技術專欄 (原站真實精華文案) -->
+    <section id="insights" class="py-24 bg-white border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 reveal">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-2">Engineering Insights & News</div>
+            <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">最新模具製造技術觀點</h2>
+          </div>
+          <div class="mt-4 md:mt-0 text-sm text-slate-500">
+            原站專業技術文章彙整與分析
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- 文章 1: 模具出口注意事項 -->
+          <article class="bg-brand-canvas rounded-2xl p-6 border border-slate-200 hover:border-brand-teal/40 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-600 mb-3 font-medium">
+                <span class="px-2 py-0.5 rounded bg-brand-mint text-brand-teal font-semibold">模具搬遷與出口</span>
+                <time datetime="2026-10-01">2026-10-01</time>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 leading-snug mb-3">
+                塑膠模具出口注意事項｜模具搬遷、出口與防鏽保護說明
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                當產品持續量產多年後，許多企業會因為產能調整、供應鏈變更或生產地轉移進行模具移轉 (Mold Transfer)。然而，中大型塑膠模具屬於高精度設備，若在搬運、包裝或海運過程中處理不當，容易造成鏽蝕與碰撞損傷。因此移轉前建議做好完整的檢查、深層除水垢與防鏽防護作業。
+              </p>
+            </div>
+            <div class="pt-3 border-t border-slate-200/60 text-xs font-semibold text-brand-teal flex items-center gap-1">
+              <span>閱讀原站技術詳情</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <!-- 文章 2: 家電一站式 -->
+          <article class="bg-brand-canvas rounded-2xl p-6 border border-slate-200 hover:border-brand-teal/40 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-600 mb-3 font-medium">
+                <span class="px-2 py-0.5 rounded bg-brand-mint text-brand-teal font-semibold">一站式解決方案</span>
+                <time datetime="2026-05-01">2026-05-01</time>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 leading-snug mb-3">
+                家電產品開發與精密模具製造一站式解決方案
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                在市場競爭日益激烈的今天，產品除了外觀設計，更重視結構精度與組裝效率。從產品開發、外觀設計、結構評估到模具製造與射出量產，各環節直接影響上市速度與成本。玖孟企業結合 40 年經驗，提供家電一站式整合，縮短開發時程並提升量產穩定度。
+              </p>
+            </div>
+            <div class="pt-3 border-t border-slate-200/60 text-xs font-semibold text-brand-teal flex items-center gap-1">
+              <span>閱讀原站技術詳情</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <!-- 文章 3: 人才斷層下的轉型 -->
+          <article class="bg-brand-canvas rounded-2xl p-6 border border-slate-200 hover:border-brand-teal/40 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-600 mb-3 font-medium">
+                <span class="px-2 py-0.5 rounded bg-brand-mint text-brand-teal font-semibold">產業前瞻思維</span>
+                <time datetime="2026-04-01">2026-04-01</time>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 leading-snug mb-3">
+                模具產業的轉型與挑戰：人才斷層下的新契機
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                傳統模具技術如何與數位自動化完美嫁接？玖孟企業以累積40年的本業經驗，持續推動中大型塑膠模具製造與技術發展。結合師徒制精密放電修模工藝與全自動五軸數位化加工，在世代交替浪潮中樹立高競爭門檻。
+              </p>
+            </div>
+            <div class="pt-3 border-t border-slate-200/60 text-xs font-semibold text-brand-teal flex items-center gap-1">
+              <span>閱讀原站技術詳情</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 30 秒線上快速詢價表單 (Quick RFQ) -->
+    <section id="quote-form" class="py-20 bg-gradient-to-b from-brand-canvas to-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="bg-white rounded-3xl border border-teal-100 shadow-clean-lg p-8 sm:p-12 reveal">
+          <div class="text-center max-w-xl mx-auto mb-8">
+            <span class="px-3 py-1 rounded-full bg-brand-mint border border-brand-mintBorder text-brand-teal text-xs font-bold uppercase">
+              30 秒快速估價需求單
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">填寫您的塑膠模具或射出需求</h2>
+            <p class="text-slate-500 text-xs sm:text-sm mt-2">
+              玖孟工程團隊將於 24 小時內指派專業資深工程師為您進行初步可行性與開模報價評估。
+            </p>
+          </div>
+
+          <form id="rfqForm" onsubmit="handleRfqSubmit(event)" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-2">貴公司名稱 / 單位 *</label>
+                <input type="text" required placeholder="例如：台生生技 / 科技研發部" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-teal text-sm bg-brand-canvas">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-2">聯絡人姓名與稱謂 *</label>
+                <input type="text" required placeholder="例如：陳經理 / 林工程師" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-teal text-sm bg-brand-canvas">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-2">聯絡電話 / 手機 *</label>
+                <input type="tel" required placeholder="例如：02-2676-xxxx 或 09xx-xxx-xxx" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-teal text-sm bg-brand-canvas">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-2">電子郵件 Email *</label>
+                <input type="email" required placeholder="例如：contact@yourcompany.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-teal text-sm bg-brand-canvas">
+              </div>
+
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-2">產品/模具所屬領域</label>
+                <select class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-teal text-sm bg-brand-canvas">
+                  <option value="medical">醫療器材類 (無塵 / 高潔淨要求)</option>
+                  <option value="appliance">電器 / 家電生活用品類</option>
+                  <option value="electronics">3C電子 / 手機防護配件類</option>
+                  <option value="automotive">運輸工具 / 汽車配件類</option>
+                  <option value="pallet">工業物流托盤 / 承重容器</option>
+                  <option value="transfer">模具移轉出口 / 防鏽檢修維護</option>
+                  <option value="other">其他精密客製塑膠製品</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-2">現有開發資料具備情況</label>
+                <select class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-teal text-sm bg-brand-canvas">
+                  <option value="3d">已有完整 3D 圖檔 (STP / IGS / XT)</option>
+                  <option value="2d">僅有 2D 尺寸工程圖</option>
+                  <option value="sample">僅有實體樣品 (需逆向工程掃描)</option>
+                  <option value="idea">僅有概念構想 (需協助機構評估)</option>
+                  <option value="existing-mold">已有舊模具 (需修模或移轉搬遷)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-2">需求細節或預估年量產規模</label>
+              <textarea rows="3" placeholder="請簡述產品尺寸概況、預估塑膠材質（如 PP、PC、ABS、POM 等）或任何特殊外觀拋光需求..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:border-brand-teal text-sm bg-brand-canvas"></textarea>
+            </div>
+
+            <div class="flex items-center justify-between pt-2">
+              <div class="text-xs text-slate-600 flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span>保證嚴格簽署 NDA 保密協議</span>
+              </div>
+              <button type="submit" class="px-8 py-3.5 bg-brand-teal hover:bg-brand-tealDark text-white font-bold text-sm rounded-xl shadow-clean transition-all">
+                送出需求評估
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 聯繫網站設計團隊回信表單 (Mandatory #hire-designer section) -->
+    <section id="hire-designer" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+      <!-- 裝飾背景 -->
+      <div class="absolute inset-0 bg-[radial-gradient(#14B8A6_1px,transparent_1px)] [background-size:24px_24px] opacity-10"></div>
+      
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-900/60 border border-teal-500/30 text-teal-300 text-xs font-semibold mb-3">
+            <span>DIRECT DESIGN INQUIRY</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">喜歡為【玖孟企業】打造的這份新版視覺嗎？</h2>
+          <p class="text-slate-400 text-xs sm:text-sm mt-3 leading-relaxed">
+            這是一份具備現代科技感、無塵醫療潔淨語彙、國際 Awwwards 規格的高質感數位概念頁。<br>
+            若您認同此設計風格並希望正式上線、或需要延伸更多客製功能，歡迎直接與網頁設計團隊回信接洽。
+          </p>
+        </div>
+
+        <div class="bg-slate-800/90 backdrop-blur-md rounded-3xl p-6 sm:p-10 border border-slate-700 shadow-2xl">
+          
+          <div class="flex items-center justify-between pb-6 border-b border-slate-700 mb-6 text-xs sm:text-sm">
+            <span class="text-slate-400">設計師直通信箱：</span>
+            <span class="font-mono font-bold text-brand-tealLight bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-700 select-all">
+              allanlinallan@gmail.com
+            </span>
+          </div>
+
+          <form id="designerFeedbackForm" class="space-y-4" onsubmit="event.preventDefault(); sendToGmail();">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1">企業名稱</label>
+                <input id="feedbackCompany" type="text" value="玖孟企業有限公司" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-brand-tealLight">
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1">聯絡人稱謂</label>
+                <input id="feedbackName" type="text" placeholder="例如：王經理 / 廖特助" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-brand-tealLight">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">聯絡電話（建議填寫，便於電話說明）</label>
+              <input id="feedbackPhone" type="tel" placeholder="例如：02-2676-1357 或 09xx-xxx-xxx" class="w-full px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-brand-tealLight">
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">您的具體想法或功能需求說明</label>
+              <textarea id="feedbackNotes" rows="3" placeholder="例如：我們非常喜歡這個版型！希望能進一步了解製作時程、多國語系建置與預算方案..." class="w-full px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-xs sm:text-sm focus:outline-none focus:border-brand-tealLight"></textarea>
+            </div>
+
+            <div class="pt-4 flex flex-col sm:flex-row gap-3">
+              <button type="button" onclick="sendToGmail()" class="flex-1 px-5 py-3 bg-brand-tealLight hover:bg-teal-400 text-slate-950 font-bold text-xs sm:text-sm rounded-xl transition-all shadow-md flex items-center justify-center gap-2">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+                <span>用 Gmail 網頁版一鍵回信</span>
+              </button>
+
+              <button type="button" onclick="sendViaMailto()" class="px-5 py-3 bg-slate-700 hover:bg-slate-600 text-white font-semibold text-xs sm:text-sm rounded-xl transition-all flex items-center justify-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                <span>使用預設信箱寄出</span>
+              </button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 官方正式頁尾 Footer -->
+  <footer class="bg-white border-t border-slate-200 text-slate-600 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        
+        <!-- 企業基本資訊 -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-brand-teal text-white flex items-center justify-center font-bold text-base">J</span>
+            <span class="font-bold text-lg text-slate-900 tracking-tight">玖孟企業有限公司</span>
+          </div>
+          <p class="text-xs text-slate-500 leading-relaxed max-w-sm">
+            創立於 1997 年，40 年專業模具製造與開發實績。為各行業提供醫療、電器、3C與汽車配件之高精密客製塑膠模具解決方案。
+          </p>
+          <div class="text-xs text-slate-600 space-y-1.5 pt-2">
+            <div><strong>營業地址：</strong>新北市樹林區三德街53號</div>
+            <div><strong>服務電話：</strong>886-2-26761357 / 886-2-26762580</div>
+            <div><strong>電子信箱：</strong><a href="mailto:q6761357@ms34.hinet.net" class="hover:text-brand-teal transition-colors underline">q6761357@ms34.hinet.net</a></div>
+            <div><strong>慣用聯繫：</strong>LINE 官方行動線上客服</div>
+          </div>
+        </div>
+
+        <!-- 產品與模具連結 -->
+        <div class="lg:col-span-3 space-y-3">
+          <div class="font-bold text-slate-900 text-xs tracking-wider uppercase">塑膠成品與模具</div>
+          <ul class="space-y-2 text-xs text-slate-600">
+            <li><a href="#products" class="hover:text-brand-teal transition-colors">醫療類模具及成品</a></li>
+            <li><a href="#products" class="hover:text-brand-teal transition-colors">電器類與家電一站式模具</a></li>
+            <li><a href="#products" class="hover:text-brand-teal transition-colors">3C類精密電子零組件</a></li>
+            <li><a href="#products" class="hover:text-brand-teal transition-colors">運輸托盤及物流治具</a></li>
+            <li><a href="#products" class="hover:text-brand-teal transition-colors">汽車配件與地板壓條</a></li>
+            <li><a href="#products" class="hover:text-brand-teal transition-colors">玩具及民生塑膠製品</a></li>
+          </ul>
+        </div>
+
+        <!-- 服務與技術專欄 -->
+        <div class="lg:col-span-4 space-y-3">
+          <div class="font-bold text-slate-900 text-xs tracking-wider uppercase">專業服務與技術文案</div>
+          <ul class="space-y-2 text-xs text-slate-600">
+            <li><a href="#insights" class="hover:text-brand-teal transition-colors">塑膠模具出口注意事項與防鏽說明</a></li>
+            <li><a href="#insights" class="hover:text-brand-teal transition-colors">家電產品開發與精密模具一站式方案</a></li>
+            <li><a href="#insights" class="hover:text-brand-teal transition-colors">模具產業轉型與人才新契機</a></li>
+            <li><a href="#about" class="hover:text-brand-teal transition-colors">電子型錄索取與成型影音預覽</a></li>
+            <li><a href="#quote-form" class="hover:text-brand-teal transition-colors">線上 30 秒開模需求快速評估</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- 版權列與免責聲明 -->
+      <div class="mt-12 pt-8 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600">
+        <div>
+          © 2024 玖孟企業有限公司 版權所有. JOUMON Plastic Mold Manufacturing Co., Ltd.
+        </div>
+        <div class="flex items-center gap-4 text-[11px]">
+          <span>根留台灣・走向國際</span>
+          <span>•</span>
+          <span>精益求精・客戶至上</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機版底部固定毛玻璃 CTA 列 (Mobile Sticky CTA Bar) -->
+  <aside class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-md border-t border-slate-200/80 px-4 py-2.5 shadow-lg flex items-center justify-around gap-2">
+    <a href="tel:0226761357" class="flex-1 py-2 text-center text-xs font-bold text-slate-700 bg-slate-100 rounded-xl flex items-center justify-center gap-1">
+      <svg class="w-3.5 h-3.5 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      <span>致電業務</span>
+    </a>
+    <a href="mailto:q6761357@ms34.hinet.net" class="flex-1 py-2 text-center text-xs font-bold text-slate-700 bg-slate-100 rounded-xl flex items-center justify-center gap-1">
+      <svg class="w-3.5 h-3.5 text-brand-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      <span>Email</span>
+    </a>
+    <a href="#quote-form" class="flex-1 py-2 text-center text-xs font-bold text-white bg-brand-teal rounded-xl shadow-sm">
+      <span>線上估價</span>
+    </a>
+  </aside>
+
+  <!-- 滾動動畫與按鈕互動 JavaScript -->
+  <script>
+    // 1. IntersectionObserver 流暢淡入動畫
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      reveals.forEach(el => observer.observe(el));
+
+      // 手機版選單切換
+      const menuBtn = document.getElementById('mobileMenuBtn');
+      const menu = document.getElementById('mobileMenu');
+      if (menuBtn && menu) {
+        menuBtn.addEventListener('click', () => {
+          menu.classList.toggle('hidden');
+        });
+      }
+    });
+
+    // 2. 30秒線上需求表單送出（預覽提示）
+    function handleRfqSubmit(event) {
+      event.preventDefault();
+      alert('【概念展示預覽提示】\n感謝您填寫開模評估需求！此為新版概念頁預覽環境，若需正式接洽玖孟企業業務團隊，請直接致電 (02) 2676-1357 或寄信至 q6761357@ms34.hinet.net。');
+    }
+
+    // 3. 聯繫設計師回信功能 (Gmail 網頁版 & 預設信箱 mailto)
+    function getFeedbackBody() {
+      const company = document.getElementById('feedbackCompany').value || '玖孟企業有限公司';
+      const name = document.getElementById('feedbackName').value || '未填寫稱謂';
+      const phone = document.getElementById('feedbackPhone').value || '未提供電話';
+      const notes = document.getElementById('feedbackNotes').value || '對概念預覽版型有興趣，請進一步說明報價與製作細節。';
+      const pageUrl = window.location.href;
+
+      return `您好，我是：${name} (${company})\n電話：${phone}\n\n需求說明：\n${notes}\n\n---\n來源預覽頁：${pageUrl}\n(透過玖孟企業新版概念官網寄出)`;
+    }
+
+    function sendToGmail() {
+      const recipient = 'allanlinallan@gmail.com';
+      const company = document.getElementById('feedbackCompany').value || '玖孟企業有限公司';
+      const subject = encodeURIComponent(`我有興趣請貴公司幫我做網站 - ${company}`);
+      const body = encodeURIComponent(getFeedbackBody());
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${recipient}&su=${subject}&body=${body}`;
+      window.open(gmailUrl, '_blank');
+    }
+
+    function sendViaMailto() {
+      const recipient = 'allanlinallan@gmail.com';
+      const company = document.getElementById('feedbackCompany').value || '玖孟企業有限公司';
+      const subject = encodeURIComponent(`我有興趣請貴公司幫我做網站 - ${company}`);
+      const body = encodeURIComponent(getFeedbackBody());
+      const mailtoUrl = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+</body>
+</html>

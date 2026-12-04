@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>耘誠室內裝修設計 | 台北・新北當代建築空間美學與工程實踐</title>
+  <meta name="description" content="耘誠室內裝修設計堅持『誠信、專業、服務』。提供住宅設計、商空規劃、辦公室裝修，透明預算規劃書與DQPA住宅消保會履約保障。雙北信賴推薦。">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="耘誠室內裝修設計 | 建築雜誌級空間策劃">
+  <meta property="og:description" content="拒絕漫天叫價與工程隱患，專案透明預算書與一站式工程管理。">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: {
+              950: '#0d0d0f',
+              900: '#131316',
+              850: '#18181b', // 指定極簡炭黑
+              800: '#202024',
+              700: '#2b2b30',
+              600: '#3f3f46'
+            },
+            champagne: {
+              100: '#FAF7F2',
+              200: '#F2ECE1',
+              300: '#E5DCce',
+              DEFAULT: '#D6C7B2', // 指定香檳米
+              500: '#C4B29A',
+              600: '#A8947B'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif']
+          },
+          letterSpacing: {
+            'widest-plus': '0.25em'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* 質感滾動條與平滑動態 */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #131316; }
+    ::-webkit-scrollbar-thumb { background: #2b2b30; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #D6C7B2; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .glass-card {
+      background: rgba(24, 24, 27, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(214, 199, 178, 0.12);
+    }
+    .glass-card-hover {
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-card-hover:hover {
+      border-color: rgba(214, 199, 178, 0.35);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+    }
+    .mesh-gradient {
+      background: radial-gradient(circle at 15% 20%, rgba(214, 199, 178, 0.08) 0%, transparent 45%),
+                  radial-gradient(circle at 85% 75%, rgba(196, 178, 154, 0.05) 0%, transparent 50%),
+                  #131316;
+    }
+  </style>
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://in-design.com.tw/#organization",
+        "name": "耘誠室內裝修設計",
+        "url": "https://in-design.com.tw",
+        "logo": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&q=80",
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85",
+        "telephone": "02-29769571",
+        "email": "service@in-design.com.tw",
+        "priceRange": "$$$$",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "台灣北部（雙北、基隆、桃園）"
+        },
+        "description": "堅持『誠信、專業、服務』之室內裝修品牌，提供住宅設計、商業空間設計、辦公室裝修工程與DQPA住宅消保會把關之嚴謹工程體系。",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "TW",
+          "addressRegion": "新北市/台北市"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-charcoal-900 text-zinc-300 font-sans antialiased selection:bg-champagne selection:text-charcoal-950">
+
+  <!-- 頂部精緻預覽橫幅 (Preview Banner) -->
+  <div class="fixed top-0 left-0 w-full z-50 bg-charcoal-950/90 backdrop-blur-md border-b border-champagne/15 text-xs text-zinc-300 py-2.5 px-4 transition-all">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2 tracking-wide text-center sm:text-left">
+        <span class="inline-block w-2 h-2 rounded-full bg-champagne animate-pulse"></span>
+        <span>✨ 專為<strong class="text-champagne font-semibold tracking-normal mx-1">耘誠室內裝修設計</strong>客製之新版 RWD 官網概念預覽（升級 HTTPS / 手機版 / 建築級雜誌美學 / AI 語意架構）</span>
+      </div>
+      <a href="#hire-designer" class="inline-flex items-center gap-1.5 px-3 py-1 bg-champagne text-charcoal-950 font-medium rounded-full text-xs hover:bg-white transition-colors duration-200 shadow-sm shrink-0">
+        <span>✉️ 喜歡此版型？點此聯絡製作</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 主導覽航列 (Navigation) -->
+  <header class="fixed top-[41px] left-0 w-full z-40 bg-charcoal-900/80 backdrop-blur-xl border-b border-white/5 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- 品牌識別 -->
+      <a href="#" class="group flex items-center gap-3">
+        <div class="w-9 h-9 rounded-sm border border-champagne/40 flex items-center justify-center font-display text-champagne text-sm tracking-tighter group-hover:border-champagne transition-colors">
+          YC
+        </div>
+        <div>
+          <span class="text-base sm:text-lg font-medium text-white tracking-widest block font-display">耘誠室內裝修</span>
+          <span class="text-[10px] tracking-[0.2em] text-champagne/70 uppercase block">IN-DESIGN STUDIO</span>
+        </div>
+      </a>
+
+      <!-- 導覽連結 (桌面版) -->
+      <nav class="hidden md:flex items-center space-x-8 text-xs tracking-widest text-zinc-400 uppercase font-medium">
+        <a href="#philosophy" class="hover:text-champagne transition-colors">設計理念</a>
+        <a href="#portfolio" class="hover:text-champagne transition-colors">精選實績</a>
+        <a href="#process" class="hover:text-champagne transition-colors">透明工序</a>
+        <a href="#services" class="hover:text-champagne transition-colors">服務範疇</a>
+        <a href="#quote" class="hover:text-champagne transition-colors">線上評估</a>
+      </nav>
+
+      <!-- 聯絡快速鍵 -->
+      <div class="hidden sm:flex items-center gap-4">
+        <a href="tel:02-29769571" class="text-xs text-zinc-400 hover:text-white transition-colors flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          02-29769571
+        </a>
+        <a href="#quote" class="px-4 py-2 border border-champagne text-champagne hover:bg-champagne hover:text-charcoal-950 transition-all duration-300 text-xs tracking-wider rounded-sm">
+          預約諮詢
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-[121px]">
+    <!-- 電影級 Hero 區塊 -->
+    <section class="relative min-h-[90vh] flex items-center mesh-gradient overflow-hidden border-b border-white/5">
+      <!-- 柔和環境光圈 -->
+      <div class="absolute -top-40 right-0 w-[500px] h-[500px] bg-champagne/5 rounded-full blur-[140px] pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-6 py-16 lg:py-24 grid lg:grid-cols-12 gap-12 lg:gap-8 items-center relative z-10">
+        <!-- 文案側 -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full border border-champagne/20 bg-charcoal-850/60 backdrop-blur-md">
+            <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>
+            <span class="text-xs tracking-widest text-champagne uppercase font-medium">DQPA 住宅消保會履約保障機制夥伴</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-light text-white leading-[1.2] tracking-tight">
+            以純粹比例，<br>
+            鑄造恆久安歇的<span class="font-normal italic text-champagne font-serif">空間詩性</span>。
+          </h1>
+
+          <p class="text-zinc-400 text-base sm:text-lg leading-relaxed max-w-2xl font-light">
+            當您渴望一個期待已久的居住環境，不必再受困於「溝通過程複雜」、「漫天叫價」與「施工品質良莠不齊」。耘誠堅持在專案啟動前交付詳盡<strong class="text-zinc-200 font-medium">『預算規劃書』</strong>，讓每一筆託付清澈可見。
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#portfolio" class="px-7 py-3.5 bg-champagne text-charcoal-950 font-medium text-xs tracking-widest hover:bg-white transition-all duration-300 rounded-sm">
+              探索近期實績
+            </a>
+            <a href="#process" class="px-7 py-3.5 border border-zinc-700 hover:border-champagne/60 text-zinc-300 hover:text-white transition-all duration-300 text-xs tracking-widest rounded-sm">
+              了解服務流程
+            </a>
+          </div>
+
+          <!-- 關鍵信任指標數據條 -->
+          <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/10 max-w-xl">
+            <div>
+              <p class="text-2xl sm:text-3xl font-display font-light text-white">40<span class="text-champagne font-normal">+</span></p>
+              <p class="text-[11px] text-zinc-400 tracking-wider mt-1 uppercase">雙北知名豪邸案例</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-display font-light text-white">100<span class="text-champagne font-normal">%</span></p>
+              <p class="text-[11px] text-zinc-400 tracking-wider mt-1 uppercase">透明清單化報價</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-display font-light text-white">DQPA</p>
+              <p class="text-[11px] text-zinc-400 tracking-wider mt-1 uppercase">住保會履約機制認證</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 主視覺配圖側 -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- 裝飾邊框 -->
+            <div class="absolute -inset-3 border border-champagne/20 rounded-sm -z-10 translate-x-2 translate-y-2"></div>
+            <!-- 指定高質感主視覺圖 -->
+            <div class="relative aspect-[4/5] rounded-sm overflow-hidden bg-charcoal-800 shadow-2xl">
+              <img 
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" 
+                alt="耘誠室內裝修 - 精品建築空間實景" 
+                class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-out"
+                loading="eager"
+              >
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/80 via-transparent to-transparent"></div>
+              
+              <!-- 疊加小卡 -->
+              <div class="absolute bottom-6 left-6 right-6 p-4 glass-card rounded border border-white/10 text-xs">
+                <span class="text-champagne tracking-widest text-[10px] uppercase font-mono block">Featured Living Project</span>
+                <p class="text-white font-medium mt-1">台北一號院 / 圓山一號院 極簡實踐</p>
+                <p class="text-zinc-400 text-[11px] mt-0.5">工藝細節・木質與微水泥調和</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 品牌核心理念 Bento Grid 區塊 -->
+    <section id="philosophy" class="py-24 bg-charcoal-950 border-b border-white/5 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+          <span class="text-champagne text-xs tracking-widest-plus uppercase">Three Core Principles</span>
+          <h2 class="text-2xl sm:text-3xl font-light text-white mt-2">三大創業理念，破除裝修市場迷局</h2>
+          <div class="w-12 h-px bg-champagne mx-auto mt-4"></div>
+        </div>
+
+        <!-- Bento Grid 核心網格 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- 卡片 1：誠信 (大卡) -->
+          <div class="glass-card glass-card-hover p-8 rounded-sm reveal flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-sm bg-champagne/10 border border-champagne/30 flex items-center justify-center text-champagne mb-6 font-display font-semibold">
+                01
+              </div>
+              <h3 class="text-xl font-normal text-white mb-3">誠信 — 詳細預算規劃書</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed">
+                絕無後續漫天叫價。專案動工前，耘誠出具清晰的單價量化表與工程工序說明，讓業主對每一塊磚、每一道面漆的預算流向皆心裡有數。
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/5 text-[11px] text-champagne/80 tracking-wider">
+              TRANSPARENT PRICING & TRUST
+            </div>
+          </div>
+
+          <!-- 卡片 2：專業 (品質) -->
+          <div class="glass-card glass-card-hover p-8 rounded-sm reveal flex flex-col justify-between" style="transition-delay: 150ms;">
+            <div>
+              <div class="w-10 h-10 rounded-sm bg-champagne/10 border border-champagne/30 flex items-center justify-center text-champagne mb-6 font-display font-semibold">
+                02
+              </div>
+              <h3 class="text-xl font-normal text-white mb-3">專業 — 結構工藝嚴選把關</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed">
+                涵蓋老屋水電翻新、住宅降噪隔音、商空高規消防及當代木作收邊工藝。具備合法專業工程執照，杜絕市場良莠不齊的工程隱患。
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/5 text-[11px] text-champagne/80 tracking-wider">
+              EXPERT ENGINEERING SYSTEM
+            </div>
+          </div>
+
+          <!-- 卡片 3：服務 (履約保障) -->
+          <div class="glass-card glass-card-hover p-8 rounded-sm reveal flex flex-col justify-between" style="transition-delay: 300ms;">
+            <div>
+              <div class="w-10 h-10 rounded-sm bg-champagne/10 border border-champagne/30 flex items-center justify-center text-champagne mb-6 font-display font-semibold">
+                03
+              </div>
+              <h3 class="text-xl font-normal text-white mb-3">服務 — DQPA住宅消保會協力</h3>
+              <p class="text-zinc-400 text-sm leading-relaxed">
+                積極支持住宅消保會履約機制，建立分階段查驗與信託撥款。從丈量溝通、3D圖面確認到驗收交屋，提供全程安心的守護。
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-white/5 text-[11px] text-champagne/80 tracking-wider">
+              CONSUMER PROTECTION ACCREDITED
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精選實績作品 (Portfolio Showcase) -->
+    <section id="portfolio" class="py-24 bg-charcoal-900 border-b border-white/5">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 reveal">
+          <div>
+            <span class="text-champagne text-xs tracking-widest-plus uppercase">Selected Works</span>
+            <h2 class="text-2xl sm:text-4xl font-light text-white mt-2">指標豪邸與品牌空間實績</h2>
+          </div>
+          <p class="text-zinc-400 text-sm max-w-md mt-4 md:mt-0 font-light">
+            累積涵蓋天母、信義、板橋、淡水等雙北頂級聚落住宅，與大型賽事場館商空翻新案。
+          </p>
+        </div>
+
+        <!-- 作品列表 (真實案例整理) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- 項目 1 -->
+          <div class="group glass-card rounded-sm overflow-hidden border border-white/5 hover:border-champagne/30 transition-all duration-300 reveal">
+            <div class="p-6">
+              <span class="text-[10px] tracking-widest text-champagne uppercase font-mono">Residential</span>
+              <h3 class="text-lg text-white font-medium mt-1 group-hover:text-champagne transition-colors">松漢-掬雲 / 台北一號院 / 圓山一號院</h3>
+              <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+                沉穩大器的量體比例，透過石材、俐落鐵件與低彩度漆料，為都會高端客群打造澄澈無壓的私宅境域。
+              </p>
+              <div class="flex flex-wrap gap-1.5 mt-4">
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">豪邸規格</span>
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">隱形收納</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 項目 2 -->
+          <div class="group glass-card rounded-sm overflow-hidden border border-white/5 hover:border-champagne/30 transition-all duration-300 reveal" style="transition-delay: 100ms;">
+            <div class="p-6">
+              <span class="text-[10px] tracking-widest text-champagne uppercase font-mono">Modern Loft</span>
+              <h3 class="text-lg text-white font-medium mt-1 group-hover:text-champagne transition-colors">青璞匯・個性宅 / 甲山林天廈</h3>
+              <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+                簡約輕工業風演繹。平衡裸露管線的率性與訂製櫃體的溫潤觸感，精準拿捏現代生活機能與個性張力。
+              </p>
+              <div class="flex flex-wrap gap-1.5 mt-4">
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">現代輕工業</span>
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">通透動線</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 項目 3 -->
+          <div class="group glass-card rounded-sm overflow-hidden border border-white/5 hover:border-champagne/30 transition-all duration-300 reveal" style="transition-delay: 200ms;">
+            <div class="p-6">
+              <span class="text-[10px] tracking-widest text-champagne uppercase font-mono">Commercial & Stadium</span>
+              <h3 class="text-lg text-white font-medium mt-1 group-hover:text-champagne transition-colors">Rakuten 桃猿棒球場 一／三壘店面翻修</h3>
+              <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+                高人流動線的高抗磨耐用選材、明快的商業展示視覺與極限工期下的工程協調力，達成指標級商空翻新。
+              </p>
+              <div class="flex flex-wrap gap-1.5 mt-4">
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">商業空間</span>
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">品牌形象展示</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 項目 4 -->
+          <div class="group glass-card rounded-sm overflow-hidden border border-white/5 hover:border-champagne/30 transition-all duration-300 reveal">
+            <div class="p-6">
+              <span class="text-[10px] tracking-widest text-champagne uppercase font-mono">Hospitality & Retail</span>
+              <h3 class="text-lg text-white font-medium mt-1 group-hover:text-champagne transition-colors">HABA Cafe 創始/中和店 / 金鍋盃天母店</h3>
+              <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+                餐飲與精品電器概念店空間。兼顧水電給排水重載機能、專業照明配置與營造顧客沉浸式氛圍體驗。
+              </p>
+              <div class="flex flex-wrap gap-1.5 mt-4">
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">餐飲店面</span>
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">情境燈光</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 項目 5 -->
+          <div class="group glass-card rounded-sm overflow-hidden border border-white/5 hover:border-champagne/30 transition-all duration-300 reveal" style="transition-delay: 100ms;">
+            <div class="p-6">
+              <span class="text-[10px] tracking-widest text-champagne uppercase font-mono">Workplace</span>
+              <h3 class="text-lg text-white font-medium mt-1 group-hover:text-champagne transition-colors">Health 2 Sync 辦公室 / 浦城街辦公室</h3>
+              <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+                專注於高效協同與人體工學的企業總部空間。靈活會議分區、聲學吸音材質與明亮採光引導。
+              </p>
+              <div class="flex flex-wrap gap-1.5 mt-4">
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">辦公室設計</span>
+                <span class="text-[10px] bg-charcoal-800 text-zinc-300 px-2 py-0.5 rounded">聲學與模組化</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 項目 6 (代表性住宅社區名錄) -->
+          <div class="group glass-card rounded-sm p-6 border border-champagne/20 bg-charcoal-850 reveal" style="transition-delay: 200ms;">
+            <span class="text-[10px] tracking-widest text-champagne uppercase font-mono">Portfolio Index</span>
+            <h3 class="text-base text-white font-medium mt-1">深厚社區口碑實蹟</h3>
+            <p class="text-zinc-400 text-xs mt-2">
+              建國北路東騰千里・盤琚天母・忠泰華漾・長虹陶都・遠雄首府・觀星台北・三峽悠悅・五股小宅革命・閱禾琚系列... 諸多住戶滿意推薦。
+            </p>
+            <div class="mt-4 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-champagne">
+              <span>提供各社區專屬格局圖資諮詢</span>
+              <span>→</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 服務範疇與工序流程 (Process & Services) -->
+    <section id="process" class="py-24 bg-charcoal-950 border-b border-white/5">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-3xl mb-16 reveal">
+          <span class="text-champagne text-xs tracking-widest-plus uppercase">Workflow & Assurance</span>
+          <h2 class="text-2xl sm:text-4xl font-light text-white mt-2">透明標準化裝修服務流程</h2>
+          <p class="text-zinc-400 text-sm mt-3 font-light">
+            破除業界資訊不對稱，每一步驟均有書面紀錄與階段性查核，確保如期如質交付。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <div class="p-6 rounded-sm border-l-2 border-champagne/50 bg-charcoal-900/60 reveal">
+            <span class="text-xs font-mono text-champagne">STAGE 01</span>
+            <h4 class="text-white text-base font-normal mt-2">初期溝通與現場丈量</h4>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              深入梳理生活習慣、家庭成員需求、風格偏好與原始屋況結構勘驗。
+            </p>
+          </div>
+
+          <div class="p-6 rounded-sm border-l-2 border-champagne/50 bg-charcoal-900/60 reveal" style="transition-delay: 100ms;">
+            <span class="text-xs font-mono text-champagne">STAGE 02</span>
+            <h4 class="text-white text-base font-normal mt-2">平面配置與預算規劃書</h4>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              提出動線格局方案，並附上每一細項清楚透明之預算表，無隱藏灌水。
+            </p>
+          </div>
+
+          <div class="p-6 rounded-sm border-l-2 border-champagne/50 bg-charcoal-900/60 reveal" style="transition-delay: 200ms;">
+            <span class="text-xs font-mono text-champagne">STAGE 03</span>
+            <h4 class="text-white text-base font-normal mt-2">簽約與細部工程立面圖</h4>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              定稿3D渲染與施工工項圖，建材樣品實際確認，正式簽署具法律保障合約。
+            </p>
+          </div>
+
+          <div class="p-6 rounded-sm border-l-2 border-champagne/50 bg-charcoal-900/60 reveal" style="transition-delay: 300ms;">
+            <span class="text-xs font-mono text-champagne">STAGE 04</span>
+            <h4 class="text-white text-base font-normal mt-2">駐場監工與安心驗收</h4>
+            <p class="text-zinc-400 text-xs mt-2 leading-relaxed">
+              專人嚴格監工管控進度，完工配合階段性查驗清單，提供原廠保固與售後服務。
+            </p>
+          </div>
+        </div>
+
+        <!-- 常見問題 FAQ (原站精粹) -->
+        <div class="mt-16 pt-12 border-t border-white/5 max-w-3xl">
+          <h3 class="text-lg text-white font-medium mb-6">業主常見問題解答 (FAQ)</h3>
+          <div class="space-y-4 text-xs">
+            <details class="group p-4 bg-charcoal-900 rounded-sm cursor-pointer border border-white/5">
+              <summary class="font-medium text-zinc-200 flex justify-between items-center group-hover:text-champagne">
+                <span>Q: 為何強調「詳細預算規劃書」的重要性？</span>
+                <span class="text-champagne">+</span>
+              </summary>
+              <p class="mt-3 text-zinc-400 leading-relaxed pl-2 border-l border-champagne/40">
+                許多裝修糾紛來自口頭承諾或簡陋估價單。耘誠堅持將材料品牌、工法厚度、施作面積完整羅列，讓每分錢清清楚楚，從根本杜絕追加款項爭議。
+              </p>
+            </details>
+            <details class="group p-4 bg-charcoal-900 rounded-sm cursor-pointer border border-white/5">
+              <summary class="font-medium text-zinc-200 flex justify-between items-center group-hover:text-champagne">
+                <span>Q: 服務涵蓋地區與專案類型有哪些？</span>
+                <span class="text-champagne">+</span>
+              </summary>
+              <p class="mt-3 text-zinc-400 leading-relaxed pl-2 border-l border-champagne/40">
+                我們主要服務雙北（台北市、新北市）及桃園基隆等北部生活圈。項目涵蓋豪宅住宅、新成屋毛胚規劃、老屋翻修、特色咖啡廳、連鎖餐廳、精品店面與企業辦公空間。
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30 秒線上快速詢價預約表單 (Quote Section) -->
+    <section id="quote" class="py-24 bg-charcoal-900 border-b border-white/5 relative">
+      <div class="max-w-4xl mx-auto px-6">
+        <div class="glass-card p-8 sm:p-12 rounded-sm border border-champagne/20 relative overflow-hidden">
+          <div class="max-w-xl">
+            <span class="text-champagne text-xs tracking-widest-plus uppercase">Fast Consultation</span>
+            <h2 class="text-2xl sm:text-3xl font-light text-white mt-1">30秒預約空間設計諮詢</h2>
+            <p class="text-zinc-400 text-xs sm:text-sm mt-2 leading-relaxed">
+              留下您的空間構想，耘誠資深設計專案總監將於 24 小時內與您聯繫，提供初步佈局建議。
+            </p>
+          </div>
+
+          <form id="online-quote-form" onsubmit="handleQuoteSubmit(event)" class="mt-8 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-[11px] text-zinc-400 uppercase tracking-wider mb-1">您的尊稱 *</label>
+                <input type="text" required placeholder="例如：林先生 / 楊小姐" class="w-full bg-charcoal-950 border border-zinc-700 focus:border-champagne rounded-sm px-3.5 py-2.5 text-xs text-white focus:outline-none transition-colors">
+              </div>
+              <div>
+                <label class="block text-[11px] text-zinc-400 uppercase tracking-wider mb-1">聯絡電話 *</label>
+                <input type="tel" required placeholder="09xx-xxx-xxx" class="w-full bg-charcoal-950 border border-zinc-700 focus:border-champagne rounded-sm px-3.5 py-2.5 text-xs text-white focus:outline-none transition-colors">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-[11px] text-zinc-400 uppercase tracking-wider mb-1">空間類型</label>
+                <select class="w-full bg-charcoal-950 border border-zinc-700 focus:border-champagne rounded-sm px-3.5 py-2.5 text-xs text-white focus:outline-none transition-colors">
+                  <option>住宅空間 (新成屋 / 毛胚)</option>
+                  <option>老屋全面翻新</option>
+                  <option>商業空間 / 餐廳店面</option>
+                  <option>企業辦公室規劃</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[11px] text-zinc-400 uppercase tracking-wider mb-1">施作坪數 (約)</label>
+                <input type="text" placeholder="例如：35 坪" class="w-full bg-charcoal-950 border border-zinc-700 focus:border-champagne rounded-sm px-3.5 py-2.5 text-xs text-white focus:outline-none transition-colors">
+              </div>
+              <div>
+                <label class="block text-[11px] text-zinc-400 uppercase tracking-wider mb-1">預計預算範圍</label>
+                <select class="w-full bg-charcoal-950 border border-zinc-700 focus:border-champagne rounded-sm px-3.5 py-2.5 text-xs text-white focus:outline-none transition-colors">
+                  <option>100萬 - 200萬</option>
+                  <option>200萬 - 350萬</option>
+                  <option>350萬 - 500萬</option>
+                  <option>500萬以上 (豪邸規格)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[11px] text-zinc-400 uppercase tracking-wider mb-1">空間位置與特別需求</label>
+              <textarea rows="3" placeholder="例如：台北市松山區大樓，希望維持簡約沉穩調性，需完整隔音與收納..." class="w-full bg-charcoal-950 border border-zinc-700 focus:border-champagne rounded-sm px-3.5 py-2 text-xs text-white focus:outline-none transition-colors"></textarea>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <span class="text-[11px] text-zinc-500">
+                🔒 資訊僅供耘誠專案聯絡與預算評估使用，嚴格保密。
+              </span>
+              <button type="submit" class="w-full sm:w-auto px-8 py-3 bg-champagne text-charcoal-950 text-xs font-semibold tracking-wider hover:bg-white transition-all rounded-sm">
+                送出諮詢預約
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 聯絡設計團隊回信表單 (Mandatory ID: hire-designer) -->
+    <section id="hire-designer" class="py-20 bg-charcoal-950 border-t-2 border-champagne/40">
+      <div class="max-w-4xl mx-auto px-6">
+        <div class="bg-charcoal-900 border border-champagne/30 rounded-lg p-8 sm:p-10 shadow-2xl relative">
+          <!-- 裝飾標籤 -->
+          <div class="inline-block px-3 py-1 bg-champagne/20 text-champagne text-[11px] font-mono tracking-widest uppercase rounded mb-4">
+            Official Design Redesign Proposal
+          </div>
+          
+          <h2 class="text-2xl sm:text-3xl font-light text-white">喜歡為【耘誠室內裝修設計】打造的新版概念頁面嗎？</h2>
+          <p class="text-zinc-400 text-xs sm:text-sm mt-2 leading-relaxed">
+            我是頂級數位品牌設計師。這份原型已完全整合響應式架構、建築級極簡視覺、SEO 與真實資訊。若貴公司希望將此設計正式上線部署，或擴充後台管理，歡迎直接與我聯繫！
+          </p>
+
+          <div class="mt-4 p-3 bg-charcoal-950/70 rounded border border-white/5 flex items-center gap-2 text-xs text-zinc-300">
+            <span class="text-champagne font-mono font-medium">設計師信箱：</span>
+            <a href="mailto:allanlinallan@gmail.com" class="text-white underline hover:text-champagne transition-colors">allanlinallan@gmail.com</a>
+          </div>
+
+          <!-- 回信自訂表單 -->
+          <form class="mt-6 space-y-4" onsubmit="event.preventDefault()">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-[11px] text-zinc-400 mb-1">企業／品牌名稱</label>
+                <input id="hd-company" type="text" value="耘誠室內裝修設計" class="w-full bg-charcoal-950 border border-zinc-700 text-white rounded px-3 py-2 text-xs focus:border-champagne outline-none">
+              </div>
+              <div>
+                <label class="block text-[11px] text-zinc-400 mb-1">聯絡人尊稱</label>
+                <input id="hd-name" type="text" placeholder="例：林總監 / 王特助" class="w-full bg-charcoal-950 border border-zinc-700 text-white rounded px-3 py-2 text-xs focus:border-champagne outline-none">
+              </div>
+              <div>
+                <label class="block text-[11px] text-zinc-400 mb-1">聯絡電話（建議填寫）</label>
+                <input id="hd-phone" type="text" value="02-29769571" class="w-full bg-charcoal-950 border border-zinc-700 text-white rounded px-3 py-2 text-xs focus:border-champagne outline-none">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[11px] text-zinc-400 mb-1">需求說明或想保留之既有架構</label>
+              <textarea id="hd-desc" rows="3" class="w-full bg-charcoal-950 border border-zinc-700 text-white rounded px-3 py-2 text-xs focus:border-champagne outline-none">我們想正式採用此套極簡炭黑與香檳米的官網架構，請協助評估正式上線與網域名稱對接流程。</textarea>
+            </div>
+
+            <!-- 雙按鈕：Gmail 網頁版 + 預設郵件客戶端 -->
+            <div class="pt-4 flex flex-col sm:flex-row items-center gap-3">
+              <button type="button" onclick="sendViaGmail()" class="w-full sm:w-1/2 py-3 px-4 bg-champagne text-charcoal-950 text-xs font-semibold rounded hover:bg-white transition-all flex items-center justify-center gap-2 shadow">
+                <span>✉️ 用 Gmail 網頁版一鍵回信</span>
+              </button>
+              <button type="button" onclick="sendViaMailto()" class="w-full sm:w-1/2 py-3 px-4 border border-champagne text-champagne text-xs font-semibold rounded hover:bg-champagne/10 transition-all flex items-center justify-center gap-2">
+                <span>💻 使用預設信箱寄出</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁腳 (Footer) -->
+  <footer class="bg-charcoal-950 text-zinc-400 text-xs py-14 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+      <div class="md:col-span-5 space-y-3">
+        <span class="text-white text-base font-medium tracking-widest block font-display">耘誠室內裝修設計</span>
+        <p class="text-zinc-500 leading-relaxed text-[11px]">
+          堅持『誠信、專業、服務』之核心原則。每一案皆交付精確預算規劃書，配合 DQPA 住宅消保會機制，為台北與新北家庭築造兼具審美與安全感的生活容器。
+        </p>
+        <p class="text-zinc-600 text-[10px] pt-2">
+          © <span id="current-year"></span> 耘誠室內裝修設計. All rights reserved. 概念改版預覽頁面。
+        </p>
+      </div>
+
+      <div class="md:col-span-3 space-y-2">
+        <span class="text-white text-xs font-semibold tracking-wider uppercase block">聯絡方式</span>
+        <p class="text-[11px] text-zinc-400">專案電話：<a href="tel:02-29769571" class="text-champagne hover:underline">02-29769571</a></p>
+        <p class="text-[11px] text-zinc-400">電子信箱：<a href="mailto:service@in-design.com.tw" class="text-zinc-300 hover:text-champagne">service@in-design.com.tw</a></p>
+        <p class="text-[11px] text-zinc-400">主要通訊：LINE 專人線上洽詢</p>
+        <p class="text-[11px] text-zinc-500">立案依據：合約保障・透明報價</p>
+      </div>
+
+      <div class="md:col-span-4 space-y-2">
+        <span class="text-white text-xs font-semibold tracking-wider uppercase block">重要合作夥伴與鏈結</span>
+        <ul class="text-[11px] space-y-1 text-zinc-400">
+          <li>• DQPA 住宅消保會保障協約</li>
+          <li>• 住宅、商業空間、辦公室室內裝修許可</li>
+          <li>• 知名建案施工實績：台北一號院、圓山一號院、天母盤琚</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機版底部固定毛玻璃 CTA 列 -->
+  <div class="sm:hidden fixed bottom-0 left-0 w-full z-40 bg-charcoal-950/90 backdrop-blur-lg border-t border-white/10 px-4 py-3 flex items-center justify-between gap-3">
+    <a href="tel:02-29769571" class="flex-1 py-2.5 px-3 rounded bg-charcoal-800 border border-white/10 text-center text-xs font-medium text-white flex items-center justify-center gap-1.5 active:scale-95 transition-transform">
+      <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      撥打電話
+    </a>
+    <a href="#quote" class="flex-1 py-2.5 px-3 rounded bg-champagne text-charcoal-950 text-center text-xs font-semibold active:scale-95 transition-transform">
+      預約諮詢
+    </a>
+  </div>
+
+  <script>
+    // 設置年份
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 滾動漸入動畫 (IntersectionObserver)
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, {
+      threshold: 0.08,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // 快速諮詢送出交互
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      alert('【概念展示模式】感謝您的填寫！在正式正式網站中，此表單將即時推播至耘誠設計師 LINE 與內部 CRM 系統。');
+    }
+
+    // 聯絡網站設計團隊回信邏輯
+    function buildMailContent() {
+      const company = document.getElementById('hd-company').value || '耘誠室內裝修設計';
+      const name = document.getElementById('hd-name').value || '負責人/窗口';
+      const phone = document.getElementById('hd-phone').value || '未提供';
+      const desc = document.getElementById('hd-desc').value || '我有興趣請貴公司幫我做網站';
+      const currentUrl = window.location.href;
+
+      const subject = `我有興趣請貴公司幫我做網站 - ${company}`;
+      const body = `您好，我是 ${company} 的 ${name}。\n\n我們在瀏覽了貴團隊為我們量身打造的概念官網預覽頁後，有進一步正式製作上線的討論意願。\n\n【聯絡資訊】\n- 聯絡電話：${phone}\n- 預覽頁參考網址：${currentUrl}\n\n【需求摘要說明】\n${desc}\n\n期待您的回信回覆，謝謝！`;
+
+      return { subject, body };
+    }
+
+    function sendViaGmail() {
+      const { subject, body } = buildMailContent();
+      const targetMail = 'allanlinallan@gmail.com';
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(targetMail)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank');
+    }
+
+    function sendViaMailto() {
+      const { subject, body } = buildMailContent();
+      const targetMail = 'allanlinallan@gmail.com';
+      const mailtoUrl = `mailto:${targetMail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+</body>
+</html>
